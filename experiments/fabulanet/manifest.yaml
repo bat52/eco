@@ -1,0 +1,76 @@
+# FabulaNet research experiment manifest (ECO Phase 5B)
+schema_version: "0.1"
+experiment: fabulanet_research_phase_5b
+status: descriptive_pilot_complete_predictive_gate_stopped
+
+dataset:
+  name: "FabulaNet Literary Quality Dataset"
+  version: "CHICAGO_MEASURES_FEB24.xlsx / Chicago Corpus"
+  handle: "20.500.12115/56"
+  landing_url: "https://repository.clarin.dk/items/3297b2ff-39e1-4709-9011-1e7c7febe172"
+  source_url: "https://repository.clarin.dk/server/api/core/bitstreams/4be01919-3517-40f5-a557-add048f340fc/content"
+  filename: "CHICAGO_MEASURES_FEB24.xlsx"
+  sha256: "73c0b960dc83198838606b03032e9f8dc097027144f8a673543e18af4dabee15"
+  md5: "dbae19635d051bac7f269da1f42138dd"
+  bytes: 14207142
+  downloaded_date: "2026-12-17"
+  rows: 9089
+  columns: 153
+  license: "CC BY-NC-ND 4.0"
+  license_url: "http://creativecommons.org/licenses/by-nc-nd/4.0/"
+  redistribution_allowed: false
+  local_cache_path: "data/cache/fabulanet/CHICAGO_MEASURES_FEB24.xlsx"
+  documentation_url: "https://github.com/centre-for-humanities-computing/chicago_corpus/blob/main/data/corpus_description.md"
+  companion_code_url: "https://github.com/centre-for-humanities-computing/chicago_corpus"
+  project_url: "https://centre-for-humanities-computing.github.io/fabula-net/"
+  paper_url: "https://aclanthology.org/2024.lrec-main.71/"
+  citation: "Bizzoni, Y., Feldkamp, P., Nielbo, K., Lassen, I.-M., & Thomsen, M. (2024). FabulaNet Literary Quality Dataset. CLARIN-DK-UCPH Centre Repository. http://hdl.handle.net/20.500.12115/56"
+  license_summary: "Attribution-NonCommercial-NoDerivatives 4.0. Treat as non-redistributable by default. Do not commit source files, bulk derived tables, or underlying novel texts; scripts download from the official source or accept a user-supplied local file."
+
+provenance:
+  dataset_authors:
+    - "Bizzoni, Yuri"
+    - "Feldkamp, Pascale"
+    - "Nielbo, Kristoffer"
+    - "Lassen, Ida-Marie"
+    - "Thomsen, Mads"
+  publisher: "University Århus"
+  issued: "2024-05-01"
+  clarin_relation: "CLARIN-DK-UCPH Centre Repository"
+
+scripts:
+  tool: "experiments/fabulanet/scripts/fabulanet_tool.py"
+  io: "experiments/fabulanet/scripts/fabula_io.py"
+  specs: "experiments/fabulanet/scripts/fabula_specs.py"
+  tool_version: "0.1"
+  eco_version: "0.1.0"
+  runtime: "Python 3.11+ standard library only"
+  manual_matches: "experiments/fabulanet/matches/verified_matches.csv"
+  deterministic_seed: 42
+
+outputs:
+  results_dir: "experiments/fabulanet/results"
+  inventory_json: "experiments/fabulanet/results/dataset_inventory.json"
+  inventory_md: "experiments/fabulanet/results/dataset_inventory.md"
+  target_dictionary: "experiments/fabulanet/results/target_dictionary.json"
+  target_statistics: "experiments/fabulanet/results/target_statistics.csv"
+  sampling_bias: "experiments/fabulanet/results/sampling_bias.md"
+  feature_crosswalk: "experiments/fabulanet/results/feature_crosswalk.csv"
+  feature_gaps: "experiments/fabulanet/results/feature_gaps.md"
+  matched_works: "experiments/fabulanet/results/matched_works.csv"
+  match_report: "experiments/fabulanet/results/match_report.md"
+  eligible_matched_works: "experiments/fabulanet/results/eligible_matched_works.json"
+  feature_comparison: "experiments/fabulanet/results/feature_comparison.csv"
+  target_associations: "experiments/fabulanet/results/target_associations.csv"
+  feature_redundancy: "experiments/fabulanet/results/feature_redundancy.csv"
+  comparison_findings: "experiments/fabulanet/results/comparison_findings.md"
+  findings: "experiments/fabulanet/results/findings.md"
+  decision_record: "experiments/fabulanet/results/decision_record.md"
+  figures_dir: "experiments/fabulanet/results/figures"
+
+phase_5b_gate:
+  min_eligible_matched_works_for_incremental_modeling: 20
+  verified_matched_works_current: 1
+  eligible_descriptive_current: 1
+  eligible_inferential_current: 0
+  decision: "stop_before_b6_insufficient_verified_matches"

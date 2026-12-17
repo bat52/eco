@@ -1,0 +1,56 @@
+{
+  "audit_candidates": [
+    {
+      "candidate_author": "Margery Williams Bianco",
+      "candidate_book_id": 4647,
+      "candidate_confidence": 1.0,
+      "candidate_evidence": "normalized title match; author overlap=True",
+      "candidate_method": "exact_normalized_title+author_last",
+      "candidate_title": "the velveteen rabbit",
+      "eco_author": "Margery Williams Bianco",
+      "eco_record_id": "book-e99c5f0838d6",
+      "eco_title": "The Velveteen Rabbit",
+      "final_status": "verified",
+      "manual_verified": true
+    }
+  ],
+  "candidate_pool_records": 26,
+  "candidate_pool_rule": "Report document is non-excluded in the ECO report importer and has title and author metadata; language must be declared.",
+  "eligible_descriptive_count": 1,
+  "eligible_inferential_count": 0,
+  "exclusion_reasons": {
+    "missing_author": 20,
+    "no_fabula_candidate": 45
+  },
+  "manual_verification_file": "experiments/fabulanet/matches/verified_matches.csv",
+  "match_rate_all": 0.021739,
+  "match_rate_candidate_pool": 0.038462,
+  "notes": [
+    "Fuzzy or exact candidates are never silently accepted; automatic candidates stay probable/ambiguous until a manual decision verifies them.",
+    "Missing FabulaNet matches are retained as unmatched; no metrics are imputed as zero.",
+    "Work identity and edition/text identity are recorded separately. Title-level matching does not prove the same edition or translation."
+  ],
+  "schema_version": "0.1",
+  "status_counts_all": {
+    "unmatched": 45,
+    "verified": 1
+  },
+  "status_counts_candidate_pool": {
+    "unmatched": 25,
+    "verified": 1
+  },
+  "total_report_records": 46,
+  "verified_matches": [
+    {
+      "eco_author": "Margery Williams Bianco",
+      "eco_record_id": "book-e99c5f0838d6",
+      "eco_title": "The Velveteen Rabbit",
+      "edition_comparability_notes": "Work-level match verified: Project Gutenberg eBook #11757 (ECO) vs Chicago Corpus FILENAME 00004647.txt (FabulaNet). Edition/text identity not proven; word counts differ (ECO token_count=3966; FabulaNet WORDCOUNT=4682).",
+      "edition_identity_verified": false,
+      "evidence": "Manual review 2026-12-17: exact normalized title 'the velveteen rabbit'; author normalized 'margery williams bianco' matches AUTH_FIRST='Margery Williams'",
+      "fabula_author": "Margery Williams Bianco",
+      "fabula_book_id": 4647,
+      "fabula_title": "the velveteen rabbit"
+    }
+  ]
+}

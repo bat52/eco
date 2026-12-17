@@ -1,0 +1,2853 @@
+{
+  "columns": [
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "BOOK_ID",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 26233.0,
+        "mean": 18050.305644,
+        "median": 21618.0,
+        "min": 1.0,
+        "stddev": 7787.777365
+      },
+      "position": 1,
+      "unique_non_missing": 9086
+    },
+    {
+      "inferred_type": "text",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "FILENAME",
+      "non_missing": 9089,
+      "position": 2,
+      "unique_non_missing": 9086
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "LIBRARIES",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 3991.0,
+        "mean": 535.553306,
+        "median": 367.0,
+        "min": 0.0,
+        "stddev": 577.977749
+      },
+      "position": 3,
+      "unique_non_missing": 1904
+    },
+    {
+      "inferred_type": "text",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "TITLE",
+      "non_missing": 9089,
+      "position": 4,
+      "unique_non_missing": 9079
+    },
+    {
+      "inferred_type": "text",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "AUTH_LAST",
+      "non_missing": 9089,
+      "position": 5,
+      "unique_non_missing": 2353
+    },
+    {
+      "inferred_type": "text",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "AUTH_FIRST",
+      "non_missing": 9089,
+      "position": 6,
+      "unique_non_missing": 1845
+    },
+    {
+      "inferred_type": "text",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "AUTH_ID",
+      "non_missing": 9089,
+      "position": 7,
+      "unique_non_missing": 3165
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 8698,
+      "missing_pct": 95.698,
+      "name": "WRITTEN_AS",
+      "non_missing": 391,
+      "numeric_summary": {
+        "max": 3.0,
+        "mean": 1.071611,
+        "median": 1.0,
+        "min": 1.0,
+        "stddev": 0.267578
+      },
+      "position": 8,
+      "unique_non_missing": 3
+    },
+    {
+      "inferred_type": "categorical",
+      "missing": 271,
+      "missing_pct": 2.982,
+      "name": "PUBL_CITY",
+      "non_missing": 8818,
+      "position": 9,
+      "unique_non_missing": 127
+    },
+    {
+      "inferred_type": "text",
+      "missing": 17,
+      "missing_pct": 0.187,
+      "name": "PUBLISHER",
+      "non_missing": 9072,
+      "position": 10,
+      "unique_non_missing": 1313
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "PUBL_DATE",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 2000.0,
+        "mean": 1965.170206,
+        "median": 1978.0,
+        "min": 1880.0,
+        "stddev": 31.859888
+      },
+      "position": 11,
+      "unique_non_missing": 121
+    },
+    {
+      "inferred_type": "categorical",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "SOURCE",
+      "non_missing": 9089,
+      "position": 12,
+      "unique_non_missing": 2
+    },
+    {
+      "inferred_type": "categorical",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "NATIONALITY",
+      "non_missing": 9089,
+      "position": 13,
+      "unique_non_missing": 20
+    },
+    {
+      "inferred_type": "categorical",
+      "missing": 7848,
+      "missing_pct": 86.346,
+      "name": "GENRE",
+      "non_missing": 1241,
+      "position": 14,
+      "unique_non_missing": 12
+    },
+    {
+      "inferred_type": "categorical",
+      "missing": 2169,
+      "missing_pct": 23.864,
+      "name": "CLEAN?",
+      "non_missing": 6920,
+      "position": 15,
+      "unique_non_missing": 1
+    },
+    {
+      "inferred_type": "categorical",
+      "missing": 8626,
+      "missing_pct": 94.906,
+      "name": "PASC_GENRE",
+      "non_missing": 463,
+      "position": 16,
+      "unique_non_missing": 12
+    },
+    {
+      "inferred_type": "categorical",
+      "missing": 9023,
+      "missing_pct": 99.274,
+      "name": "GENRE_2",
+      "non_missing": 66,
+      "position": 17,
+      "unique_non_missing": 1
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "PULITZER",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 1.0,
+        "mean": 0.005941,
+        "median": 0.0,
+        "min": 0.0,
+        "stddev": 0.07685
+      },
+      "position": 18,
+      "unique_non_missing": 2
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "NBA",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 1.0,
+        "mean": 0.011772,
+        "median": 0.0,
+        "min": 0.0,
+        "stddev": 0.10786
+      },
+      "position": 19,
+      "unique_non_missing": 2
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 22,
+      "missing_pct": 0.242,
+      "name": "AVG_RATING",
+      "non_missing": 9067,
+      "numeric_summary": {
+        "max": 5.0,
+        "mean": 3.740983,
+        "median": 3.82,
+        "min": 0.0,
+        "stddev": 0.494775
+      },
+      "position": 20,
+      "unique_non_missing": 217
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 22,
+      "missing_pct": 0.242,
+      "name": "RATING_COUNT",
+      "non_missing": 9067,
+      "numeric_summary": {
+        "max": 4603934.0,
+        "mean": 14226.11969,
+        "median": 422.0,
+        "min": 0.0,
+        "stddev": 121016.427246
+      },
+      "position": 21,
+      "unique_non_missing": 3967
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 171,
+      "missing_pct": 1.881,
+      "name": "TITLE_LENGTH",
+      "non_missing": 8918,
+      "numeric_summary": {
+        "max": 74.0,
+        "mean": 17.047544,
+        "median": 16.0,
+        "min": 1.0,
+        "stddev": 6.757882
+      },
+      "position": 22,
+      "unique_non_missing": 61
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 171,
+      "missing_pct": 1.881,
+      "name": "HURST",
+      "non_missing": 8918,
+      "numeric_summary": {
+        "max": 0.77,
+        "mean": 0.60852,
+        "median": 0.61,
+        "min": 0.33,
+        "stddev": 0.037402
+      },
+      "position": 23,
+      "unique_non_missing": 33
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 171,
+      "missing_pct": 1.881,
+      "name": "APPENT",
+      "non_missing": 8918,
+      "numeric_summary": {
+        "max": 2.137269,
+        "mean": 1.7476,
+        "median": 1.758479,
+        "min": 0.018896,
+        "stddev": 0.146493
+      },
+      "position": 24,
+      "unique_non_missing": 8906
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 8993,
+      "missing_pct": 98.944,
+      "name": "HUGO",
+      "non_missing": 96,
+      "numeric_summary": {
+        "max": 1.0,
+        "mean": 1.0,
+        "median": 1.0,
+        "min": 1.0,
+        "stddev": 0.0
+      },
+      "position": 25,
+      "unique_non_missing": 1
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 170,
+      "missing_pct": 1.87,
+      "name": "WORDCOUNT",
+      "non_missing": 8919,
+      "numeric_summary": {
+        "max": 714744.0,
+        "mean": 118823.177262,
+        "median": 104466.0,
+        "min": 341.0,
+        "stddev": 64993.375661
+      },
+      "position": 26,
+      "unique_non_missing": 8655
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 170,
+      "missing_pct": 1.87,
+      "name": "SENTENCE_LENGTH",
+      "non_missing": 8919,
+      "numeric_summary": {
+        "max": 1599.304348,
+        "mean": 86.470321,
+        "median": 82.731307,
+        "min": 31.132793,
+        "stddev": 29.496182
+      },
+      "position": 27,
+      "unique_non_missing": 8917
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 171,
+      "missing_pct": 1.881,
+      "name": "BZIP_NEW",
+      "non_missing": 8918,
+      "numeric_summary": {
+        "max": 8.270975,
+        "mean": 5.304009,
+        "median": 5.304521,
+        "min": 1.293651,
+        "stddev": 0.473594
+      },
+      "position": 28,
+      "unique_non_missing": 8749
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 170,
+      "missing_pct": 1.87,
+      "name": "MSTTR-100",
+      "non_missing": 8919,
+      "numeric_summary": {
+        "max": 0.785826,
+        "mean": 0.688315,
+        "median": 0.689663,
+        "min": 0.594913,
+        "stddev": 0.018242
+      },
+      "position": 29,
+      "unique_non_missing": 8916
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 170,
+      "missing_pct": 1.87,
+      "name": "BZIP_TXT",
+      "non_missing": 8919,
+      "numeric_summary": {
+        "max": 4.000453,
+        "mean": 2.914636,
+        "median": 2.901261,
+        "min": 1.825503,
+        "stddev": 0.133591
+      },
+      "position": 30,
+      "unique_non_missing": 8753
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 171,
+      "missing_pct": 1.881,
+      "name": "GOODREADS_PRODUCT",
+      "non_missing": 8918,
+      "numeric_summary": {
+        "max": 18093460.62,
+        "mean": 58063.031202,
+        "median": 1698.355,
+        "min": 2.0,
+        "stddev": 498551.672712
+      },
+      "position": 31,
+      "unique_non_missing": 7318
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "GOODREADS_CLASSICS",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 1.0,
+        "mean": 0.006821,
+        "median": 0.0,
+        "min": 0.0,
+        "stddev": 0.08231
+      },
+      "position": 32,
+      "unique_non_missing": 2
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "OPENSYLLABUS",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 1.0,
+        "mean": 0.052371,
+        "median": 0.0,
+        "min": 0.0,
+        "stddev": 0.222774
+      },
+      "position": 33,
+      "unique_non_missing": 2
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 170,
+      "missing_pct": 1.87,
+      "name": "READABILITY_FLESCH_GRADE",
+      "non_missing": 8919,
+      "numeric_summary": {
+        "max": 66.0,
+        "mean": 5.169391,
+        "median": 4.9,
+        "min": 1.7,
+        "stddev": 1.730556
+      },
+      "position": 34,
+      "unique_non_missing": 130
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 170,
+      "missing_pct": 1.87,
+      "name": "READABILITY_FLESCH_EASE",
+      "non_missing": 8919,
+      "numeric_summary": {
+        "max": 98.14,
+        "mean": 82.757311,
+        "median": 83.56,
+        "min": -75.5,
+        "stddev": 6.448377
+      },
+      "position": 35,
+      "unique_non_missing": 558
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 170,
+      "missing_pct": 1.87,
+      "name": "READABILITY_SMOG",
+      "non_missing": 8919,
+      "numeric_summary": {
+        "max": 20.4,
+        "mean": 8.187117,
+        "median": 8.1,
+        "min": 5.2,
+        "stddev": 1.047692
+      },
+      "position": 36,
+      "unique_non_missing": 89
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 170,
+      "missing_pct": 1.87,
+      "name": "READABILITY_ARI",
+      "non_missing": 8919,
+      "numeric_summary": {
+        "max": 82.8,
+        "mean": 6.889214,
+        "median": 6.6,
+        "min": 2.1,
+        "stddev": 2.047879
+      },
+      "position": 37,
+      "unique_non_missing": 149
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 170,
+      "missing_pct": 1.87,
+      "name": "READABILITY_DALE_CHALL_NEW",
+      "non_missing": 8919,
+      "numeric_summary": {
+        "max": 12.96,
+        "mean": 5.098992,
+        "median": 5.05,
+        "min": 4.32,
+        "stddev": 0.321619
+      },
+      "position": 38,
+      "unique_non_missing": 228
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "NORTON_ENGLISH",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 1.0,
+        "mean": 0.006821,
+        "median": 0.0,
+        "min": 0.0,
+        "stddev": 0.08231
+      },
+      "position": 39,
+      "unique_non_missing": 2
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "NORTON_AMERICAN",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 1.0,
+        "mean": 0.037188,
+        "median": 0.0,
+        "min": 0.0,
+        "stddev": 0.189222
+      },
+      "position": 40,
+      "unique_non_missing": 2
+    },
+    {
+      "inferred_type": "categorical",
+      "missing": 8427,
+      "missing_pct": 92.716,
+      "name": "AUDIBLE_CATEGORY",
+      "non_missing": 662,
+      "position": 41,
+      "unique_non_missing": 11
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 8427,
+      "missing_pct": 92.716,
+      "name": "AUDIBLE_AVG_RATING",
+      "non_missing": 662,
+      "numeric_summary": {
+        "max": 5.0,
+        "mean": 3.958459,
+        "median": 4.0,
+        "min": 0.0,
+        "stddev": 1.042603
+      },
+      "position": 42,
+      "unique_non_missing": 9
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 8427,
+      "missing_pct": 92.716,
+      "name": "AUDIBLE_RATING_COUNT",
+      "non_missing": 662,
+      "numeric_summary": {
+        "max": 46030.0,
+        "mean": 747.364048,
+        "median": 67.0,
+        "min": 0.0,
+        "stddev": 2938.327492
+      },
+      "position": 43,
+      "unique_non_missing": 338
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 9046,
+      "missing_pct": 99.527,
+      "name": "GOODREADS_BEST_20TH_CENTURY",
+      "non_missing": 43,
+      "numeric_summary": {
+        "max": 1.0,
+        "mean": 1.0,
+        "median": 1.0,
+        "min": 1.0,
+        "stddev": 0.0
+      },
+      "position": 44,
+      "unique_non_missing": 1
+    },
+    {
+      "inferred_type": "categorical",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "GENDER",
+      "non_missing": 9089,
+      "position": 45,
+      "unique_non_missing": 2
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "DECADE",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 2000.0,
+        "mean": 1960.513808,
+        "median": 1970.0,
+        "min": 1880.0,
+        "stddev": 31.810274
+      },
+      "position": 46,
+      "unique_non_missing": 13
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "NOBEL",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 1.0,
+        "mean": 0.009352,
+        "median": 0.0,
+        "min": 0.0,
+        "stddev": 0.096252
+      },
+      "position": 47,
+      "unique_non_missing": 2
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "TRANSLATIONES",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 398.0,
+        "mean": 6.581252,
+        "median": 1.0,
+        "min": 0.0,
+        "stddev": 17.082927
+      },
+      "position": 48,
+      "unique_non_missing": 133
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "AUTH_PageRank",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 2.2e-05,
+        "mean": 1e-06,
+        "median": 0.0,
+        "min": 0.0,
+        "stddev": 2e-06
+      },
+      "position": 49,
+      "unique_non_missing": 814
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 15,
+      "missing_pct": 0.165,
+      "name": "MEAN_SENT",
+      "non_missing": 9074,
+      "numeric_summary": {
+        "max": 0.313803,
+        "mean": 0.031466,
+        "median": 0.027053,
+        "min": -0.17878,
+        "stddev": 0.039569
+      },
+      "position": 50,
+      "unique_non_missing": 9060
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 15,
+      "missing_pct": 0.165,
+      "name": "STD_SENT",
+      "non_missing": 9074,
+      "numeric_summary": {
+        "max": 0.712144,
+        "mean": 0.353513,
+        "median": 0.350644,
+        "min": 0.112165,
+        "stddev": 0.04157
+      },
+      "position": 51,
+      "unique_non_missing": 9060
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 15,
+      "missing_pct": 0.165,
+      "name": "END_SENT",
+      "non_missing": 9074,
+      "numeric_summary": {
+        "max": 0.7609,
+        "mean": 0.026051,
+        "median": 0.019051,
+        "min": -0.274164,
+        "stddev": 0.065929
+      },
+      "position": 52,
+      "unique_non_missing": 9058
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 17,
+      "missing_pct": 0.187,
+      "name": "BEGINNING_SENT",
+      "non_missing": 9072,
+      "numeric_summary": {
+        "max": 0.533892,
+        "mean": 0.04344,
+        "median": 0.039404,
+        "min": -0.2509,
+        "stddev": 0.053761
+      },
+      "position": 53,
+      "unique_non_missing": 9059
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 15,
+      "missing_pct": 0.165,
+      "name": "DIFFERENCE_ENDING_TO_MEAN",
+      "non_missing": 9074,
+      "numeric_summary": {
+        "max": 0.318072,
+        "mean": 0.006605,
+        "median": 0.00865,
+        "min": -0.649388,
+        "stddev": 0.052702
+      },
+      "position": 54,
+      "unique_non_missing": 9061
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 9084,
+      "missing_pct": 99.945,
+      "name": "LOCUS_HORROR",
+      "non_missing": 5,
+      "numeric_summary": {
+        "max": 1.0,
+        "mean": 1.0,
+        "median": 1.0,
+        "min": 1.0,
+        "stddev": 0.0
+      },
+      "position": 55,
+      "unique_non_missing": 1
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 9077,
+      "missing_pct": 99.868,
+      "name": "LOCUS_SCIFI",
+      "non_missing": 12,
+      "numeric_summary": {
+        "max": 1.0,
+        "mean": 1.0,
+        "median": 1.0,
+        "min": 1.0,
+        "stddev": 0.0
+      },
+      "position": 56,
+      "unique_non_missing": 1
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 9083,
+      "missing_pct": 99.934,
+      "name": "LOCUS_FANTASY",
+      "non_missing": 6,
+      "numeric_summary": {
+        "max": 1.0,
+        "mean": 1.0,
+        "median": 1.0,
+        "min": 1.0,
+        "stddev": 0.0
+      },
+      "position": 57,
+      "unique_non_missing": 1
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 8997,
+      "missing_pct": 98.988,
+      "name": "NEBULA",
+      "non_missing": 92,
+      "numeric_summary": {
+        "max": 1.0,
+        "mean": 1.0,
+        "median": 1.0,
+        "min": 1.0,
+        "stddev": 0.0
+      },
+      "position": 58,
+      "unique_non_missing": 1
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 9074,
+      "missing_pct": 99.835,
+      "name": "BRAM_STOKER_AWARD",
+      "non_missing": 15,
+      "numeric_summary": {
+        "max": 1.0,
+        "mean": 1.0,
+        "median": 1.0,
+        "min": 1.0,
+        "stddev": 0.0
+      },
+      "position": 59,
+      "unique_non_missing": 1
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 9086,
+      "missing_pct": 99.967,
+      "name": "BFA",
+      "non_missing": 3,
+      "numeric_summary": {
+        "max": 1.0,
+        "mean": 1.0,
+        "median": 1.0,
+        "min": 1.0,
+        "stddev": 0.0
+      },
+      "position": 60,
+      "unique_non_missing": 1
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "EDGAR_AWARDS",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 1.0,
+        "mean": 0.0011,
+        "median": 0.0,
+        "min": 0.0,
+        "stddev": 0.033151
+      },
+      "position": 61,
+      "unique_non_missing": 2
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "ROMANTIC_AWARDS",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 1.0,
+        "mean": 0.005941,
+        "median": 0.0,
+        "min": 0.0,
+        "stddev": 0.07685
+      },
+      "position": 62,
+      "unique_non_missing": 2
+    },
+    {
+      "inferred_type": "list_string",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "ARC_SEGMENTS_MEANS",
+      "non_missing": 9089,
+      "position": 63,
+      "unique_non_missing": 9059
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "SPACY_ADJ",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 46724.0,
+        "mean": 5900.535923,
+        "median": 5074.0,
+        "min": 3.0,
+        "stddev": 3483.231524
+      },
+      "position": 64,
+      "unique_non_missing": 5797
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "SPACY_NOUN",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 116618.0,
+        "mean": 16333.71416,
+        "median": 14227.0,
+        "min": 14.0,
+        "stddev": 9248.431383
+      },
+      "position": 65,
+      "unique_non_missing": 7530
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "SPACY_VERB",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 92372.0,
+        "mean": 14875.031247,
+        "median": 13070.0,
+        "min": 2.0,
+        "stddev": 8191.713443
+      },
+      "position": 66,
+      "unique_non_missing": 7361
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "SPACY_ADV",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 38727.0,
+        "mean": 5725.942348,
+        "median": 4993.0,
+        "min": 0.0,
+        "stddev": 3302.81755
+      },
+      "position": 67,
+      "unique_non_missing": 5706
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "SPACY_PRON",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 95253.0,
+        "mean": 14419.486412,
+        "median": 12730.0,
+        "min": 1.0,
+        "stddev": 7982.681532
+      },
+      "position": 68,
+      "unique_non_missing": 7414
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "SPACY_PUNCT",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 129290.0,
+        "mean": 20206.606997,
+        "median": 17936.0,
+        "min": 33.0,
+        "stddev": 11142.595573
+      },
+      "position": 69,
+      "unique_non_missing": 7858
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "SPACY_STOPS",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 366372.0,
+        "mean": 57430.317967,
+        "median": 50437.0,
+        "min": 30.0,
+        "stddev": 31601.156558
+      },
+      "position": 70,
+      "unique_non_missing": 8571
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "SPACY_SBJ",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 74840.0,
+        "mean": 11760.838376,
+        "median": 10381.0,
+        "min": 2.0,
+        "stddev": 6411.658227
+      },
+      "position": 71,
+      "unique_non_missing": 7046
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "SPACY_PASSIVE",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 4669.0,
+        "mean": 578.870613,
+        "median": 490.0,
+        "min": 0.0,
+        "stddev": 378.388939
+      },
+      "position": 72,
+      "unique_non_missing": 1500
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "SPACY_NSUBJ",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 74840.0,
+        "mean": 11760.838376,
+        "median": 10381.0,
+        "min": 2.0,
+        "stddev": 6411.658227
+      },
+      "position": 73,
+      "unique_non_missing": 7046
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "SPACY_AUX",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 36293.0,
+        "mean": 5185.721532,
+        "median": 4541.0,
+        "min": 0.0,
+        "stddev": 2986.928805
+      },
+      "position": 74,
+      "unique_non_missing": 5570
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "SPACY_RELATIVE",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 9041.0,
+        "mean": 989.389152,
+        "median": 848.0,
+        "min": 0.0,
+        "stddev": 618.427281
+      },
+      "position": 75,
+      "unique_non_missing": 2168
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "SPACY_NEGATION",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 10107.0,
+        "mean": 1255.039828,
+        "median": 1111.0,
+        "min": 0.0,
+        "stddev": 738.82861
+      },
+      "position": 76,
+      "unique_non_missing": 2574
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 9061,
+      "missing_pct": 99.692,
+      "name": "WORLD_FANTASY_AWARD",
+      "non_missing": 28,
+      "numeric_summary": {
+        "max": 1.0,
+        "mean": 1.0,
+        "median": 1.0,
+        "min": 1.0,
+        "stddev": 0.0
+      },
+      "position": 77,
+      "unique_non_missing": 1
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 9084,
+      "missing_pct": 99.945,
+      "name": "MYTHOPOEIC_AWARDS",
+      "non_missing": 5,
+      "numeric_summary": {
+        "max": 1.0,
+        "mean": 1.0,
+        "median": 1.0,
+        "min": 1.0,
+        "stddev": 0.0
+      },
+      "position": 78,
+      "unique_non_missing": 1
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 9085,
+      "missing_pct": 99.956,
+      "name": "PHILIP_K_DICK_AWARD",
+      "non_missing": 4,
+      "numeric_summary": {
+        "max": 1.0,
+        "mean": 1.0,
+        "median": 1.0,
+        "min": 1.0,
+        "stddev": 0.0
+      },
+      "position": 79,
+      "unique_non_missing": 1
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 9054,
+      "missing_pct": 99.615,
+      "name": "J_W_CAMPBELL_AWARD",
+      "non_missing": 35,
+      "numeric_summary": {
+        "max": 1.0,
+        "mean": 1.0,
+        "median": 1.0,
+        "min": 1.0,
+        "stddev": 0.0
+      },
+      "position": 80,
+      "unique_non_missing": 1
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 9069,
+      "missing_pct": 99.78,
+      "name": "PROMETHEUS_AWARD",
+      "non_missing": 20,
+      "numeric_summary": {
+        "max": 1.0,
+        "mean": 1.0,
+        "median": 1.0,
+        "min": 1.0,
+        "stddev": 0.0
+      },
+      "position": 81,
+      "unique_non_missing": 1
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "PENGUIN_CLASSICS_SERIES_TITLEBASED",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 1.0,
+        "mean": 0.008472,
+        "median": 0.0,
+        "min": 0.0,
+        "stddev": 0.091652
+      },
+      "position": 82,
+      "unique_non_missing": 2
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 8754,
+      "missing_pct": 96.314,
+      "name": "PENGUIN_CLASSICS_SERIES_AUTHORBASED",
+      "non_missing": 335,
+      "numeric_summary": {
+        "max": 1.0,
+        "mean": 1.0,
+        "median": 1.0,
+        "min": 1.0,
+        "stddev": 0.0
+      },
+      "position": 83,
+      "unique_non_missing": 1
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "SCIFI_AWARDS",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 1.0,
+        "mean": 0.017934,
+        "median": 0.0,
+        "min": 0.0,
+        "stddev": 0.132711
+      },
+      "position": 84,
+      "unique_non_missing": 2
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "FANTASY_AWARDS",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 1.0,
+        "mean": 0.004401,
+        "median": 0.0,
+        "min": 0.0,
+        "stddev": 0.066193
+      },
+      "position": 85,
+      "unique_non_missing": 2
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "HORROR_AWARDS",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 1.0,
+        "mean": 0.00209,
+        "median": 0.0,
+        "min": 0.0,
+        "stddev": 0.045674
+      },
+      "position": 86,
+      "unique_non_missing": 2
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "PUBLISHERS_WEEKLY_BESTSELLERS",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 1.0,
+        "mean": 0.015293,
+        "median": 0.0,
+        "min": 0.0,
+        "stddev": 0.122716
+      },
+      "position": 87,
+      "unique_non_missing": 2
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "BIGRAM_ENTROPY",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 16.741401,
+        "mean": 14.48165,
+        "median": 14.497573,
+        "min": 6.863745,
+        "stddev": 0.541673
+      },
+      "position": 88,
+      "unique_non_missing": 9086
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "WORD_ENTROPY",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 0.048836,
+        "mean": 0.000148,
+        "median": 0.000112,
+        "min": 1.5e-05,
+        "stddev": 0.000811
+      },
+      "position": 89,
+      "unique_non_missing": 9086
+    },
+    {
+      "inferred_type": "text",
+      "missing": 1141,
+      "missing_pct": 12.554,
+      "name": "GR_BOOK_ID",
+      "non_missing": 7948,
+      "position": 90,
+      "unique_non_missing": 7938
+    },
+    {
+      "inferred_type": "dict_string",
+      "missing": 1141,
+      "missing_pct": 12.554,
+      "name": "RATING_DIST_DICT",
+      "non_missing": 7948,
+      "position": 91,
+      "unique_non_missing": 7539
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "AVG_WORDLENGTH",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 4.611946,
+        "mean": 3.668423,
+        "median": 3.667018,
+        "min": 3.04253,
+        "stddev": 0.17519
+      },
+      "position": 92,
+      "unique_non_missing": 9086
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "bigram_entropy",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 16.896265,
+        "mean": 14.627263,
+        "median": 14.643404,
+        "min": 6.933784,
+        "stddev": 0.553784
+      },
+      "position": 93,
+      "unique_non_missing": 9086
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "word_entropy",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 11.767714,
+        "mean": 9.690709,
+        "median": 9.696602,
+        "min": 6.431315,
+        "stddev": 0.305958
+      },
+      "position": 94,
+      "unique_non_missing": 9086
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 2,
+      "missing_pct": 0.022,
+      "name": "ang_slopes",
+      "non_missing": 9087,
+      "numeric_summary": {
+        "max": 1.658,
+        "mean": 0.002844,
+        "median": 0.001768,
+        "min": -0.688517,
+        "stddev": 0.029044
+      },
+      "position": 95,
+      "unique_non_missing": 8767
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "ang_skews",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 5.320114,
+        "mean": 1.183703,
+        "median": 1.132922,
+        "min": -0.377021,
+        "stddev": 0.38862
+      },
+      "position": 96,
+      "unique_non_missing": 8768
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "ang_kurtoses",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 46.206024,
+        "mean": 2.049141,
+        "median": 1.558193,
+        "min": -3.0,
+        "stddev": 2.147685
+      },
+      "position": 97,
+      "unique_non_missing": 8768
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "ang_overall",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 8.384137,
+        "mean": 3.431301,
+        "median": 3.324952,
+        "min": 1.229444,
+        "stddev": 0.907254
+      },
+      "position": 98,
+      "unique_non_missing": 8764
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 2,
+      "missing_pct": 0.022,
+      "name": "dis_slopes",
+      "non_missing": 9087,
+      "numeric_summary": {
+        "max": 0.17166,
+        "mean": 0.000119,
+        "median": 0.000361,
+        "min": -1.758,
+        "stddev": 0.028048
+      },
+      "position": 99,
+      "unique_non_missing": 8767
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "dis_skews",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 5.908597,
+        "mean": 1.255312,
+        "median": 1.191009,
+        "min": -0.85576,
+        "stddev": 0.449261
+      },
+      "position": 100,
+      "unique_non_missing": 8768
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "dis_kurtoses",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 66.434082,
+        "mean": 2.456862,
+        "median": 1.783028,
+        "min": -3.0,
+        "stddev": 2.870397
+      },
+      "position": 101,
+      "unique_non_missing": 8768
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "dis_overall",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 6.577378,
+        "mean": 2.126283,
+        "median": 2.070629,
+        "min": 0.781611,
+        "stddev": 0.526378
+      },
+      "position": 102,
+      "unique_non_missing": 8764
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 4,
+      "missing_pct": 0.044,
+      "name": "fea_slopes",
+      "non_missing": 9085,
+      "numeric_summary": {
+        "max": 0.417455,
+        "mean": 0.004286,
+        "median": 0.003017,
+        "min": -0.753886,
+        "stddev": 0.017143
+      },
+      "position": 103,
+      "unique_non_missing": 8766
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "fea_skews",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 4.405344,
+        "mean": 1.124929,
+        "median": 1.083069,
+        "min": -0.91523,
+        "stddev": 0.392699
+      },
+      "position": 104,
+      "unique_non_missing": 8767
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "fea_kurtoses",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 33.429683,
+        "mean": 1.894937,
+        "median": 1.401132,
+        "min": -3.0,
+        "stddev": 2.105679
+      },
+      "position": 105,
+      "unique_non_missing": 8767
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "fea_overall",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 11.821609,
+        "mean": 4.65607,
+        "median": 4.492393,
+        "min": 1.266,
+        "stddev": 1.292173
+      },
+      "position": 106,
+      "unique_non_missing": 8764
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 2,
+      "missing_pct": 0.022,
+      "name": "ant_slopes",
+      "non_missing": 9087,
+      "numeric_summary": {
+        "max": 0.7131,
+        "mean": -0.001743,
+        "median": -0.000722,
+        "min": -1.595,
+        "stddev": 0.030506
+      },
+      "position": 107,
+      "unique_non_missing": 8767
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "ant_skews",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 3.161642,
+        "mean": 0.55453,
+        "median": 0.538967,
+        "min": -0.759778,
+        "stddev": 0.239687
+      },
+      "position": 108,
+      "unique_non_missing": 8768
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "ant_kurtoses",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 19.079679,
+        "mean": 0.419423,
+        "median": 0.25572,
+        "min": -3.0,
+        "stddev": 0.837949
+      },
+      "position": 109,
+      "unique_non_missing": 8768
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "ant_overall",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 10.277479,
+        "mean": 5.146588,
+        "median": 5.084066,
+        "min": 1.825773,
+        "stddev": 0.835553
+      },
+      "position": 110,
+      "unique_non_missing": 8764
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 2,
+      "missing_pct": 0.022,
+      "name": "sur_slopes",
+      "non_missing": 9087,
+      "numeric_summary": {
+        "max": 2.851,
+        "mean": 0.001412,
+        "median": 0.000534,
+        "min": -0.2297,
+        "stddev": 0.042962
+      },
+      "position": 111,
+      "unique_non_missing": 8767
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "sur_skews",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 3.643933,
+        "mean": 0.884552,
+        "median": 0.84207,
+        "min": -0.661098,
+        "stddev": 0.336545
+      },
+      "position": 112,
+      "unique_non_missing": 8768
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "sur_kurtoses",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 21.827634,
+        "mean": 1.28233,
+        "median": 0.91001,
+        "min": -3.0,
+        "stddev": 1.58233
+      },
+      "position": 113,
+      "unique_non_missing": 8768
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "sur_overall",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 6.069149,
+        "mean": 2.90686,
+        "median": 2.882236,
+        "min": 0.727,
+        "stddev": 0.470996
+      },
+      "position": 114,
+      "unique_non_missing": 8762
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 2,
+      "missing_pct": 0.022,
+      "name": "sad_slopes",
+      "non_missing": 9087,
+      "numeric_summary": {
+        "max": 1.733,
+        "mean": 0.00373,
+        "median": 0.002168,
+        "min": -0.904486,
+        "stddev": 0.030887
+      },
+      "position": 115,
+      "unique_non_missing": 8767
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "sad_skews",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 4.364502,
+        "mean": 1.005039,
+        "median": 0.967796,
+        "min": -0.271479,
+        "stddev": 0.353646
+      },
+      "position": 116,
+      "unique_non_missing": 8768
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "sad_kurtoses",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 38.716747,
+        "mean": 1.562166,
+        "median": 1.161151,
+        "min": -3.0,
+        "stddev": 1.817291
+      },
+      "position": 117,
+      "unique_non_missing": 8768
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "sad_overall",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 10.511698,
+        "mean": 4.148319,
+        "median": 4.067827,
+        "min": 1.588931,
+        "stddev": 0.854213
+      },
+      "position": 118,
+      "unique_non_missing": 8764
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 2,
+      "missing_pct": 0.022,
+      "name": "joy_slopes",
+      "non_missing": 9087,
+      "numeric_summary": {
+        "max": 1.294,
+        "mean": -0.002478,
+        "median": -0.002122,
+        "min": -0.5838,
+        "stddev": 0.026956
+      },
+      "position": 119,
+      "unique_non_missing": 8767
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "joy_skews",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 4.269286,
+        "mean": 0.76733,
+        "median": 0.73891,
+        "min": -1.119323,
+        "stddev": 0.310408
+      },
+      "position": 120,
+      "unique_non_missing": 8767
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "joy_kurtoses",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 35.759168,
+        "mean": 0.892495,
+        "median": 0.592468,
+        "min": -3.0,
+        "stddev": 1.315582
+      },
+      "position": 121,
+      "unique_non_missing": 8768
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "joy_overall",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 17.890171,
+        "mean": 6.101496,
+        "median": 5.868331,
+        "min": 1.71942,
+        "stddev": 1.612868
+      },
+      "position": 122,
+      "unique_non_missing": 8766
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 2,
+      "missing_pct": 0.022,
+      "name": "HURST_SYUZHET",
+      "non_missing": 9087,
+      "numeric_summary": {
+        "max": 0.8,
+        "mean": 0.625525,
+        "median": 0.62,
+        "min": 0.06,
+        "stddev": 0.040158
+      },
+      "position": 123,
+      "unique_non_missing": 37
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "TTR_VERB",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 1.0,
+        "mean": 0.190537,
+        "median": 0.181189,
+        "min": 0.054235,
+        "stddev": 0.062286
+      },
+      "position": 124,
+      "unique_non_missing": 9068
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "TTR_NOUN",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 0.928571,
+        "mean": 0.239318,
+        "median": 0.234253,
+        "min": 0.062941,
+        "stddev": 0.060379
+      },
+      "position": 125,
+      "unique_non_missing": 9077
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "FREQ_OF",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 0.046851,
+        "mean": 0.017665,
+        "median": 0.016975,
+        "min": 0.000696,
+        "stddev": 0.004673
+      },
+      "position": 126,
+      "unique_non_missing": 9084
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "FREQ_THAT",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 0.023878,
+        "mean": 0.009809,
+        "median": 0.009556,
+        "min": 0.0,
+        "stddev": 0.002607
+      },
+      "position": 127,
+      "unique_non_missing": 9081
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "self_model_ppl",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 5940.5679,
+        "mean": 67.859903,
+        "median": 58.9007,
+        "min": 16.307,
+        "stddev": 71.42457
+      },
+      "position": 128,
+      "unique_non_missing": 9037
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "gpt2_ppl",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 455.5032,
+        "mean": 28.905844,
+        "median": 27.3515,
+        "min": 6.6862,
+        "stddev": 10.190402
+      },
+      "position": 129,
+      "unique_non_missing": 8911
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "gpt2-xl_ppl",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 354.7077,
+        "mean": 18.300359,
+        "median": 17.2371,
+        "min": 5.0909,
+        "stddev": 7.402886
+      },
+      "position": 130,
+      "unique_non_missing": 8787
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "VERB_NOUN_RATIO",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 2.011316,
+        "mean": 0.924053,
+        "median": 0.914457,
+        "min": 0.142857,
+        "stddev": 0.15219
+      },
+      "position": 131,
+      "unique_non_missing": 9080
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "ADV_VERB_RATIO",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 0.816173,
+        "mean": 0.387307,
+        "median": 0.383617,
+        "min": 0.0,
+        "stddev": 0.066328
+      },
+      "position": 132,
+      "unique_non_missing": 9074
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "PERC_ACTIVE_VERBS",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 88619.0,
+        "mean": 14296.160634,
+        "median": 12569.0,
+        "min": 2.0,
+        "stddev": 7880.074833
+      },
+      "position": 133,
+      "unique_non_missing": 7384
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "PASSIVE_ACTIVE_RATIO",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 0.216138,
+        "mean": 0.041562,
+        "median": 0.038867,
+        "min": 0.0,
+        "stddev": 0.015468
+      },
+      "position": 134,
+      "unique_non_missing": 9054
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "NOMINAL_VERB_RATIO",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 8.5,
+        "mean": 1.51497,
+        "median": 1.486588,
+        "min": 0.667746,
+        "stddev": 0.27291
+      },
+      "position": 135,
+      "unique_non_missing": 9083
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "NYT_BESTSELLERS",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 1.0,
+        "mean": 0.016944,
+        "median": 0.0,
+        "min": 0.0,
+        "stddev": 0.12906
+      },
+      "position": 136,
+      "unique_non_missing": 2
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "BESTSELLERS",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 1.0,
+        "mean": 0.025085,
+        "median": 0.0,
+        "min": 0.0,
+        "stddev": 0.156384
+      },
+      "position": 137,
+      "unique_non_missing": 2
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "PRIZES",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 1.0,
+        "mean": 0.015843,
+        "median": 0.0,
+        "min": 0.0,
+        "stddev": 0.124869
+      },
+      "position": 138,
+      "unique_non_missing": 2
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "GENRE_PR",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 1.0,
+        "mean": 0.030476,
+        "median": 0.0,
+        "min": 0.0,
+        "stddev": 0.171894
+      },
+      "position": 139,
+      "unique_non_missing": 2
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "NORTON",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 1.0,
+        "mean": 0.044009,
+        "median": 0.0,
+        "min": 0.0,
+        "stddev": 0.205116
+      },
+      "position": 140,
+      "unique_non_missing": 2
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "CANON",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 1.0,
+        "mean": 0.067994,
+        "median": 0.0,
+        "min": 0.0,
+        "stddev": 0.251736
+      },
+      "position": 141,
+      "unique_non_missing": 2
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "CANON_ALL",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 1.0,
+        "mean": 0.124766,
+        "median": 0.0,
+        "min": 0.0,
+        "stddev": 0.330454
+      },
+      "position": 142,
+      "unique_non_missing": 2
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "NONCANON",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 1.0,
+        "mean": 0.875234,
+        "median": 1.0,
+        "min": 0.0,
+        "stddev": 0.330454
+      },
+      "position": 143,
+      "unique_non_missing": 2
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "PENGUIN_CL",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 1.0,
+        "mean": 0.008472,
+        "median": 0.0,
+        "min": 0.0,
+        "stddev": 0.091652
+      },
+      "position": 144,
+      "unique_non_missing": 2
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "APPENT_SYUZHET",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 2.227306,
+        "mean": 1.878769,
+        "median": 1.891859,
+        "min": 0.182322,
+        "stddev": 0.136262
+      },
+      "position": 145,
+      "unique_non_missing": 9082
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "mean_con",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 3.205905,
+        "mean": 2.713201,
+        "median": 2.714331,
+        "min": 1.9175,
+        "stddev": 0.087642
+      },
+      "position": 146,
+      "unique_non_missing": 9083
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "mean_val",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 0.643312,
+        "mean": 0.581502,
+        "median": 0.580961,
+        "min": 0.487271,
+        "stddev": 0.016789
+      },
+      "position": 147,
+      "unique_non_missing": 9086
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "mean_aro",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 0.484611,
+        "mean": 0.431039,
+        "median": 0.430761,
+        "min": 0.370185,
+        "stddev": 0.012492
+      },
+      "position": 148,
+      "unique_non_missing": 9086
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "mean_dom",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 0.595922,
+        "mean": 0.504347,
+        "median": 0.503734,
+        "min": 0.403054,
+        "stddev": 0.014917
+      },
+      "position": 149,
+      "unique_non_missing": 9086
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "std_con",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 0.496832,
+        "mean": 0.303563,
+        "median": 0.303575,
+        "min": 0.039686,
+        "stddev": 0.03627
+      },
+      "position": 150,
+      "unique_non_missing": 9083
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "std_val",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 0.107213,
+        "mean": 0.085216,
+        "median": 0.085539,
+        "min": 0.04305,
+        "stddev": 0.005656
+      },
+      "position": 151,
+      "unique_non_missing": 9086
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "std_aro",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 0.087339,
+        "mean": 0.071064,
+        "median": 0.071408,
+        "min": 0.034193,
+        "stddev": 0.004631
+      },
+      "position": 152,
+      "unique_non_missing": 9086
+    },
+    {
+      "inferred_type": "numeric",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "name": "std_dom",
+      "non_missing": 9089,
+      "numeric_summary": {
+        "max": 0.085189,
+        "mean": 0.065171,
+        "median": 0.065352,
+        "min": 0.031552,
+        "stddev": 0.004283
+      },
+      "position": 153,
+      "unique_non_missing": 9086
+    }
+  ],
+  "dataset": {
+    "bytes": 14207142,
+    "citation": "Bizzoni, Y., Feldkamp, P., Nielbo, K., Lassen, I.-M., & Thomsen, M. (2024). FabulaNet Literary Quality Dataset. CLARIN-DK-UCPH Centre Repository. http://hdl.handle.net/20.500.12115/56",
+    "handle": "20.500.12115/56",
+    "landing_url": "https://repository.clarin.dk/items/3297b2ff-39e1-4709-9011-1e7c7febe172",
+    "license": "CC BY-NC-ND 4.0 (non-redistributable by default; see manifest and README)",
+    "local_path": "data/cache/fabulanet/CHICAGO_MEASURES_FEB24.xlsx",
+    "md5_expected": "dbae19635d051bac7f269da1f42138dd",
+    "sha256": "73c0b960dc83198838606b03032e9f8dc097027144f8a673543e18af4dabee15",
+    "source_url": "https://repository.clarin.dk/server/api/core/bitstreams/4be01919-3517-40f5-a557-add048f340fc/content",
+    "version": "FabulaNet Literary Quality Dataset / Chicago Corpus, CHICAGO_MEASURES_FEB24.xlsx"
+  },
+  "duplicates": {
+    "BOOK_ID": {
+      "available": true,
+      "duplicate_key_count": 3,
+      "duplicate_record_excess": 3,
+      "examples": [
+        {
+          "count": 2,
+          "value": "20015"
+        },
+        {
+          "count": 2,
+          "value": "20402"
+        },
+        {
+          "count": 2,
+          "value": "21056"
+        }
+      ],
+      "non_missing": 9089,
+      "unique": 9086
+    },
+    "FILENAME": {
+      "available": true,
+      "duplicate_key_count": 3,
+      "duplicate_record_excess": 3,
+      "examples": [
+        {
+          "count": 2,
+          "value": "00020015.txt"
+        },
+        {
+          "count": 2,
+          "value": "00020402.txt"
+        },
+        {
+          "count": 2,
+          "value": "00021056.txt"
+        }
+      ],
+      "non_missing": 9089,
+      "unique": 9086
+    },
+    "GR_BOOK_ID": {
+      "available": true,
+      "duplicate_key_count": 10,
+      "duplicate_record_excess": 10,
+      "examples": [
+        {
+          "count": 2,
+          "value": "126675.The_Nine_Tailors"
+        },
+        {
+          "count": 2,
+          "value": "1765860.The_Last_Fair_Deal_Going_Down"
+        },
+        {
+          "count": 2,
+          "value": "21116632-the-cruise-of-the-jasper-b"
+        },
+        {
+          "count": 2,
+          "value": "2664286-eight-keys-to-eden"
+        },
+        {
+          "count": 2,
+          "value": "2994550-padre-ignacio-or-the-song-of-temptation"
+        },
+        {
+          "count": 2,
+          "value": "48214.The_Song_of_the_Lark"
+        },
+        {
+          "count": 2,
+          "value": "50854.Between_Planets"
+        },
+        {
+          "count": 2,
+          "value": "52892857-the-color-purple"
+        },
+        {
+          "count": 2,
+          "value": "6531608-alcatraz"
+        },
+        {
+          "count": 2,
+          "value": "828299.The_Call_of_the_Canyon"
+        }
+      ],
+      "non_missing": 7948,
+      "unique": 7938
+    },
+    "TITLE_AUTHOR": {
+      "available": true,
+      "duplicate_key_count": 12,
+      "duplicate_record_excess": 12,
+      "examples": [
+        {
+          "author": "frederick schiller faust",
+          "count": 2,
+          "title": "alcatraz"
+        },
+        {
+          "author": "robert a heinlein",
+          "count": 2,
+          "title": "between planets"
+        },
+        {
+          "author": "alan paton",
+          "count": 2,
+          "title": "cry the beloved country"
+        },
+        {
+          "author": "mark clifton",
+          "count": 2,
+          "title": "eight keys to eden"
+        },
+        {
+          "author": "henry van dyke",
+          "count": 2,
+          "title": "fisherman s luck and some other uncertain things"
+        },
+        {
+          "author": "willa cather",
+          "count": 2,
+          "title": "my antonia"
+        },
+        {
+          "author": "alice walker",
+          "count": 2,
+          "title": "the color purple"
+        },
+        {
+          "author": "don marquis",
+          "count": 2,
+          "title": "the cruise of the jasper b"
+        },
+        {
+          "author": "david rhodes",
+          "count": 2,
+          "title": "the last fair deal going down"
+        },
+        {
+          "author": "dorothy l sayers",
+          "count": 2,
+          "title": "the nine tailors"
+        }
+      ],
+      "unique": 9077
+    }
+  },
+  "generated_by": "experiments/fabulanet/scripts/fabulanet_tool.py",
+  "history": {
+    "columns": 153,
+    "columns_with_missing": 55,
+    "constants_or_low_variation": [
+      "CLEAN?",
+      "GENRE_2",
+      "HUGO",
+      "GOODREADS_BEST_20TH_CENTURY",
+      "LOCUS_HORROR",
+      "LOCUS_SCIFI",
+      "LOCUS_FANTASY",
+      "NEBULA",
+      "BRAM_STOKER_AWARD",
+      "BFA",
+      "WORLD_FANTASY_AWARD",
+      "MYTHOPOEIC_AWARDS",
+      "PHILIP_K_DICK_AWARD",
+      "J_W_CAMPBELL_AWARD",
+      "PROMETHEUS_AWARD",
+      "PENGUIN_CLASSICS_SERIES_AUTHORBASED"
+    ],
+    "fully_missing_columns": [],
+    "missing_cells": 193286,
+    "rows": 9089,
+    "total_cells": 1390617
+  },
+  "identifier_fields": [
+    "BOOK_ID",
+    "FILENAME",
+    "AUTH_ID",
+    "GR_BOOK_ID"
+  ],
+  "notes": [
+    "Dataset row-level values are not committed to the repository; this inventory contains schema and completeness metadata only.",
+    "Some columns present in the workbook are undocumented in corpus_description.md and are marked unresolved in the crosswalk.",
+    "Blank target cells are preserved as missing values, never converted to zero/negative labels.",
+    "The workbook has 9,089 data rows; project narrative text mentions 'more than 9000'/'9088' novels. The exact downloaded file is the source of truth."
+  ],
+  "schema_version": "0.1",
+  "target_coverage": {
+    "AUDIBLE_AVG_RATING": {
+      "definition_status": "documented",
+      "missing": 8427,
+      "non_missing": 662,
+      "present": true,
+      "target_family": "reader_reception"
+    },
+    "AUDIBLE_RATING_COUNT": {
+      "definition_status": "documented",
+      "missing": 8427,
+      "non_missing": 662,
+      "present": true,
+      "target_family": "reader_reception"
+    },
+    "AUTH_PageRank": {
+      "definition_status": "documented",
+      "missing": 0,
+      "non_missing": 9089,
+      "present": true,
+      "target_family": "critical_recognition"
+    },
+    "AVG_RATING": {
+      "definition_status": "documented",
+      "missing": 22,
+      "non_missing": 9067,
+      "present": true,
+      "target_family": "reader_reception"
+    },
+    "BESTSELLERS": {
+      "definition_status": "documented",
+      "missing": 0,
+      "non_missing": 9089,
+      "present": true,
+      "target_family": "reader_reception"
+    },
+    "BFA": {
+      "definition_status": "documented",
+      "missing": 9086,
+      "non_missing": 3,
+      "present": true,
+      "target_family": "critical_recognition"
+    },
+    "BRAM_STOKER_AWARD": {
+      "definition_status": "documented",
+      "missing": 9074,
+      "non_missing": 15,
+      "present": true,
+      "target_family": "critical_recognition"
+    },
+    "CANON": {
+      "definition_status": "documented",
+      "missing": 0,
+      "non_missing": 9089,
+      "present": true,
+      "target_family": "canonisation"
+    },
+    "CANON_ALL": {
+      "definition_status": "documented",
+      "missing": 0,
+      "non_missing": 9089,
+      "present": true,
+      "target_family": "canonisation"
+    },
+    "EDGAR_AWARDS": {
+      "definition_status": "documented",
+      "missing": 0,
+      "non_missing": 9089,
+      "present": true,
+      "target_family": "critical_recognition"
+    },
+    "FANTASY_AWARDS": {
+      "definition_status": "documented",
+      "missing": 0,
+      "non_missing": 9089,
+      "present": true,
+      "target_family": "critical_recognition"
+    },
+    "GENRE_PR": {
+      "definition_status": "documented",
+      "missing": 0,
+      "non_missing": 9089,
+      "present": true,
+      "target_family": "critical_recognition"
+    },
+    "GOODREADS_BEST_20TH_CENTURY": {
+      "definition_status": "documented",
+      "missing": 9046,
+      "non_missing": 43,
+      "present": true,
+      "target_family": "reader_reception"
+    },
+    "GOODREADS_CLASSICS": {
+      "definition_status": "documented",
+      "missing": 0,
+      "non_missing": 9089,
+      "present": true,
+      "target_family": "canonisation"
+    },
+    "GOODREADS_PRODUCT": {
+      "definition_status": "unresolved",
+      "missing": 171,
+      "non_missing": 8918,
+      "present": true,
+      "target_family": "reader_reception"
+    },
+    "HORROR_AWARDS": {
+      "definition_status": "documented",
+      "missing": 0,
+      "non_missing": 9089,
+      "present": true,
+      "target_family": "critical_recognition"
+    },
+    "HUGO": {
+      "definition_status": "documented",
+      "missing": 8993,
+      "non_missing": 96,
+      "present": true,
+      "target_family": "critical_recognition"
+    },
+    "J_W_CAMPBELL_AWARD": {
+      "definition_status": "documented",
+      "missing": 9054,
+      "non_missing": 35,
+      "present": true,
+      "target_family": "critical_recognition"
+    },
+    "LIBRARIES": {
+      "definition_status": "documented",
+      "missing": 0,
+      "non_missing": 9089,
+      "present": true,
+      "target_family": "critical_recognition"
+    },
+    "LOCUS_FANTASY": {
+      "definition_status": "documented",
+      "missing": 9083,
+      "non_missing": 6,
+      "present": true,
+      "target_family": "critical_recognition"
+    },
+    "LOCUS_HORROR": {
+      "definition_status": "documented",
+      "missing": 9084,
+      "non_missing": 5,
+      "present": true,
+      "target_family": "critical_recognition"
+    },
+    "LOCUS_SCIFI": {
+      "definition_status": "documented",
+      "missing": 9077,
+      "non_missing": 12,
+      "present": true,
+      "target_family": "critical_recognition"
+    },
+    "MYTHOPOEIC_AWARDS": {
+      "definition_status": "documented",
+      "missing": 9084,
+      "non_missing": 5,
+      "present": true,
+      "target_family": "critical_recognition"
+    },
+    "NBA": {
+      "definition_status": "documented",
+      "missing": 0,
+      "non_missing": 9089,
+      "present": true,
+      "target_family": "critical_recognition"
+    },
+    "NEBULA": {
+      "definition_status": "documented",
+      "missing": 8997,
+      "non_missing": 92,
+      "present": true,
+      "target_family": "critical_recognition"
+    },
+    "NOBEL": {
+      "definition_status": "documented",
+      "missing": 0,
+      "non_missing": 9089,
+      "present": true,
+      "target_family": "critical_recognition"
+    },
+    "NONCANON": {
+      "definition_status": "unresolved",
+      "missing": 0,
+      "non_missing": 9089,
+      "present": true,
+      "target_family": "canonisation"
+    },
+    "NORTON": {
+      "definition_status": "documented",
+      "missing": 0,
+      "non_missing": 9089,
+      "present": true,
+      "target_family": "canonisation"
+    },
+    "NORTON_AMERICAN": {
+      "definition_status": "documented",
+      "missing": 0,
+      "non_missing": 9089,
+      "present": true,
+      "target_family": "canonisation"
+    },
+    "NORTON_ENGLISH": {
+      "definition_status": "documented",
+      "missing": 0,
+      "non_missing": 9089,
+      "present": true,
+      "target_family": "canonisation"
+    },
+    "NYT_BESTSELLERS": {
+      "definition_status": "documented",
+      "missing": 0,
+      "non_missing": 9089,
+      "present": true,
+      "target_family": "reader_reception"
+    },
+    "OPENSYLLABUS": {
+      "definition_status": "documented",
+      "missing": 0,
+      "non_missing": 9089,
+      "present": true,
+      "target_family": "canonisation"
+    },
+    "PENGUIN_CL": {
+      "definition_status": "unresolved",
+      "missing": 0,
+      "non_missing": 9089,
+      "present": true,
+      "target_family": "canonisation"
+    },
+    "PENGUIN_CLASSICS_SERIES_AUTHORBASED": {
+      "definition_status": "documented",
+      "missing": 8754,
+      "non_missing": 335,
+      "present": true,
+      "target_family": "canonisation"
+    },
+    "PENGUIN_CLASSICS_SERIES_TITLEBASED": {
+      "definition_status": "documented",
+      "missing": 0,
+      "non_missing": 9089,
+      "present": true,
+      "target_family": "canonisation"
+    },
+    "PHILIP_K_DICK_AWARD": {
+      "definition_status": "documented",
+      "missing": 9085,
+      "non_missing": 4,
+      "present": true,
+      "target_family": "critical_recognition"
+    },
+    "PRIZES": {
+      "definition_status": "documented",
+      "missing": 0,
+      "non_missing": 9089,
+      "present": true,
+      "target_family": "critical_recognition"
+    },
+    "PROMETHEUS_AWARD": {
+      "definition_status": "documented",
+      "missing": 9069,
+      "non_missing": 20,
+      "present": true,
+      "target_family": "critical_recognition"
+    },
+    "PUBLISHERS_WEEKLY_BESTSELLERS": {
+      "definition_status": "documented",
+      "missing": 0,
+      "non_missing": 9089,
+      "present": true,
+      "target_family": "reader_reception"
+    },
+    "PULITZER": {
+      "definition_status": "documented",
+      "missing": 0,
+      "non_missing": 9089,
+      "present": true,
+      "target_family": "critical_recognition"
+    },
+    "RATING_COUNT": {
+      "definition_status": "documented",
+      "missing": 22,
+      "non_missing": 9067,
+      "present": true,
+      "target_family": "reader_reception"
+    },
+    "RATING_DIST_DICT": {
+      "definition_status": "documented",
+      "missing": 1141,
+      "non_missing": 7948,
+      "present": true,
+      "target_family": "reader_reception"
+    },
+    "ROMANTIC_AWARDS": {
+      "definition_status": "documented",
+      "missing": 0,
+      "non_missing": 9089,
+      "present": true,
+      "target_family": "critical_recognition"
+    },
+    "SCIFI_AWARDS": {
+      "definition_status": "documented",
+      "missing": 0,
+      "non_missing": 9089,
+      "present": true,
+      "target_family": "critical_recognition"
+    },
+    "TRANSLATIONES": {
+      "definition_status": "documented",
+      "missing": 0,
+      "non_missing": 9089,
+      "present": true,
+      "target_family": "critical_recognition"
+    },
+    "WORLD_FANTASY_AWARD": {
+      "definition_status": "documented",
+      "missing": 9061,
+      "non_missing": 28,
+      "present": true,
+      "target_family": "critical_recognition"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "feature_comparison": {
+    "conceptually_related_pairs": 4,
+    "directly_comparable_pairs": 4,
+    "eligible_matched_works": 1,
+    "notes": [
+      "Feature values are paired per verified matched work; unavailable values remain blank and are never imputed as zero.",
+      "Directly comparable formulas still depend on implementation details (tokenization, syllable counting), so differences quantify implementation plus sample variation, not ground-truth error.",
+      "Conceptually related features with different units/procedures are shown for audit but are not claimed numerically interchangeable."
+    ],
+    "paired_rows": 8
+  },
+  "schema_version": "0.1",
+  "target_associations": {
+    "association_rows": 691,
+    "confounder_adjustment": "Not run in the current pilot because the verified matched sample is too small.",
+    "eligible_matched_works": 1,
+    "estimable_rows": 0,
+    "grouping": "Author-grouped permutation and bootstrap where estimable; works by the same author are not treated as independent evidence.",
+    "multiple_testing_correction": "Benjamini-Hochberg FDR q-values across all target×feature tests in this output.",
+    "notes": [
+      "No causal claim is made from observational associations.",
+      "Null and not-estimable results are retained and reported.",
+      "Missing labels are excluded pairwise per target and never treated as negative labels."
+    ],
+    "paired_works_used": 1
+  }
+}

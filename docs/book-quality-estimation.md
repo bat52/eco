@@ -222,6 +222,55 @@ contains `feature_table.json`, `feature_table.csv`, `manifest.json`, and
 `summary.md`. Evaluation output contains `evaluation_report.json`, `summary.md`,
 `model_comparison.csv`, `subgroup_metrics.csv`, and `predictions.csv`.
 
+## Phase 5B — FabulaNet research status and updated priorities
+
+The Phase 5B FabulaNet research experiment lives in
+[`experiments/fabulanet/`](../experiments/fabulanet/README.md). It inventories the
+CLARIN-DK FabulaNet Literary Quality Dataset (`20.500.12115/56`, workbook
+`CHICAGO_MEASURES_FEB24.xlsx`, CC BY-NC-ND 4.0), documents separate target
+families, crosswalks FabulaNet features against ECO v0.1 constructs, and matches
+the committed `reports/` corpus against FabulaNet titles/authors.
+
+Current pilot finding: only **1** of 26 title/author report records is a manually
+verified work-level match (The Velveteen Rabbit), and its edition/text identity is
+unverified. Target associations are therefore not estimable (n=1), and Stage B6
+incremental prediction was stopped by the documented decision gate. Evidence:
+
+- [`results/findings.md`](../experiments/fabulanet/results/findings.md)
+- [`results/decision_record.md`](../experiments/fabulanet/results/decision_record.md)
+- [`results/comparison_findings.md`](../experiments/fabulanet/results/comparison_findings.md)
+- [`results/feature_crosswalk.csv`](../experiments/fabulanet/results/feature_crosswalk.csv)
+- [`results/feature_gaps.md`](../experiments/fabulanet/results/feature_gaps.md)
+
+Updated Phase 5A priorities based on this evidence:
+
+1. **Expand verified matched coverage first.** Before exploratory modeling, aim
+   for at least 50–100 works that intersect FabulaNet/Chicago with confirmed
+   source/edition identity and provenance hashes. Most committed reports are
+   pre-1924 short stories/plays/poems or Wattpad texts, while FabulaNet covers
+   1880–2000 US-published novels selected by library holdings.
+2. **Collect independent human `literary_merit` annotations** under the existing
+   rubric protocol. FabulaNet's Goodreads ratings, library holdings, awards, and
+   canon lists are separate reception/recognition/canonisation proxies and must
+   not be treated as human literary-merit labels.
+3. **Test ECO-unique feature families only after matching.** Paragraph/dialogue
+   and repetition diagnostics appear absent from FabulaNet's published feature
+   table; test their incremental value with author-held-out splits against
+   metadata-only and FabulaNet baselines. The directly comparable formula set is
+   currently limited to document-level readability formulas (Flesch, ARI, SMOG),
+   with lexical MATTR/MSTTR and word count treated as conceptually related only.
+4. **Keep target families separate** in every analysis: reader reception,
+   institutional/critical recognition, and canonisation (see
+   [`results/target_dictionary.json`](../experiments/fabulanet/results/target_dictionary.json)
+   and [`results/sampling_bias.md`](../experiments/fabulanet/results/sampling_bias.md)).
+5. **Do not add FabulaNet features automatically.** Sentiment/emotion arcs,
+   semantic/VAD summaries, perplexity, and parser-based syntax are candidate
+   future analyzers only after licensing, language-support, evidence-span, and
+   incremental-value review (see
+   [`results/feature_gaps.md`](../experiments/fabulanet/results/feature_gaps.md)).
+
+No production ECO metric or composite literary-quality score was added by Phase 5B.
+
 ## Acceptance checks
 
 - Raw reports are untouched; provenance and hashes are preserved in the feature

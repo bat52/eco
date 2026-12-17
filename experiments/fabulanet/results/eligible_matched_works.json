@@ -1,0 +1,28 @@
+{
+  "dataset_sha256": "73c0b960dc83198838606b03032e9f8dc097027144f8a673543e18af4dabee15",
+  "eligible_descriptive_work_count": 1,
+  "eligible_inferential_work_count": 0,
+  "frozen": true,
+  "manual_matches_file": "experiments/fabulanet/matches/verified_matches.csv",
+  "min_eligible_matched_works_for_b6": 20,
+  "notes": [
+    "Frozen list for the current pilot; regenerate explicitly when new reports or manual verifications are added.",
+    "Only manually verified matches are eligible. Edition/text identity is recorded separately from work identity."
+  ],
+  "schema_version": "0.1",
+  "works": [
+    {
+      "eco_author": "Margery Williams Bianco",
+      "eco_record_id": "book-e99c5f0838d6",
+      "eco_title": "The Velveteen Rabbit",
+      "edition_identity_verified": false,
+      "eligible_for_descriptive_comparison": true,
+      "eligible_for_inferential_modeling": false,
+      "fabula_author": "Margery Williams Bianco",
+      "fabula_book_id": 4647,
+      "fabula_title": "the velveteen rabbit",
+      "match_status": "verified",
+      "work_identity_verified": true
+    }
+  ]
+}

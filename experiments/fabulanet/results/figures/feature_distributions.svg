@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420">
+<rect width="100%" height="100%" fill="white"/>
+<text x="450.0" y="24" text-anchor="middle" font-family="sans-serif" font-size="16">FabulaNet readability feature distributions (all rows)</text>
+<text x="40" y="47" font-family="sans-serif" font-size="12">READABILITY_FLESCH_EASE (n=8919)</text>
+<rect x="40.00" y="174.98" width="17.00" height="0.02" fill="#72b7b2"/>
+<rect x="58.00" y="175.00" width="17.00" height="0.00" fill="#72b7b2"/>
+<rect x="76.00" y="175.00" width="17.00" height="0.00" fill="#72b7b2"/>
+<rect x="94.00" y="175.00" width="17.00" height="0.00" fill="#72b7b2"/>
+<rect x="112.00" y="175.00" width="17.00" height="0.00" fill="#72b7b2"/>
+<rect x="130.00" y="175.00" width="17.00" height="0.00" fill="#72b7b2"/>
+<rect x="148.00" y="175.00" width="17.00" height="0.00" fill="#72b7b2"/>
+<rect x="166.00" y="175.00" width="17.00" height="0.00" fill="#72b7b2"/>
+<rect x="184.00" y="175.00" width="17.00" height="0.00" fill="#72b7b2"/>
+<rect x="202.00" y="175.00" width="17.00" height="0.00" fill="#72b7b2"/>
+<rect x="220.00" y="174.96" width="17.00" height="0.04" fill="#72b7b2"/>
+<rect x="238.00" y="174.98" width="17.00" height="0.02" fill="#72b7b2"/>
+<rect x="256.00" y="175.00" width="17.00" height="0.00" fill="#72b7b2"/>
+<rect x="274.00" y="174.94" width="17.00" height="0.06" fill="#72b7b2"/>
+<rect x="292.00" y="174.75" width="17.00" height="0.25" fill="#72b7b2"/>
+<rect x="310.00" y="174.14" width="17.00" height="0.86" fill="#72b7b2"/>
+<rect x="328.00" y="167.10" width="17.00" height="7.90" fill="#72b7b2"/>
+<rect x="346.00" y="132.94" width="17.00" height="42.06" fill="#72b7b2"/>
+<rect x="364.00" y="65.00" width="17.00" height="110.00" fill="#72b7b2"/>
+<rect x="382.00" y="153.65" width="17.00" height="21.35" fill="#72b7b2"/>
+<text x="40" y="191" font-family="sans-serif" font-size="10">-75.50</text>
+<text x="370" y="191" font-family="sans-serif" font-size="10">98.14</text>
+<text x="470" y="47" font-family="sans-serif" font-size="12">READABILITY_FLESCH_GRADE (n=8919)</text>
+<rect x="470.00" y="65.00" width="17.00" height="110.00" fill="#72b7b2"/>
+<rect x="488.00" y="83.95" width="17.00" height="91.05" fill="#72b7b2"/>
+<rect x="506.00" y="166.97" width="17.00" height="8.03" fill="#72b7b2"/>
+<rect x="524.00" y="174.43" width="17.00" height="0.57" fill="#72b7b2"/>
+<rect x="542.00" y="174.81" width="17.00" height="0.19" fill="#72b7b2"/>
+<rect x="560.00" y="174.93" width="17.00" height="0.07" fill="#72b7b2"/>
+<rect x="578.00" y="175.00" width="17.00" height="0.00" fill="#72b7b2"/>
+<rect x="596.00" y="174.98" width="17.00" height="0.02" fill="#72b7b2"/>
+<rect x="614.00" y="175.00" width="17.00" height="0.00" fill="#72b7b2"/>
+<rect x="632.00" y="174.95" width="17.00" height="0.05" fill="#72b7b2"/>
+<rect x="650.00" y="175.00" width="17.00" height="0.00" fill="#72b7b2"/>
+<rect x="668.00" y="175.00" width="17.00" height="0.00" fill="#72b7b2"/>
+<rect x="686.00" y="175.00" width="17.00" height="0.00" fill="#72b7b2"/>
+<rect x="704.00" y="175.00" width="17.00" height="0.00" fill="#72b7b2"/>
+<rect x="722.00" y="175.00" width="17.00" height="0.00" fill="#72b7b2"/>
+<rect x="740.00" y="175.00" width="17.00" height="0.00" fill="#72b7b2"/>
+<rect x="758.00" y="175.00" width="17.00" height="0.00" fill="#72b7b2"/>
+<rect x="776.00" y="175.00" width="17.00" height="0.00" fill="#72b7b2"/>
+<rect x="794.00" y="175.00" width="17.00" height="0.00" fill="#72b7b2"/>
+<rect x="812.00" y="174.98" width="17.00" height="0.02" fill="#72b7b2"/>
+<text x="470" y="191" font-family="sans-serif" font-size="10">1.70</text>
+<text x="800" y="191" font-family="sans-serif" font-size="10">66.00</text>
+<text x="40" y="227" font-family="sans-serif" font-size="12">READABILITY_SMOG (n=8919)</text>
+<rect x="40.00" y="353.24" width="17.00" height="1.76" fill="#72b7b2"/>
+<rect x="58.00" y="337.68" width="17.00" height="17.32" fill="#72b7b2"/>
+<rect x="76.00" y="296.94" width="17.00" height="58.06" fill="#72b7b2"/>
+<rect x="94.00" y="245.00" width="17.00" height="110.00" fill="#72b7b2"/>
+<rect x="112.00" y="279.43" width="17.00" height="75.57" fill="#72b7b2"/>
+<rect x="130.00" y="313.34" width="17.00" height="41.66" fill="#72b7b2"/>
+<rect x="148.00" y="339.69" width="17.00" height="15.31" fill="#72b7b2"/>
+<rect x="166.00" y="350.63" width="17.00" height="4.37" fill="#72b7b2"/>
+<rect x="184.00" y="352.98" width="17.00" height="2.02" fill="#72b7b2"/>
+<rect x="202.00" y="354.45" width="17.00" height="0.55" fill="#72b7b2"/>
+<rect x="220.00" y="354.71" width="17.00" height="0.29" fill="#72b7b2"/>
+<rect x="238.00" y="354.82" width="17.00" height="0.18" fill="#72b7b2"/>
+<rect x="256.00" y="354.93" width="17.00" height="0.07" fill="#72b7b2"/>
+<rect x="274.00" y="354.89" width="17.00" height="0.11" fill="#72b7b2"/>
+<rect x="292.00" y="355.00" width="17.00" height="0.00" fill="#72b7b2"/>
+<rect x="310.00" y="354.96" width="17.00" height="0.04" fill="#72b7b2"/>
+<rect x="328.00" y="355.00" width="17.00" height="0.00" fill="#72b7b2"/>
+<rect x="346.00" y="355.00" width="17.00" height="0.00" fill="#72b7b2"/>
+<rect x="364.00" y="355.00" width="17.00" height="0.00" fill="#72b7b2"/>
+<rect x="382.00" y="354.96" width="17.00" height="0.04" fill="#72b7b2"/>
+<text x="40" y="371" font-family="sans-serif" font-size="10">5.20</text>
+<text x="370" y="371" font-family="sans-serif" font-size="10">20.40</text>
+<text x="470" y="227" font-family="sans-serif" font-size="12">READABILITY_ARI (n=8919)</text>
+<rect x="470.00" y="282.95" width="17.00" height="72.05" fill="#72b7b2"/>
+<rect x="488.00" y="245.00" width="17.00" height="110.00" fill="#72b7b2"/>
+<rect x="506.00" y="346.71" width="17.00" height="8.29" fill="#72b7b2"/>
+<rect x="524.00" y="354.51" width="17.00" height="0.49" fill="#72b7b2"/>
+<rect x="542.00" y="354.83" width="17.00" height="0.17" fill="#72b7b2"/>
+<rect x="560.00" y="354.96" width="17.00" height="0.04" fill="#72b7b2"/>
+<rect x="578.00" y="355.00" width="17.00" height="0.00" fill="#72b7b2"/>
+<rect x="596.00" y="354.98" width="17.00" height="0.02" fill="#72b7b2"/>
+<rect x="614.00" y="355.00" width="17.00" height="0.00" fill="#72b7b2"/>
+<rect x="632.00" y="354.96" width="17.00" height="0.04" fill="#72b7b2"/>
+<rect x="650.00" y="355.00" width="17.00" height="0.00" fill="#72b7b2"/>
+<rect x="668.00" y="355.00" width="17.00" height="0.00" fill="#72b7b2"/>
+<rect x="686.00" y="355.00" width="17.00" height="0.00" fill="#72b7b2"/>
+<rect x="704.00" y="355.00" width="17.00" height="0.00" fill="#72b7b2"/>
+<rect x="722.00" y="355.00" width="17.00" height="0.00" fill="#72b7b2"/>
+<rect x="740.00" y="355.00" width="17.00" height="0.00" fill="#72b7b2"/>
+<rect x="758.00" y="355.00" width="17.00" height="0.00" fill="#72b7b2"/>
+<rect x="776.00" y="355.00" width="17.00" height="0.00" fill="#72b7b2"/>
+<rect x="794.00" y="355.00" width="17.00" height="0.00" fill="#72b7b2"/>
+<rect x="812.00" y="354.98" width="17.00" height="0.02" fill="#72b7b2"/>
+<text x="470" y="371" font-family="sans-serif" font-size="10">2.10</text>
+<text x="800" y="371" font-family="sans-serif" font-size="10">82.80</text>
+</svg>

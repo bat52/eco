@@ -1,0 +1,188 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1052" viewBox="0 0 900 1052">
+<rect width="100%" height="100%" fill="white"/>
+<text x="450.0" y="24" text-anchor="middle" font-family="sans-serif" font-size="16">FabulaNet target missingness (%)</text>
+<text x="15" y="62" font-family="monospace" font-size="11">AVG_RATING</text>
+<rect x="260" y="50" width="500" height="14" fill="#eeeeee"/>
+<rect x="260" y="50" width="1.21" height="14" fill="#4c78a8"/>
+<text x="770" y="62" font-family="sans-serif" font-size="11">0.24%</text>
+<text x="15" y="84" font-family="monospace" font-size="11">RATING_COUNT</text>
+<rect x="260" y="72" width="500" height="14" fill="#eeeeee"/>
+<rect x="260" y="72" width="1.21" height="14" fill="#4c78a8"/>
+<text x="770" y="84" font-family="sans-serif" font-size="11">0.24%</text>
+<text x="15" y="106" font-family="monospace" font-size="11">RATING_DIST_DICT</text>
+<rect x="260" y="94" width="500" height="14" fill="#eeeeee"/>
+<rect x="260" y="94" width="62.77" height="14" fill="#4c78a8"/>
+<text x="770" y="106" font-family="sans-serif" font-size="11">12.55%</text>
+<text x="15" y="128" font-family="monospace" font-size="11">AUDIBLE_AVG_RATING</text>
+<rect x="260" y="116" width="500" height="14" fill="#eeeeee"/>
+<rect x="260" y="116" width="463.58" height="14" fill="#4c78a8"/>
+<text x="770" y="128" font-family="sans-serif" font-size="11">92.72%</text>
+<text x="15" y="150" font-family="monospace" font-size="11">AUDIBLE_RATING_COUNT</text>
+<rect x="260" y="138" width="500" height="14" fill="#eeeeee"/>
+<rect x="260" y="138" width="463.58" height="14" fill="#4c78a8"/>
+<text x="770" y="150" font-family="sans-serif" font-size="11">92.72%</text>
+<text x="15" y="172" font-family="monospace" font-size="11">GOODREADS_PRODUCT</text>
+<rect x="260" y="160" width="500" height="14" fill="#eeeeee"/>
+<rect x="260" y="160" width="9.40" height="14" fill="#4c78a8"/>
+<text x="770" y="172" font-family="sans-serif" font-size="11">1.88%</text>
+<text x="15" y="194" font-family="monospace" font-size="11">GOODREADS_BEST_20TH_CENTURY</text>
+<rect x="260" y="182" width="500" height="14" fill="#eeeeee"/>
+<rect x="260" y="182" width="497.63" height="14" fill="#4c78a8"/>
+<text x="770" y="194" font-family="sans-serif" font-size="11">99.53%</text>
+<text x="15" y="216" font-family="monospace" font-size="11">LIBRARIES</text>
+<rect x="260" y="204" width="500" height="14" fill="#eeeeee"/>
+<rect x="260" y="204" width="0.00" height="14" fill="#4c78a8"/>
+<text x="770" y="216" font-family="sans-serif" font-size="11">0.00%</text>
+<text x="15" y="238" font-family="monospace" font-size="11">PULITZER</text>
+<rect x="260" y="226" width="500" height="14" fill="#eeeeee"/>
+<rect x="260" y="226" width="0.00" height="14" fill="#4c78a8"/>
+<text x="770" y="238" font-family="sans-serif" font-size="11">0.00%</text>
+<text x="15" y="260" font-family="monospace" font-size="11">NBA</text>
+<rect x="260" y="248" width="500" height="14" fill="#eeeeee"/>
+<rect x="260" y="248" width="0.00" height="14" fill="#4c78a8"/>
+<text x="770" y="260" font-family="sans-serif" font-size="11">0.00%</text>
+<text x="15" y="282" font-family="monospace" font-size="11">NOBEL</text>
+<rect x="260" y="270" width="500" height="14" fill="#eeeeee"/>
+<rect x="260" y="270" width="0.00" height="14" fill="#4c78a8"/>
+<text x="770" y="282" font-family="sans-serif" font-size="11">0.00%</text>
+<text x="15" y="304" font-family="monospace" font-size="11">TRANSLATIONES</text>
+<rect x="260" y="292" width="500" height="14" fill="#eeeeee"/>
+<rect x="260" y="292" width="0.00" height="14" fill="#4c78a8"/>
+<text x="770" y="304" font-family="sans-serif" font-size="11">0.00%</text>
+<text x="15" y="326" font-family="monospace" font-size="11">AUTH_PageRank</text>
+<rect x="260" y="314" width="500" height="14" fill="#eeeeee"/>
+<rect x="260" y="314" width="0.00" height="14" fill="#4c78a8"/>
+<text x="770" y="326" font-family="sans-serif" font-size="11">0.00%</text>
+<text x="15" y="348" font-family="monospace" font-size="11">HUGO</text>
+<rect x="260" y="336" width="500" height="14" fill="#eeeeee"/>
+<rect x="260" y="336" width="494.72" height="14" fill="#4c78a8"/>
+<text x="770" y="348" font-family="sans-serif" font-size="11">98.94%</text>
+<text x="15" y="370" font-family="monospace" font-size="11">NEBULA</text>
+<rect x="260" y="358" width="500" height="14" fill="#eeeeee"/>
+<rect x="260" y="358" width="494.94" height="14" fill="#4c78a8"/>
+<text x="770" y="370" font-family="sans-serif" font-size="11">98.99%</text>
+<text x="15" y="392" font-family="monospace" font-size="11">SCIFI_AWARDS</text>
+<rect x="260" y="380" width="500" height="14" fill="#eeeeee"/>
+<rect x="260" y="380" width="0.00" height="14" fill="#4c78a8"/>
+<text x="770" y="392" font-family="sans-serif" font-size="11">0.00%</text>
+<text x="15" y="414" font-family="monospace" font-size="11">FANTASY_AWARDS</text>
+<rect x="260" y="402" width="500" height="14" fill="#eeeeee"/>
+<rect x="260" y="402" width="0.00" height="14" fill="#4c78a8"/>
+<text x="770" y="414" font-family="sans-serif" font-size="11">0.00%</text>
+<text x="15" y="436" font-family="monospace" font-size="11">HORROR_AWARDS</text>
+<rect x="260" y="424" width="500" height="14" fill="#eeeeee"/>
+<rect x="260" y="424" width="0.00" height="14" fill="#4c78a8"/>
+<text x="770" y="436" font-family="sans-serif" font-size="11">0.00%</text>
+<text x="15" y="458" font-family="monospace" font-size="11">ROMANTIC_AWARDS</text>
+<rect x="260" y="446" width="500" height="14" fill="#eeeeee"/>
+<rect x="260" y="446" width="0.00" height="14" fill="#4c78a8"/>
+<text x="770" y="458" font-family="sans-serif" font-size="11">0.00%</text>
+<text x="15" y="480" font-family="monospace" font-size="11">PRIZES</text>
+<rect x="260" y="468" width="500" height="14" fill="#eeeeee"/>
+<rect x="260" y="468" width="0.00" height="14" fill="#4c78a8"/>
+<text x="770" y="480" font-family="sans-serif" font-size="11">0.00%</text>
+<text x="15" y="502" font-family="monospace" font-size="11">GENRE_PR</text>
+<rect x="260" y="490" width="500" height="14" fill="#eeeeee"/>
+<rect x="260" y="490" width="0.00" height="14" fill="#4c78a8"/>
+<text x="770" y="502" font-family="sans-serif" font-size="11">0.00%</text>
+<text x="15" y="524" font-family="monospace" font-size="11">CANON_ALL</text>
+<rect x="260" y="512" width="500" height="14" fill="#eeeeee"/>
+<rect x="260" y="512" width="0.00" height="14" fill="#4c78a8"/>
+<text x="770" y="524" font-family="sans-serif" font-size="11">0.00%</text>
+<text x="15" y="546" font-family="monospace" font-size="11">CANON</text>
+<rect x="260" y="534" width="500" height="14" fill="#eeeeee"/>
+<rect x="260" y="534" width="0.00" height="14" fill="#4c78a8"/>
+<text x="770" y="546" font-family="sans-serif" font-size="11">0.00%</text>
+<text x="15" y="568" font-family="monospace" font-size="11">NORTON</text>
+<rect x="260" y="556" width="500" height="14" fill="#eeeeee"/>
+<rect x="260" y="556" width="0.00" height="14" fill="#4c78a8"/>
+<text x="770" y="568" font-family="sans-serif" font-size="11">0.00%</text>
+<text x="15" y="590" font-family="monospace" font-size="11">NORTON_ENGLISH</text>
+<rect x="260" y="578" width="500" height="14" fill="#eeeeee"/>
+<rect x="260" y="578" width="0.00" height="14" fill="#4c78a8"/>
+<text x="770" y="590" font-family="sans-serif" font-size="11">0.00%</text>
+<text x="15" y="612" font-family="monospace" font-size="11">NORTON_AMERICAN</text>
+<rect x="260" y="600" width="500" height="14" fill="#eeeeee"/>
+<rect x="260" y="600" width="0.00" height="14" fill="#4c78a8"/>
+<text x="770" y="612" font-family="sans-serif" font-size="11">0.00%</text>
+<text x="15" y="634" font-family="monospace" font-size="11">OPENSYLLABUS</text>
+<rect x="260" y="622" width="500" height="14" fill="#eeeeee"/>
+<rect x="260" y="622" width="0.00" height="14" fill="#4c78a8"/>
+<text x="770" y="634" font-family="sans-serif" font-size="11">0.00%</text>
+<text x="15" y="656" font-family="monospace" font-size="11">PENGUIN_CLASSICS_SERIES_TITLEBASED</text>
+<rect x="260" y="644" width="500" height="14" fill="#eeeeee"/>
+<rect x="260" y="644" width="0.00" height="14" fill="#4c78a8"/>
+<text x="770" y="656" font-family="sans-serif" font-size="11">0.00%</text>
+<text x="15" y="678" font-family="monospace" font-size="11">PENGUIN_CLASSICS_SERIES_AUTHORBASED</text>
+<rect x="260" y="666" width="500" height="14" fill="#eeeeee"/>
+<rect x="260" y="666" width="481.57" height="14" fill="#4c78a8"/>
+<text x="770" y="678" font-family="sans-serif" font-size="11">96.31%</text>
+<text x="15" y="700" font-family="monospace" font-size="11">GOODREADS_CLASSICS</text>
+<rect x="260" y="688" width="500" height="14" fill="#eeeeee"/>
+<rect x="260" y="688" width="0.00" height="14" fill="#4c78a8"/>
+<text x="770" y="700" font-family="sans-serif" font-size="11">0.00%</text>
+<text x="15" y="722" font-family="monospace" font-size="11">PUBLISHERS_WEEKLY_BESTSELLERS</text>
+<rect x="260" y="710" width="500" height="14" fill="#eeeeee"/>
+<rect x="260" y="710" width="0.00" height="14" fill="#4c78a8"/>
+<text x="770" y="722" font-family="sans-serif" font-size="11">0.00%</text>
+<text x="15" y="744" font-family="monospace" font-size="11">NYT_BESTSELLERS</text>
+<rect x="260" y="732" width="500" height="14" fill="#eeeeee"/>
+<rect x="260" y="732" width="0.00" height="14" fill="#4c78a8"/>
+<text x="770" y="744" font-family="sans-serif" font-size="11">0.00%</text>
+<text x="15" y="766" font-family="monospace" font-size="11">BESTSELLERS</text>
+<rect x="260" y="754" width="500" height="14" fill="#eeeeee"/>
+<rect x="260" y="754" width="0.00" height="14" fill="#4c78a8"/>
+<text x="770" y="766" font-family="sans-serif" font-size="11">0.00%</text>
+<text x="15" y="788" font-family="monospace" font-size="11">LOCUS_SCIFI</text>
+<rect x="260" y="776" width="500" height="14" fill="#eeeeee"/>
+<rect x="260" y="776" width="499.34" height="14" fill="#4c78a8"/>
+<text x="770" y="788" font-family="sans-serif" font-size="11">99.87%</text>
+<text x="15" y="810" font-family="monospace" font-size="11">LOCUS_FANTASY</text>
+<rect x="260" y="798" width="500" height="14" fill="#eeeeee"/>
+<rect x="260" y="798" width="499.67" height="14" fill="#4c78a8"/>
+<text x="770" y="810" font-family="sans-serif" font-size="11">99.93%</text>
+<text x="15" y="832" font-family="monospace" font-size="11">LOCUS_HORROR</text>
+<rect x="260" y="820" width="500" height="14" fill="#eeeeee"/>
+<rect x="260" y="820" width="499.73" height="14" fill="#4c78a8"/>
+<text x="770" y="832" font-family="sans-serif" font-size="11">99.94%</text>
+<text x="15" y="854" font-family="monospace" font-size="11">BFA</text>
+<rect x="260" y="842" width="500" height="14" fill="#eeeeee"/>
+<rect x="260" y="842" width="499.83" height="14" fill="#4c78a8"/>
+<text x="770" y="854" font-family="sans-serif" font-size="11">99.97%</text>
+<text x="15" y="876" font-family="monospace" font-size="11">EDGAR_AWARDS</text>
+<rect x="260" y="864" width="500" height="14" fill="#eeeeee"/>
+<rect x="260" y="864" width="0.00" height="14" fill="#4c78a8"/>
+<text x="770" y="876" font-family="sans-serif" font-size="11">0.00%</text>
+<text x="15" y="898" font-family="monospace" font-size="11">WORLD_FANTASY_AWARD</text>
+<rect x="260" y="886" width="500" height="14" fill="#eeeeee"/>
+<rect x="260" y="886" width="498.46" height="14" fill="#4c78a8"/>
+<text x="770" y="898" font-family="sans-serif" font-size="11">99.69%</text>
+<text x="15" y="920" font-family="monospace" font-size="11">MYTHOPOEIC_AWARDS</text>
+<rect x="260" y="908" width="500" height="14" fill="#eeeeee"/>
+<rect x="260" y="908" width="499.73" height="14" fill="#4c78a8"/>
+<text x="770" y="920" font-family="sans-serif" font-size="11">99.94%</text>
+<text x="15" y="942" font-family="monospace" font-size="11">BRAM_STOKER_AWARD</text>
+<rect x="260" y="930" width="500" height="14" fill="#eeeeee"/>
+<rect x="260" y="930" width="499.18" height="14" fill="#4c78a8"/>
+<text x="770" y="942" font-family="sans-serif" font-size="11">99.83%</text>
+<text x="15" y="964" font-family="monospace" font-size="11">PHILIP_K_DICK_AWARD</text>
+<rect x="260" y="952" width="500" height="14" fill="#eeeeee"/>
+<rect x="260" y="952" width="499.78" height="14" fill="#4c78a8"/>
+<text x="770" y="964" font-family="sans-serif" font-size="11">99.96%</text>
+<text x="15" y="986" font-family="monospace" font-size="11">J_W_CAMPBELL_AWARD</text>
+<rect x="260" y="974" width="500" height="14" fill="#eeeeee"/>
+<rect x="260" y="974" width="498.07" height="14" fill="#4c78a8"/>
+<text x="770" y="986" font-family="sans-serif" font-size="11">99.61%</text>
+<text x="15" y="1008" font-family="monospace" font-size="11">PROMETHEUS_AWARD</text>
+<rect x="260" y="996" width="500" height="14" fill="#eeeeee"/>
+<rect x="260" y="996" width="498.90" height="14" fill="#4c78a8"/>
+<text x="770" y="1008" font-family="sans-serif" font-size="11">99.78%</text>
+<text x="15" y="1030" font-family="monospace" font-size="11">NONCANON</text>
+<rect x="260" y="1018" width="500" height="14" fill="#eeeeee"/>
+<rect x="260" y="1018" width="0.00" height="14" fill="#4c78a8"/>
+<text x="770" y="1030" font-family="sans-serif" font-size="11">0.00%</text>
+<text x="15" y="1052" font-family="monospace" font-size="11">PENGUIN_CL</text>
+<rect x="260" y="1040" width="500" height="14" fill="#eeeeee"/>
+<rect x="260" y="1040" width="0.00" height="14" fill="#4c78a8"/>
+<text x="770" y="1052" font-family="sans-serif" font-size="11">0.00%</text>
+</svg>
