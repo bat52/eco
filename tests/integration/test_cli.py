@@ -226,6 +226,39 @@ class CLIIntegrationTests(unittest.TestCase):
             self.assertNotEqual(code, 0)
             self.assertIn("already exists", err)
 
+    def test_dataset_build_and_evaluate(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            dataset_dir = Path(tmp) / "dataset"
+            code, out, err = run_cli([
+                "dataset", "build", str(REPO_ROOT / "reports"),
+                "--labels", str(REPO_ROOT / "data" / "annotations" / "book_labels.example.json"),
+                "--output", str(dataset_dir),
+            ])
+            self.assertEqual(code, 0, err)
+            self.assertIn("reports scanned: 9", out)
+            self.assertTrue((dataset_dir / "feature_table.json").exists())
+            self.assertTrue((dataset_dir / "feature_table.csv").exists())
+            code, _, err = run_cli([
+                "dataset", "build", str(REPO_ROOT / "reports"),
+                "--labels", str(REPO_ROOT / "data" / "annotations" / "book_labels.example.json"),
+                "--output", str(dataset_dir),
+            ])
+            self.assertNotEqual(code, 0)
+            self.assertIn("overwrite", err)
+
+            eval_dir = Path(tmp) / "eval"
+            code, out, err = run_cli([
+                "dataset", "evaluate", str(dataset_dir),
+                "--target", "literary_merit",
+                "--output", str(eval_dir),
+            ])
+            self.assertEqual(code, 0, err)
+            self.assertTrue((eval_dir / "evaluation_report.json").exists())
+            self.assertTrue((eval_dir / "summary.md").exists())
+            self.assertTrue((eval_dir / "model_comparison.csv").exists())
+            code, _, err = run_cli(["dataset", "evaluate", str(dataset_dir), "--target", "bogus"])
+            self.assertNotEqual(code, 0)
+
 
 if __name__ == "__main__":
     unittest.main()

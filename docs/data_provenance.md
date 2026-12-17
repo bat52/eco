@@ -28,6 +28,15 @@ ECO keeps three benchmark targets separate in schema and reporting:
 3. **Reader reception** — popularity, ratings, reviews, sales, or download
    counts. These are contextual reception signals, never direct quality labels.
 
+For book-level quality estimation (Phase 5A), the label schema makes this
+separation explicit as three distinct targets: `literary_merit` (independent
+human rubric assessments), `reader_reception` (ratings/review signals), and
+`critical_recognition` (curated criticism, scholarship, and awards). See
+[book-quality-estimation.md](book-quality-estimation.md) for the schema,
+protocol requirements, and baseline evaluation. The example file
+`data/annotations/book_labels.example.json` contains only catalogue metadata and
+intentionally null labels.
+
 ## Corpus manifest format
 
 `eco.models.corpus` defines the JSON corpus manifest schema used to record

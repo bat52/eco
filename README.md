@@ -22,6 +22,7 @@ The repository now provides a reproducible local analysis tool:
 - Immutable JSON reports, CSV metric exports, and human-readable summaries with input/config hashes and tool metadata.
 - A report comparison command with neutral deltas and protected-metric regression flags for human review.
 - A pilot benchmark runner with deterministic grouped author/work splits, Spearman correlations, pairwise ranking accuracy, calibration helpers, subgroup analysis, and leakage checks.
+- Phase 5A book-level tooling: a report importer that builds a provenance-preserving feature table from `reports/`, separate literary-merit/reader-reception/critical-recognition label schemas, and author-held-out baseline evaluation against metadata-only and naive baselines.
 - Annotation and revision-record schemas reserved for the critic/revision phases; autonomous rewriting and composite literary-quality scoring are intentionally not implemented.
 
 See [plan.md](plan.md) for the full staged research roadmap and [docs/](docs/) for construct definitions, dataset provenance, metric limitations, and the human annotation guide.
@@ -70,6 +71,15 @@ eco corpus inspect ./corpora/gutenberg
 eco benchmark run experiments/baseline.yaml
 # Or choose an explicit output directory:
 eco benchmark run experiments/baseline.yaml --output ./reports/benchmark-baseline
+
+# Build a book-level feature table from immutable reports (label join optional)
+eco dataset build reports \
+  --labels data/annotations/book_labels.example.json \
+  --output data/processed/book-dataset
+
+# Evaluate dimension-specific baselines on author-held-out works
+eco dataset evaluate data/processed/book-dataset \
+  --target literary_merit --output /tmp/eco-quality-eval
 
 # Inspect the metric registry and construct mapping
 eco metrics
@@ -168,7 +178,7 @@ absolute_tolerance = 0.0
 |---|---|---|
 | **ECO Analyzer** | Deterministic linguistic and stylistic feature extraction | Implemented baseline |
 | **ECO Corpus** | Texts, metadata, manifests, annotations, grouped splits | Ingestion, manifest schema, splits implemented |
-| **ECO Lab** | Benchmark manifests, correlation/pairwise tooling, subgroup analysis | Implemented pilot tooling |
+| **ECO Lab** | Benchmark manifests, correlation/pairwise tooling, subgroup analysis, book-level feature table and baselines | Implemented pilot tooling |
 | **ECO Critic** | Structured evidence-first LLM/human evaluation | Schemas defined; model integration deferred |
 | **ECO Loop** | Controlled revision proposals, independent evaluation, regression gates, human approval | Revision/gate records defined; autonomous loop deferred |
 
@@ -193,7 +203,8 @@ eco/
 │   ├── dimensions.md          # Phase 0 constructs/operational definitions/limitations
 │   ├── data_provenance.md     # dataset suitability, licenses, benchmark targets
 │   ├── metrics.md             # metric registry summary and known biases
-│   └── annotation-guide.md    # human pilot protocol and rubric anchors
+│   ├── annotation-guide.md    # human pilot protocol and rubric anchors
+│   └── book-quality-estimation.md # Phase 5A importer, labels, baselines, leakage control
 ├── experiments/
 │   └── baseline.yaml          # smoke-test benchmark manifest
 ├── data/
@@ -202,7 +213,7 @@ eco/
 │   └── processed/             # derived data; normally not committed
 ├── examples/                  # small sample manuscript and baseline report
 ├── src/eco/
-│   ├── cli.py                 # init/analyze/compare/corpus/benchmark/metrics
+│   ├── cli.py                 # init/analyze/compare/corpus/benchmark/dataset/metrics
 │   ├── config.py              # typed eco.toml configuration and hashing
 │   ├── models/                # document, analysis, annotation, revision, corpus
 │   ├── ingest/                # markdown, plaintext, Gutenberg importers
@@ -210,7 +221,7 @@ eco/
 │   ├── analyzer/              # deterministic metric families + registry
 │   ├── narrative/             # later phase placeholder
 │   ├── critic/                # later phase placeholder
-│   ├── benchmark/             # grouped splits, metrics, benchmark runner
+│   ├── benchmark/             # grouped splits, metrics, benchmark runner, book-level dataset/evaluation
 │   ├── compare/               # report alignment and regression gates
 │   ├── storage/               # deterministic JSON/CSV, manifests, report bundles
 │   └── util/                  # dependency-free YAML subset parser

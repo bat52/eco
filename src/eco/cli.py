@@ -9,7 +9,7 @@ from pathlib import Path
 from typing import Any
 
 from .analyzer import all_definitions
-from .benchmark import BenchmarkError, run_benchmark
+from .benchmark import BenchmarkError, build_book_dataset, evaluate_book_quality, run_benchmark
 from .compare import compare_reports, evaluate_gate, render_comparison_summary
 from .config import ConfigError, default_config, load_config, render_toml
 from .fetch import FetchError, resolve_gutenberg_text
@@ -277,6 +277,39 @@ def _cmd_benchmark_run(args: argparse.Namespace) -> int:
     return 0
 
 
+def _cmd_dataset_build(args: argparse.Namespace) -> int:
+    result = build_book_dataset(
+        args.reports,
+        args.output,
+        labels_path=args.labels,
+        overwrite=args.force,
+    )
+    manifest = result["manifest"]
+    print(f"Wrote book-level feature dataset to {args.output}")
+    print(f"  reports scanned: {manifest['counts']['reports_scanned']}")
+    print(f"  records: {manifest['counts']['records']} (included: {manifest['counts']['included_records']}, excluded: {manifest['counts']['excluded_records']})")
+    print(f"  features: {manifest['counts']['features']}")
+    print(f"  warnings: {len(manifest['warnings'])}")
+    return 0
+
+
+def _cmd_dataset_evaluate(args: argparse.Namespace) -> int:
+    result = evaluate_book_quality(
+        args.dataset,
+        args.output,
+        targets=args.target,
+        seed=args.seed,
+        ratios=args.ratios,
+        ridge_alpha=args.ridge_alpha,
+        bootstrap_resamples=args.bootstrap_resamples,
+        overwrite=args.force,
+    )
+    print(f"Wrote book-level quality baseline evaluation to {args.output}")
+    print(f"  targets: {', '.join(result['targets'])}")
+    print(f"  warnings: {len(result['warnings'])}")
+    return 0
+
+
 def _cmd_metrics(args: argparse.Namespace) -> int:
     definitions = all_definitions()
     if args.json:
@@ -412,6 +445,53 @@ def build_parser() -> argparse.ArgumentParser:
     run_parser.add_argument("--force", action="store_true")
     run_parser.set_defaults(func=_cmd_benchmark_run)
 
+    dataset_parser = subparsers.add_parser(
+        "dataset",
+        help="build book-level feature tables and evaluate simple quality baselines",
+    )
+    dataset_sub = dataset_parser.add_subparsers(dest="dataset_command", required=True)
+    dataset_build = dataset_sub.add_parser(
+        "build",
+        help="import ECO reports and book labels into a reproducible feature table",
+    )
+    dataset_build.add_argument("reports", nargs="?", default="reports", help="reports directory or report.json")
+    dataset_build.add_argument("--labels", default=None, help="book metadata/labels JSON")
+    dataset_build.add_argument(
+        "--output",
+        default="data/processed/book-dataset",
+        help="output dataset directory (default: data/processed/book-dataset)",
+    )
+    dataset_build.add_argument("--force", action="store_true")
+    dataset_build.set_defaults(func=_cmd_dataset_build)
+
+    dataset_evaluate = dataset_sub.add_parser(
+        "evaluate",
+        help="evaluate dimension-specific baselines on author-held-out books",
+    )
+    dataset_evaluate.add_argument(
+        "dataset",
+        nargs="?",
+        default="data/processed/book-dataset",
+        help="dataset directory or feature_table.json",
+    )
+    dataset_evaluate.add_argument(
+        "--target",
+        action="append",
+        default=None,
+        help="target to evaluate (repeatable; default: all three separate targets)",
+    )
+    dataset_evaluate.add_argument("--seed", type=int, default=42)
+    dataset_evaluate.add_argument("--ratios", default="0.6,0.2,0.2", help="train,validation,test ratios")
+    dataset_evaluate.add_argument("--ridge-alpha", type=float, default=1.0)
+    dataset_evaluate.add_argument("--bootstrap-resamples", type=int, default=100)
+    dataset_evaluate.add_argument(
+        "--output",
+        default="reports/quality-evaluation",
+        help="output evaluation directory (default: reports/quality-evaluation)",
+    )
+    dataset_evaluate.add_argument("--force", action="store_true")
+    dataset_evaluate.set_defaults(func=_cmd_dataset_evaluate)
+
     metrics_parser = subparsers.add_parser("metrics", help="list metric definitions and constructs")
     metrics_parser.add_argument("--json", action="store_true")
     metrics_parser.set_defaults(func=_cmd_metrics)
@@ -419,7 +499,7 @@ def build_parser() -> argparse.ArgumentParser:
     return parser
 
 
-SUBCOMMANDS = {"init", "analyze", "compare", "corpus", "benchmark", "metrics"}
+SUBCOMMANDS = {"init", "analyze", "compare", "corpus", "benchmark", "dataset", "metrics"}
 
 
 def main(argv: list[str] | None = None) -> int:

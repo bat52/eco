@@ -1,0 +1,204 @@
+{
+  "schema_version": "0.1",
+  "status": "Example metadata/labels table for reports/ with labels intentionally uncollected; null labels are not validation data.",
+  "works": [
+    {
+      "work_id": "bartleby",
+      "edition_id": "gutenberg-11231",
+      "report_path": "../../reports/bartleby/report.json",
+      "title": "Bartleby, the Scrivener: A Story of Wall-Street",
+      "author": "Herman Melville",
+      "language": "en",
+      "publication_year": 1853,
+      "period": "19c",
+      "genre": "short story",
+      "edition": "Project Gutenberg eBook #11231",
+      "translator": null,
+      "source": "Project Gutenberg eBook #11231",
+      "license": "Public-domain text via Project Gutenberg; verify local jurisdiction and terms before redistribution.",
+      "provenance": "Project Gutenberg eBook #11231 metadata and public-domain publication facts",
+      "flags": {"translation": false},
+      "labels": {
+        "literary_merit": null,
+        "reader_reception": null,
+        "critical_recognition": null
+      }
+    },
+    {
+      "work_id": "the-importance-of-being-earnest",
+      "edition_id": "gutenberg-844",
+      "report_path": "../../reports/earnest/report.json",
+      "title": "The Importance of Being Earnest: A Trivial Comedy for Serious People",
+      "author": "Oscar Wilde",
+      "language": "en",
+      "publication_year": 1895,
+      "period": "19c",
+      "genre": "play",
+      "edition": "Project Gutenberg eBook #844",
+      "translator": null,
+      "source": "Project Gutenberg eBook #844",
+      "license": "Public-domain text via Project Gutenberg; verify local jurisdiction and terms before redistribution.",
+      "provenance": "Project Gutenberg eBook #844 metadata and public-domain publication facts",
+      "flags": {"translation": false},
+      "labels": {
+        "literary_merit": null,
+        "reader_reception": null,
+        "critical_recognition": null
+      }
+    },
+    {
+      "work_id": "eveline",
+      "edition_id": "gutenberg-2814-excerpt",
+      "report_path": "../../reports/eveline/report.json",
+      "title": "Eveline",
+      "author": "James Joyce",
+      "language": "en",
+      "publication_year": 1914,
+      "period": "early 20c",
+      "genre": "short story",
+      "edition": "Project Gutenberg eBook #2814 excerpt",
+      "translator": null,
+      "source": "Project Gutenberg eBook #2814",
+      "license": "Public-domain text via Project Gutenberg; verify local jurisdiction and terms before redistribution.",
+      "provenance": "Project Gutenberg eBook #2814 metadata and public-domain publication facts; excerpt provenance retained in report",
+      "flags": {"translation": false},
+      "labels": {
+        "literary_merit": null,
+        "reader_reception": null,
+        "critical_recognition": null
+      }
+    },
+    {
+      "work_id": "irene-iddesleigh",
+      "edition_id": "irene-iddesleigh",
+      "report_path": "../../reports/irene-iddesleigh/report.json",
+      "title": "Irene Iddesleigh",
+      "author": "Amanda McKittrick Ros",
+      "language": "en",
+      "publication_year": 1897,
+      "period": "19c",
+      "genre": "novel",
+      "edition": null,
+      "translator": null,
+      "source": "local input data/raw/irene-iddesleigh.txt; see report manifest",
+      "license": null,
+      "provenance": "Report manifest input and publication facts; verify source provenance before redistribution",
+      "flags": {"translation": false},
+      "labels": {
+        "literary_merit": null,
+        "reader_reception": null,
+        "critical_recognition": null
+      }
+    },
+    {
+      "work_id": "the-gift-of-the-magi",
+      "edition_id": "gutenberg-7256",
+      "report_path": "../../reports/magi/report.json",
+      "title": "The Gift of the Magi",
+      "author": "O. Henry",
+      "language": "en",
+      "publication_year": 1905,
+      "period": "early 20c",
+      "genre": "short story",
+      "edition": "Project Gutenberg eBook #7256",
+      "translator": null,
+      "source": "Project Gutenberg eBook #7256",
+      "license": "Public-domain text via Project Gutenberg; verify local jurisdiction and terms before redistribution.",
+      "provenance": "Project Gutenberg eBook #7256 metadata and public-domain publication facts",
+      "flags": {"translation": false},
+      "labels": {
+        "literary_merit": null,
+        "reader_reception": null,
+        "critical_recognition": null
+      }
+    },
+    {
+      "work_id": "metamorphosis",
+      "edition_id": "metamorphosis-en",
+      "report_path": "../../reports/metamorphosis/report.json",
+      "title": "Metamorphosis",
+      "author": "Franz Kafka",
+      "language": "en",
+      "publication_year": 1915,
+      "period": "early 20c",
+      "genre": "novella",
+      "edition": "English translation; see report manifest",
+      "translator": "English translation; see report manifest",
+      "source": "local input data/raw/metamorphosis.txt; see report manifest",
+      "license": null,
+      "provenance": "Report manifest input and public-domain publication facts; verify translation provenance before redistribution",
+      "flags": {"translation": true},
+      "labels": {
+        "literary_merit": null,
+        "reader_reception": null,
+        "critical_recognition": null
+      }
+    },
+    {
+      "work_id": "riders-to-the-sea",
+      "edition_id": "gutenberg-994",
+      "report_path": "../../reports/riders/report.json",
+      "title": "Riders to the Sea",
+      "author": "J. M. Synge",
+      "language": "en",
+      "publication_year": 1904,
+      "period": "early 20c",
+      "genre": "play",
+      "edition": "Project Gutenberg eBook #994",
+      "translator": null,
+      "source": "Project Gutenberg eBook #994",
+      "license": "Public-domain text via Project Gutenberg; verify local jurisdiction and terms before redistribution.",
+      "provenance": "Project Gutenberg eBook #994 metadata and public-domain publication facts",
+      "flags": {"translation": false},
+      "labels": {
+        "literary_merit": null,
+        "reader_reception": null,
+        "critical_recognition": null
+      }
+    },
+    {
+      "work_id": "the-velveteen-rabbit",
+      "edition_id": "gutenberg-11757",
+      "report_path": "../../reports/velveteen/report.json",
+      "title": "The Velveteen Rabbit",
+      "author": "Margery Williams Bianco",
+      "language": "en",
+      "publication_year": 1922,
+      "period": "early 20c",
+      "genre": "children's fiction",
+      "edition": "Project Gutenberg eBook #11757",
+      "translator": null,
+      "source": "Project Gutenberg eBook #11757",
+      "license": "Public-domain text via Project Gutenberg; verify local jurisdiction and terms before redistribution.",
+      "provenance": "Project Gutenberg eBook #11757 metadata and public-domain publication facts",
+      "flags": {"translation": false},
+      "labels": {
+        "literary_merit": null,
+        "reader_reception": null,
+        "critical_recognition": null
+      }
+    },
+    {
+      "work_id": "the-yellow-wallpaper",
+      "edition_id": "gutenberg-1952",
+      "report_path": "../../reports/wallpaper/report.json",
+      "title": "The Yellow Wallpaper",
+      "author": "Charlotte Perkins Gilman",
+      "language": "en",
+      "publication_year": 1892,
+      "period": "19c",
+      "genre": "short story",
+      "edition": "Project Gutenberg eBook #1952",
+      "translator": null,
+      "source": "Project Gutenberg eBook #1952",
+      "license": "Public-domain text via Project Gutenberg; verify local jurisdiction and terms before redistribution.",
+      "provenance": "Project Gutenberg eBook #1952 metadata and public-domain publication facts",
+      "flags": {"translation": false},
+      "labels": {
+        "literary_merit": null,
+        "reader_reception": null,
+        "critical_recognition": null
+      }
+    }
+  ]
+}
