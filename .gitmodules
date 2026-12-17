@@ -1,0 +1,3 @@
+[submodule "corpora/gutenberg"]
+	path = corpora/gutenberg
+	url = https://github.com/pgcorpus/gutenberg.git
