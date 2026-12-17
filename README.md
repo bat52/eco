@@ -4,6 +4,12 @@ ECO is a research prototype for evaluating prose and guiding evidence-based lite
 
 Its central premise is simple: **measure what can be measured, evaluate what must be interpreted, and never confuse the two.** ECO is not intended to reduce literary quality to a single score. It combines transparent deterministic linguistic measurements with the schemas and benchmark tooling needed for structured narrative analysis, model-assisted criticism, and human judgement.
 
+## Inspiration
+
+The project takes its name and intellectual inspiration from **[Umberto Eco](https://en.wikipedia.org/wiki/Umberto_Eco)**, the Italian novelist, literary critic, and semiotician. His work explored how texts create meaning through language, structure, interpretation, and the knowledge readers bring to them.
+
+ECO is not an attempt to turn Eco's theories into metrics, nor to claim that literary quality can be computed. The name instead reflects the project's guiding tension: close, systematic attention to the features of a text, combined with respect for interpretation and the limits of formal analysis.
+
 ## Project status
 
 **Stage:** ECO v0.1 baseline implemented.
