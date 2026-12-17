@@ -1,0 +1,72 @@
+{
+  "schema_version": "0.1",
+  "status": "synthetic smoke-test example; ratings are placeholders, not human validation",
+  "passages": [
+    {
+      "id": "p001",
+      "author": "Example Author A",
+      "work": "Example Work One",
+      "genre": "gothic",
+      "period": "19c",
+      "variant": "original",
+      "text": "The corridor was dark. Mara held the lamp higher, and the shadows stepped back from the door. She listened. Somewhere below, a hinge complained, then fell silent. \"We should not be here,\" she whispered.",
+      "ratings": {"clarity": 4, "voice": 4}
+    },
+    {
+      "id": "p002",
+      "author": "Example Author A",
+      "work": "Example Work One",
+      "genre": "gothic",
+      "period": "19c",
+      "variant": "clarified",
+      "text": "The corridor was dark. Mara raised the lamp so she could see the door more clearly. She paused and listened. Below her, a door hinge creaked and then went quiet. \"We should not be here,\" she whispered.",
+      "ratings": {"clarity": 5, "voice": 3}
+    },
+    {
+      "id": "p003",
+      "author": "Example Author B",
+      "work": "Example Work Two",
+      "genre": "realist",
+      "period": "20c",
+      "variant": "original",
+      "text": "At dawn the market opened slowly. Vendors uncovered trays of bread and fruit while bicycles passed through the narrow street. An old woman counted coins into a tin box and greeted each customer by name.",
+      "ratings": {"clarity": 5, "voice": 4}
+    },
+    {
+      "id": "p004",
+      "author": "Example Author B",
+      "work": "Example Work Two",
+      "genre": "realist",
+      "period": "20c",
+      "variant": "repetitive",
+      "text": "At dawn the market opened slowly. The market was slow at dawn. Vendors uncovered trays of bread and the bread smelled fresh. The old woman counted coins and counted the coins again and greeted each customer by name.",
+      "ratings": {"clarity": 3, "voice": 2}
+    },
+    {
+      "id": "p005",
+      "author": "Example Author C",
+      "work": "Example Work Three",
+      "genre": "adventure",
+      "period": "20c",
+      "variant": "concise",
+      "text": "Rain hammered the deck. The mast groaned. Jonah cut the rope. The sail fell, cracked once in the wind, and filled.",
+      "ratings": {"clarity": 5, "voice": 4}
+    },
+    {
+      "id": "p006",
+      "author": "Example Author C",
+      "work": "Example Work Three",
+      "genre": "adventure",
+      "period": "20c",
+      "variant": "over-explained",
+      "text": "Rain hammered the deck very powerfully. The mast groaned because it was under great strain. Jonah cut the rope with his knife so that the sail would fall, and then the sail fell and cracked once in the wind and then it filled with air.",
+      "ratings": {"clarity": 3, "voice": 2}
+    }
+  ],
+  "preferences": [
+    {"id": "pref001", "a": "p002", "b": "p001", "preferred": "a", "dimension": "clarity"},
+    {"id": "pref002", "a": "p003", "b": "p004", "preferred": "a", "dimension": "clarity"},
+    {"id": "pref003", "a": "p005", "b": "p006", "preferred": "a", "dimension": "clarity"},
+    {"id": "pref004", "a": "p003", "b": "p004", "preferred": "a", "dimension": "voice"}
+  ]
+}

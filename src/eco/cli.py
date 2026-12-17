@@ -1,0 +1,287 @@
+"""ECO command-line interface."""
+
+from __future__ import annotations
+
+import argparse
+import dataclasses
+import sys
+from pathlib import Path
+from typing import Any
+
+from .analyzer import all_definitions
+from .benchmark import BenchmarkError, run_benchmark
+from .compare import compare_reports, evaluate_gate, render_comparison_summary
+from .config import ConfigError, load_config, render_toml
+from .ingest import IngestError, ingest_path, inspect_corpus
+from .storage import (
+    build_analysis_report,
+    build_input_records,
+    dumps_json,
+    load_report,
+    write_json,
+    write_report_bundle,
+    write_text,
+)
+
+
+def _cmd_init(args: argparse.Namespace) -> int:
+    target = Path(args.path)
+    target.mkdir(parents=True, exist_ok=True)
+    config_path = target / "eco.toml"
+    if config_path.exists() and not args.force:
+        raise FileExistsError(f"configuration already exists: {config_path} (use --force to overwrite)")
+    config_text = render_toml(language=args.language, name=args.name or target.resolve().name, title=args.title)
+    config_path.write_text(config_text, encoding="utf-8")
+
+    manuscript = target / "manuscript"
+    manuscript.mkdir(exist_ok=True)
+    (target / "reports").mkdir(exist_ok=True)
+    (target / "experiments").mkdir(exist_ok=True)
+    if not any(p.suffix.lower() in {".md", ".markdown", ".txt"} for p in manuscript.iterdir() if p.is_file()):
+        sample = manuscript / "chapter-01.md"
+        sample.write_text(
+            "# Chapter 1\n\n"
+            "The room was quiet. Outside, rain tapped the window, steady and unhurried.\n\n"
+            "\"Did you hear that?\" Mara asked.\n\n"
+            "Jonah listened. Nothing answered except the rain.\n",
+            encoding="utf-8",
+        )
+    print(f"Initialized ECO project at {target}")
+    print(f"  config:     {config_path}")
+    print(f"  manuscript: {manuscript}")
+    print(f"Analyze with: eco analyze {target} --config {config_path} --output {target / 'reports' / 'baseline'}")
+    return 0
+
+
+def _find_config(input_path: Path, config_arg: str | None) -> Path:
+    if config_arg:
+        return Path(config_arg)
+    candidates = []
+    if input_path.is_dir():
+        candidates.append(input_path / "eco.toml")
+    elif input_path.parent.is_dir():
+        candidates.append(input_path.parent / "eco.toml")
+    candidates.append(Path.cwd() / "eco.toml")
+    for candidate in candidates:
+        if candidate.exists():
+            return candidate
+    raise ConfigError("no configuration specified and no eco.toml found; run `eco init` or pass --config")
+
+
+def _cmd_analyze(args: argparse.Namespace) -> int:
+    input_path = Path(args.input)
+    config_path = _find_config(input_path, args.config)
+    config = load_config(config_path)
+    if args.include_paragraphs:
+        config = dataclasses.replace(
+            config,
+            report=dataclasses.replace(config.report, include_paragraph_results=True),
+        )
+    if args.include_sections:
+        config = dataclasses.replace(
+            config,
+            report=dataclasses.replace(config.report, include_section_results=True),
+        )
+
+    documents, files = ingest_path(
+        input_path,
+        config.language,
+        split_chapters=config.segmentation.split_chapters,
+    )
+    if input_path.is_dir():
+        base = input_path.resolve()
+    else:
+        base = input_path.resolve().parent
+    input_records = build_input_records(files, base=base)
+    report = build_analysis_report(documents, config, input_records)
+    output_dir = Path(args.output) if args.output else Path("reports") / "baseline"
+    write_report_bundle(report, output_dir, overwrite=args.force)
+    print(f"Wrote ECO analysis report to {output_dir}")
+    print(f"  documents: {len(report.documents)}")
+    print(f"  input hash: {report.manifest.input_hash}")
+    print(f"  config hash: {report.manifest.config_hash}")
+    print(f"  warnings: {len(report.warnings)}")
+    return 0
+
+
+def _parse_protected(values: list[str] | None) -> list[str] | None:
+    if values is None:
+        return None
+    result: list[str] = []
+    for value in values:
+        result.extend(item.strip() for item in value.split(",") if item.strip())
+    return result
+
+
+def _cmd_compare(args: argparse.Namespace) -> int:
+    baseline = load_report(args.baseline)
+    revision = load_report(args.revision)
+    result = compare_reports(baseline, revision)
+
+    protected = _parse_protected(args.protected)
+    relative_tolerance = args.relative_tolerance
+    absolute_tolerance = args.absolute_tolerance
+    if args.config:
+        config = load_config(args.config)
+        if protected is None:
+            protected = list(config.compare.protected_metrics)
+        if relative_tolerance is None:
+            relative_tolerance = config.compare.relative_tolerance
+        if absolute_tolerance is None:
+            absolute_tolerance = config.compare.absolute_tolerance
+    protected = protected or []
+    relative_tolerance = 0.05 if relative_tolerance is None else relative_tolerance
+    absolute_tolerance = 0.0 if absolute_tolerance is None else absolute_tolerance
+    gate = evaluate_gate(
+        result.comparisons,
+        protected,
+        relative_tolerance=relative_tolerance,
+        absolute_tolerance=absolute_tolerance,
+    )
+    summary = render_comparison_summary(result, gate)
+    if args.output:
+        output_dir = Path(args.output)
+        if output_dir.exists() and not args.force:
+            raise FileExistsError(f"refusing to overwrite existing output directory: {output_dir} (use --force)")
+        output_dir.mkdir(parents=True, exist_ok=True)
+        write_json(
+            output_dir / "comparison.json",
+            {"comparison": result.to_dict(), "gate": gate.to_dict()},
+            overwrite=args.force,
+        )
+        write_text(output_dir / "summary.md", summary, overwrite=args.force)
+        print(f"Wrote comparison to {output_dir}")
+    sys.stdout.write(summary)
+    if args.fail_on_review and gate.requires_review:
+        return 3
+    return 0
+
+
+def _cmd_corpus_inspect(args: argparse.Namespace) -> int:
+    info = inspect_corpus(args.path)
+    if args.json:
+        sys.stdout.write(dumps_json(info))
+    else:
+        print(f"Corpus path: {info['path']}")
+        print(f"Status: {info['status']}")
+        print(f"Text files: {info['txt_files']}")
+        print(f"Files with metadata: {info['files_with_metadata']}")
+        if info["languages"]:
+            print("Languages: " + ", ".join(f"{k} ({v})" for k, v in info["languages"].items()))
+        if info["top_authors"]:
+            print("Top authors: " + ", ".join(f"{a['author']} ({a['count']})" for a in info["top_authors"]))
+        if info["message"]:
+            print(info["message"])
+    return 0 if info["status"] == "initialized" else 2
+
+
+def _cmd_benchmark_run(args: argparse.Namespace) -> int:
+    output_dir = Path(args.output) if args.output else Path("reports") / f"benchmark-{Path(args.manifest).stem}"
+    result = run_benchmark(args.manifest, output_dir, overwrite=args.force)
+    print(f"Wrote benchmark report to {output_dir}")
+    print(f"  passages: {result['passage_count']}")
+    print(f"  leakage problems: {len(result['leakage_problems'])}")
+    print(f"  warnings: {len(result['warnings'])}")
+    return 0
+
+
+def _cmd_metrics(args: argparse.Namespace) -> int:
+    definitions = all_definitions()
+    if args.json:
+        sys.stdout.write(dumps_json([dataclasses.asdict(d) for d in definitions]))
+        return 0
+    print("| Metric | Version | Construct | Scope | Unit | Heuristic | Length-sensitive |")
+    print("|---|---|---|---|---|---|---|")
+    for definition in definitions:
+        print(
+            f"| `{definition.id}` | {definition.version} | {definition.construct} | "
+            f"{definition.scope} | {definition.unit} | "
+            f"{'yes' if definition.heuristic else 'no'} | "
+            f"{'yes' if definition.length_sensitive else 'no'} |"
+        )
+    print("\nLimitations: see docs/metrics.md and the JSON output for full definitions.")
+    return 0
+
+
+def build_parser() -> argparse.ArgumentParser:
+    parser = argparse.ArgumentParser(prog="eco", description="ECO deterministic literary analysis tools")
+    subparsers = parser.add_subparsers(dest="command", required=True)
+
+    init_parser = subparsers.add_parser("init", help="initialize a manuscript project")
+    init_parser.add_argument("path")
+    init_parser.add_argument("--language", default="en", help="declared document language (default: en)")
+    init_parser.add_argument("--name", default=None)
+    init_parser.add_argument("--title", default=None)
+    init_parser.add_argument("--force", action="store_true", help="overwrite existing eco.toml")
+    init_parser.set_defaults(func=_cmd_init)
+
+    analyze_parser = subparsers.add_parser("analyze", help="ingest and analyze manuscript files")
+    analyze_parser.add_argument("input")
+    analyze_parser.add_argument("--config", default=None)
+    analyze_parser.add_argument(
+        "--output",
+        default=None,
+        help="report directory (default: reports/baseline in the working directory)",
+    )
+    analyze_parser.add_argument("--include-paragraphs", action="store_true", help="include paragraph-level results")
+    analyze_parser.add_argument(
+        "--include-sections",
+        action="store_true",
+        help="force section-level results even if disabled in config",
+    )
+    analyze_parser.add_argument("--force", action="store_true", help="overwrite an existing report directory")
+    analyze_parser.set_defaults(func=_cmd_analyze)
+
+    compare_parser = subparsers.add_parser("compare", help="compare two analysis reports")
+    compare_parser.add_argument("baseline")
+    compare_parser.add_argument("revision")
+    compare_parser.add_argument("--output", default=None)
+    compare_parser.add_argument("--config", default=None)
+    compare_parser.add_argument("--protected", action="append", default=None, help="protected metric id/pattern(s)")
+    compare_parser.add_argument("--relative-tolerance", type=float, default=None)
+    compare_parser.add_argument("--absolute-tolerance", type=float, default=None)
+    compare_parser.add_argument("--force", action="store_true")
+    compare_parser.add_argument("--fail-on-review", action="store_true")
+    compare_parser.set_defaults(func=_cmd_compare)
+
+    corpus_parser = subparsers.add_parser("corpus", help="inspect corpora")
+    corpus_sub = corpus_parser.add_subparsers(dest="corpus_command", required=True)
+    inspect_parser = corpus_sub.add_parser("inspect", help="inspect a local Project Gutenberg checkout")
+    inspect_parser.add_argument("path")
+    inspect_parser.add_argument("--json", action="store_true")
+    inspect_parser.set_defaults(func=_cmd_corpus_inspect)
+
+    benchmark_parser = subparsers.add_parser("benchmark", help="run benchmark experiments")
+    benchmark_sub = benchmark_parser.add_subparsers(dest="benchmark_command", required=True)
+    run_parser = benchmark_sub.add_parser("run", help="run a benchmark manifest")
+    run_parser.add_argument("manifest")
+    run_parser.add_argument(
+        "--output",
+        default=None,
+        help="report directory (default: reports/benchmark-<manifest-name> in the working directory)",
+    )
+    run_parser.add_argument("--force", action="store_true")
+    run_parser.set_defaults(func=_cmd_benchmark_run)
+
+    metrics_parser = subparsers.add_parser("metrics", help="list metric definitions and constructs")
+    metrics_parser.add_argument("--json", action="store_true")
+    metrics_parser.set_defaults(func=_cmd_metrics)
+
+    return parser
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = build_parser()
+    args = parser.parse_args(argv)
+    try:
+        return int(args.func(args))
+    except (ConfigError, IngestError, BenchmarkError, FileExistsError, FileNotFoundError, ValueError, OSError) as exc:
+        print(f"error: {exc}", file=sys.stderr)
+        return 2
+    except KeyboardInterrupt:
+        print("interrupted", file=sys.stderr)
+        return 130
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

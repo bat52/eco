@@ -1,0 +1,73 @@
+document_id,document_title,scope,scope_id,metric_id,version,construct,value,unit,sample_size,warnings,evidence_count
+doc-acdde0eb5e52,Chapter 1,document,doc-acdde0eb5e52,sentence.count,0.1,text_length_and_rhythm,6,sentences,6,,0
+doc-acdde0eb5e52,Chapter 1,document,doc-acdde0eb5e52,sentence.length.mean,0.1,text_length_and_rhythm,4.1667,tokens/sentence,6,,0
+doc-acdde0eb5e52,Chapter 1,document,doc-acdde0eb5e52,sentence.length.median,0.1,text_length_and_rhythm,4.0,tokens/sentence,6,,0
+doc-acdde0eb5e52,Chapter 1,document,doc-acdde0eb5e52,sentence.length.stdev,0.1,text_length_and_rhythm,2.0344,tokens,6,,0
+doc-acdde0eb5e52,Chapter 1,document,doc-acdde0eb5e52,sentence.length.percentiles,0.1,text_length_and_rhythm,"{""p10"": 2.0, ""p25"": 2.5, ""p75"": 4.75, ""p90"": 6.5}",tokens,6,,0
+doc-acdde0eb5e52,Chapter 1,document,doc-acdde0eb5e52,sentence.length.histogram,0.1,text_length_and_rhythm,"{""0-5"": 5, ""11-15"": 0, ""16-20"": 0, ""21-25"": 0, ""26-30"": 0, ""31-40"": 0, ""41+"": 0, ""6-10"": 1}",sentences,6,,0
+doc-acdde0eb5e52,Chapter 1,document,doc-acdde0eb5e52,sentence.length.cv,0.1,text_length_and_rhythm,0.4883,ratio,6,,0
+doc-acdde0eb5e52,Chapter 1,document,doc-acdde0eb5e52,paragraph.count,0.1,paragraph_structure,3,paragraphs,3,,0
+doc-acdde0eb5e52,Chapter 1,document,doc-acdde0eb5e52,paragraph.sentence_count.mean,0.1,paragraph_structure,2.0,sentences/paragraph,3,,0
+doc-acdde0eb5e52,Chapter 1,document,doc-acdde0eb5e52,paragraph.word_count.mean,0.1,paragraph_structure,8.3333,tokens/paragraph,3,,0
+doc-acdde0eb5e52,Chapter 1,document,doc-acdde0eb5e52,paragraph.dialogue_tagged_ratio,0.1,paragraph_structure,0.3333,ratio,3,,0
+doc-acdde0eb5e52,Chapter 1,document,doc-acdde0eb5e52,dialogue.character_ratio,0.1,paragraph_structure,0.1278,ratio,3,,0
+doc-acdde0eb5e52,Chapter 1,document,doc-acdde0eb5e52,lexical.token_count,0.1,lexical_variety,25,tokens,25,,0
+doc-acdde0eb5e52,Chapter 1,document,doc-acdde0eb5e52,lexical.type_count,0.1,lexical_variety,22,types,22,,0
+doc-acdde0eb5e52,Chapter 1,document,doc-acdde0eb5e52,lexical.type_token_ratio,0.1,lexical_variety,0.88,ratio,25,TTR is length-sensitive; compare texts of similar length,0
+doc-acdde0eb5e52,Chapter 1,document,doc-acdde0eb5e52,lexical.mattr,0.1,lexical_variety,0.88,ratio,25,text has fewer than 50 tokens; MATTR falls back to full-text TTR,0
+doc-acdde0eb5e52,Chapter 1,document,doc-acdde0eb5e52,lexical.mtld,0.1,lexical_variety,58.3333,tokens/factor,25,MTLD is unstable on short texts,0
+doc-acdde0eb5e52,Chapter 1,document,doc-acdde0eb5e52,lexical.hapax_ratio,0.1,lexical_variety,0.8,ratio,25,TTR is length-sensitive; compare texts of similar length,0
+doc-acdde0eb5e52,Chapter 1,document,doc-acdde0eb5e52,repetition.repeated_content_word_types,0.1,repetition,1,types,17,repetition may be rhetorical or thematic; review evidence before editing; very short text; repetition diagnostics are unstable,0
+doc-acdde0eb5e52,Chapter 1,document,doc-acdde0eb5e52,repetition.top_content_words,0.1,repetition,"[{""count"": 2, ""word"": ""rain""}]",word-count list,17,repetition may be rhetorical or thematic; review evidence before editing; very short text; repetition diagnostics are unstable,1
+doc-acdde0eb5e52,Chapter 1,document,doc-acdde0eb5e52,repetition.repeated_ngram_types,0.1,repetition,0,ngram types,25,repetition may be rhetorical or thematic; review evidence before editing; very short text; repetition diagnostics are unstable,0
+doc-acdde0eb5e52,Chapter 1,document,doc-acdde0eb5e52,repetition.top_ngrams,0.1,repetition,[],ngram-count list,25,repetition may be rhetorical or thematic; review evidence before editing; very short text; repetition diagnostics are unstable,0
+doc-acdde0eb5e52,Chapter 1,document,doc-acdde0eb5e52,repetition.local_content_token_ratio,0.1,repetition,0.0588,ratio,17,repetition may be rhetorical or thematic; review evidence before editing; very short text; repetition diagnostics are unstable,0
+doc-acdde0eb5e52,Chapter 1,document,doc-acdde0eb5e52,readability.flesch_reading_ease,0.1,readability,67.2458,score,25,short sample: 25 words is below configured min_words=30,0
+doc-acdde0eb5e52,Chapter 1,document,doc-acdde0eb5e52,readability.flesch_kincaid_grade,0.1,readability,4.915,grade,25,short sample: 25 words is below configured min_words=30,0
+doc-acdde0eb5e52,Chapter 1,document,doc-acdde0eb5e52,readability.coleman_liau_index,0.1,readability,6.0256,grade,25,short sample: 25 words is below configured min_words=30,0
+doc-acdde0eb5e52,Chapter 1,document,doc-acdde0eb5e52,readability.automated_readability_index,0.1,readability,3.8265,grade,25,short sample: 25 words is below configured min_words=30,0
+doc-acdde0eb5e52,Chapter 1,document,doc-acdde0eb5e52,readability.smog_index,0.1,readability,7.1686,grade,6,short sample: 25 words is below configured min_words=30; SMOG is unreliable with fewer than 30 sentences (found 6),0
+doc-acdde0eb5e52,Chapter 1,document,doc-acdde0eb5e52,syntax.clause_marker_rate,0.1,syntactic_variety,8.0,markers/100 tokens,25,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-acdde0eb5e52,Chapter 1,document,doc-acdde0eb5e52,syntax.subordinate_marker_rate,0.1,syntactic_variety,4.0,markers/100 tokens,25,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-acdde0eb5e52,Chapter 1,document,doc-acdde0eb5e52,syntax.passive_sentence_ratio,0.1,syntactic_variety,0.0,ratio,6,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-acdde0eb5e52,Chapter 1,document,doc-acdde0eb5e52,syntax.sentence_opener_diversity,0.1,syntactic_variety,1.0,ratio,6,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-acdde0eb5e52,Chapter 1,document,doc-acdde0eb5e52,syntax.question_sentence_ratio,0.1,syntactic_variety,0.1667,ratio,6,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-acdde0eb5e52,Chapter 1,document,doc-acdde0eb5e52,syntax.exclamation_sentence_ratio,0.1,syntactic_variety,0.0,ratio,6,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-acdde0eb5e52,Chapter 1,document,doc-acdde0eb5e52,syntax.comma_per_sentence,0.1,syntactic_variety,0.3333,commas/sentence,6,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-acdde0eb5e52,Chapter 1,document,doc-acdde0eb5e52,syntax.adverb_rate,0.1,syntactic_variety,0.0,tokens/100 tokens,25,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-acdde0eb5e52,Chapter 1,section,s001,sentence.count,0.1,text_length_and_rhythm,6,sentences,6,,0
+doc-acdde0eb5e52,Chapter 1,section,s001,sentence.length.mean,0.1,text_length_and_rhythm,4.1667,tokens/sentence,6,,0
+doc-acdde0eb5e52,Chapter 1,section,s001,sentence.length.median,0.1,text_length_and_rhythm,4.0,tokens/sentence,6,,0
+doc-acdde0eb5e52,Chapter 1,section,s001,sentence.length.stdev,0.1,text_length_and_rhythm,2.0344,tokens,6,,0
+doc-acdde0eb5e52,Chapter 1,section,s001,sentence.length.percentiles,0.1,text_length_and_rhythm,"{""p10"": 2.0, ""p25"": 2.5, ""p75"": 4.75, ""p90"": 6.5}",tokens,6,,0
+doc-acdde0eb5e52,Chapter 1,section,s001,sentence.length.histogram,0.1,text_length_and_rhythm,"{""0-5"": 5, ""11-15"": 0, ""16-20"": 0, ""21-25"": 0, ""26-30"": 0, ""31-40"": 0, ""41+"": 0, ""6-10"": 1}",sentences,6,,0
+doc-acdde0eb5e52,Chapter 1,section,s001,sentence.length.cv,0.1,text_length_and_rhythm,0.4883,ratio,6,,0
+doc-acdde0eb5e52,Chapter 1,section,s001,paragraph.count,0.1,paragraph_structure,3,paragraphs,3,,0
+doc-acdde0eb5e52,Chapter 1,section,s001,paragraph.sentence_count.mean,0.1,paragraph_structure,2.0,sentences/paragraph,3,,0
+doc-acdde0eb5e52,Chapter 1,section,s001,paragraph.word_count.mean,0.1,paragraph_structure,8.3333,tokens/paragraph,3,,0
+doc-acdde0eb5e52,Chapter 1,section,s001,paragraph.dialogue_tagged_ratio,0.1,paragraph_structure,0.3333,ratio,3,,0
+doc-acdde0eb5e52,Chapter 1,section,s001,dialogue.character_ratio,0.1,paragraph_structure,0.1278,ratio,3,,0
+doc-acdde0eb5e52,Chapter 1,section,s001,lexical.token_count,0.1,lexical_variety,25,tokens,25,,0
+doc-acdde0eb5e52,Chapter 1,section,s001,lexical.type_count,0.1,lexical_variety,22,types,22,,0
+doc-acdde0eb5e52,Chapter 1,section,s001,lexical.type_token_ratio,0.1,lexical_variety,0.88,ratio,25,TTR is length-sensitive; compare texts of similar length,0
+doc-acdde0eb5e52,Chapter 1,section,s001,lexical.mattr,0.1,lexical_variety,0.88,ratio,25,text has fewer than 50 tokens; MATTR falls back to full-text TTR,0
+doc-acdde0eb5e52,Chapter 1,section,s001,lexical.mtld,0.1,lexical_variety,58.3333,tokens/factor,25,MTLD is unstable on short texts,0
+doc-acdde0eb5e52,Chapter 1,section,s001,lexical.hapax_ratio,0.1,lexical_variety,0.8,ratio,25,TTR is length-sensitive; compare texts of similar length,0
+doc-acdde0eb5e52,Chapter 1,section,s001,repetition.repeated_content_word_types,0.1,repetition,1,types,17,repetition may be rhetorical or thematic; review evidence before editing; very short text; repetition diagnostics are unstable,0
+doc-acdde0eb5e52,Chapter 1,section,s001,repetition.top_content_words,0.1,repetition,"[{""count"": 2, ""word"": ""rain""}]",word-count list,17,repetition may be rhetorical or thematic; review evidence before editing; very short text; repetition diagnostics are unstable,1
+doc-acdde0eb5e52,Chapter 1,section,s001,repetition.repeated_ngram_types,0.1,repetition,0,ngram types,25,repetition may be rhetorical or thematic; review evidence before editing; very short text; repetition diagnostics are unstable,0
+doc-acdde0eb5e52,Chapter 1,section,s001,repetition.top_ngrams,0.1,repetition,[],ngram-count list,25,repetition may be rhetorical or thematic; review evidence before editing; very short text; repetition diagnostics are unstable,0
+doc-acdde0eb5e52,Chapter 1,section,s001,repetition.local_content_token_ratio,0.1,repetition,0.0588,ratio,17,repetition may be rhetorical or thematic; review evidence before editing; very short text; repetition diagnostics are unstable,0
+doc-acdde0eb5e52,Chapter 1,section,s001,readability.flesch_reading_ease,0.1,readability,67.2458,score,25,short sample: 25 words is below configured min_words=30,0
+doc-acdde0eb5e52,Chapter 1,section,s001,readability.flesch_kincaid_grade,0.1,readability,4.915,grade,25,short sample: 25 words is below configured min_words=30,0
+doc-acdde0eb5e52,Chapter 1,section,s001,readability.coleman_liau_index,0.1,readability,6.0256,grade,25,short sample: 25 words is below configured min_words=30,0
+doc-acdde0eb5e52,Chapter 1,section,s001,readability.automated_readability_index,0.1,readability,3.8265,grade,25,short sample: 25 words is below configured min_words=30,0
+doc-acdde0eb5e52,Chapter 1,section,s001,readability.smog_index,0.1,readability,7.1686,grade,6,short sample: 25 words is below configured min_words=30; SMOG is unreliable with fewer than 30 sentences (found 6),0
+doc-acdde0eb5e52,Chapter 1,section,s001,syntax.clause_marker_rate,0.1,syntactic_variety,8.0,markers/100 tokens,25,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-acdde0eb5e52,Chapter 1,section,s001,syntax.subordinate_marker_rate,0.1,syntactic_variety,4.0,markers/100 tokens,25,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-acdde0eb5e52,Chapter 1,section,s001,syntax.passive_sentence_ratio,0.1,syntactic_variety,0.0,ratio,6,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-acdde0eb5e52,Chapter 1,section,s001,syntax.sentence_opener_diversity,0.1,syntactic_variety,1.0,ratio,6,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-acdde0eb5e52,Chapter 1,section,s001,syntax.question_sentence_ratio,0.1,syntactic_variety,0.1667,ratio,6,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-acdde0eb5e52,Chapter 1,section,s001,syntax.exclamation_sentence_ratio,0.1,syntactic_variety,0.0,ratio,6,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-acdde0eb5e52,Chapter 1,section,s001,syntax.comma_per_sentence,0.1,syntactic_variety,0.3333,commas/sentence,6,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-acdde0eb5e52,Chapter 1,section,s001,syntax.adverb_rate,0.1,syntactic_variety,0.0,tokens/100 tokens,25,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0

@@ -1,0 +1,38 @@
+# ECO project configuration
+[project]
+name = "eco-example"
+title = "The Lantern"
+language = "en"
+
+[segmentation]
+sentence_splitter = "rule_based"
+split_chapters = true
+
+[analysis]
+enabled_analyzers = ["sentence", "paragraph", "lexical", "repetition", "readability", "syntax"]
+excluded_metrics = []
+
+[lexical]
+mattr_window = 50
+mtld_threshold = 0.72
+top_content_words = 20
+
+[repetition]
+ngram_min = 2
+ngram_max = 3
+ngram_min_count = 2
+window_tokens = 30
+max_examples = 10
+
+[readability]
+formulas = ["flesch_reading_ease", "flesch_kincaid_grade", "coleman_liau_index", "automated_readability_index", "smog_index"]
+min_words = 30
+
+[report]
+include_section_results = true
+include_paragraph_results = false
+
+[compare]
+protected_metrics = []
+relative_tolerance = 0.05
+absolute_tolerance = 0.0

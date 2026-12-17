@@ -2,104 +2,205 @@
 
 ECO is a research prototype for evaluating prose and guiding evidence-based literary revision.
 
-Its central premise is simple: **measure what can be measured, evaluate what must be interpreted, and never confuse the two.** ECO is not intended to reduce literary quality to a single score. It aims to combine transparent linguistic measurements, structured narrative analysis, model-assisted criticism, and human judgement.
+Its central premise is simple: **measure what can be measured, evaluate what must be interpreted, and never confuse the two.** ECO is not intended to reduce literary quality to a single score. It combines transparent deterministic linguistic measurements with the schemas and benchmark tooling needed for structured narrative analysis, model-assisted criticism, and human judgement.
 
 ## Project status
 
-**Stage:** project design and initial scaffolding.
+**Stage:** ECO v0.1 baseline implemented.
 
-The repository currently defines the intended architecture, research questions, corpus strategy, and implementation plan. The analysis and revision tools described below are planned components, not yet implemented.
+The repository now provides a reproducible local analysis tool:
 
-## Objectives
+- Plain-text, Markdown, and Project Gutenberg ingestion with chapter/paragraph/sentence boundaries.
+- A corpus manifest schema with provenance fields, duplicate-source checks, and edition-matching review.
+- Deterministic sentence/rhythm, paragraph/dialogue, lexical, repetition, readability (English), and heuristic syntax measurements.
+- Immutable JSON reports, CSV metric exports, and human-readable summaries with input/config hashes and tool metadata.
+- A report comparison command with neutral deltas and protected-metric regression flags for human review.
+- A pilot benchmark runner with deterministic grouped author/work splits, Spearman correlations, pairwise ranking accuracy, calibration helpers, subgroup analysis, and leakage checks.
+- Annotation and revision-record schemas reserved for the critic/revision phases; autonomous rewriting and composite literary-quality scoring are intentionally not implemented.
 
-- Measure linguistic properties that can be operationalized: readability, lexical diversity, sentence-length distributions, syntactic patterns, repetition, and related features.
-- Investigate narrative properties: continuity, causal and temporal coherence, character consistency, topic progression, and redundancy.
-- Use LLMs as structured critics for qualities that resist simple measurement, such as voice, originality, emotional effect, tension, and thematic depth.
-- Test whether proposed metrics correlate with independent human assessments.
-- Evaluate revisions against an unchanged baseline, accepting improvements only when they do not introduce unacceptable regressions.
+See [plan.md](plan.md) for the full staged research roadmap and [docs/](docs/) for construct definitions, dataset provenance, metric limitations, and the human annotation guide.
 
-ECO treats popularity, readability, and literary quality as distinct concepts. For example, reader ratings can describe reception, but should not automatically be treated as ground truth for prose quality.
+## Install and test
+
+ECO v0.1 uses only the Python standard library (Python 3.11+).
+
+```bash
+python3 -m pip install -e .
+PYTHONPATH=src python3 -m unittest discover -s tests -v
+```
+
+If you do not install the package, replace `eco` in the examples below with `PYTHONPATH=src python3 -m eco`.
+
+## Command-line usage
+
+```bash
+# Scaffold a manuscript project (eco.toml, manuscript/, reports/, experiments/)
+eco init ./my-manuscript --language en --name my-manuscript
+
+# Analyze Markdown/plain-text files (writes to ./reports/baseline in the cwd by default;
+# refuses to overwrite existing reports)
+eco analyze ./my-manuscript --config ./my-manuscript/eco.toml
+# Or choose an explicit output directory:
+eco analyze ./my-manuscript --config ./my-manuscript/eco.toml --output ./my-manuscript/reports/baseline
+
+# Include paragraph-level measurements when desired
+eco analyze ./my-manuscript --config ./my-manuscript/eco.toml \
+  --output ./my-manuscript/reports/baseline --include-paragraphs
+
+# Compare two immutable reports and optionally flag protected-metric changes
+eco compare ./my-manuscript/reports/baseline ./my-manuscript/reports/revision \
+  --protected sentence.length.mean --relative-tolerance 0.05
+
+# Inspect the optional Project Gutenberg corpus submodule
+eco corpus inspect ./corpora/gutenberg
+
+# Run an experiment manifest (default: ./reports/benchmark-baseline in the cwd)
+eco benchmark run experiments/baseline.yaml
+# Or choose an explicit output directory:
+eco benchmark run experiments/baseline.yaml --output ./reports/benchmark-baseline
+
+# Inspect the metric registry and construct mapping
+eco metrics
+eco metrics --json
+```
+
+All commands return non-zero exit codes for invalid input or failed processing. `eco analyze`, `eco benchmark run`, and `eco compare --output` never overwrite existing output unless `--force` is explicitly supplied. `eco compare --fail-on-review` exits 3 when a protected-metric flag requires human review.
+
+### Report outputs
+
+By default `eco analyze` writes a report directory to `reports/baseline` relative
+to the current working directory; `eco benchmark run` defaults to
+`reports/benchmark-<manifest-name>`. Use `--output` to choose another directory.
+
+`eco analyze` writes a report directory containing:
+
+- `report.json` — canonical machine-readable report: manifest, document/section/paragraph results, metric definitions/IDs, warnings, evidence references.
+- `summary.md` — human-readable summary generated from the stored report, including distributions and caveats.
+- `metrics.csv` — flat tabular export of scalar and JSON-compressed metric values.
+
+A report manifest records ECO/schema versions, input SHA-256 hashes, combined input hash, effective configuration and config hash, language, enabled analyzers, resources, dependency versions, and UTC timestamp.
+
+### Configuration
+
+`eco init` creates a documented `eco.toml`. Language must be declared explicitly; ECO does not silently choose a language or readability formula. Unknown keys, unknown analyzers/formulas, and missing language are errors.
+
+```toml
+[project]
+name = "my-manuscript"
+language = "en"
+
+[analysis]
+enabled_analyzers = ["sentence", "paragraph", "lexical", "repetition", "readability", "syntax"]
+excluded_metrics = []
+
+[lexical]
+mattr_window = 50
+mtld_threshold = 0.72
+top_content_words = 20
+
+[repetition]
+ngram_min = 2
+ngram_max = 3
+ngram_min_count = 2
+window_tokens = 30
+max_examples = 10
+
+[readability]
+formulas = ["flesch_reading_ease", "flesch_kincaid_grade", "coleman_liau_index", "automated_readability_index", "smog_index"]
+min_words = 30
+
+[report]
+include_section_results = true
+include_paragraph_results = false
+
+[compare]
+protected_metrics = []
+relative_tolerance = 0.05
+absolute_tolerance = 0.0
+```
 
 ## Conceptual components
 
-| Component | Responsibility |
-|---|---|
-| **ECO Analyzer** | Deterministic linguistic and stylistic feature extraction |
-| **ECO Critic** | Structured LLM-based evaluation with evidence and explanations |
-| **ECO Corpus** | Texts, metadata, annotations, and benchmark splits |
-| **ECO Lab** | Controlled experiments, metric calibration, and revision benchmarks |
-| **ECO Loop** | Iterative revision with independent evaluation and regression gates |
+| Component | Responsibility | v0.1 status |
+|---|---|---|
+| **ECO Analyzer** | Deterministic linguistic and stylistic feature extraction | Implemented baseline |
+| **ECO Corpus** | Texts, metadata, manifests, annotations, grouped splits | Ingestion, manifest schema, splits implemented |
+| **ECO Lab** | Benchmark manifests, correlation/pairwise tooling, subgroup analysis | Implemented pilot tooling |
+| **ECO Critic** | Structured evidence-first LLM/human evaluation | Schemas defined; model integration deferred |
+| **ECO Loop** | Controlled revision proposals, independent evaluation, regression gates, human approval | Revision/gate records defined; autonomous loop deferred |
 
-## Intended architecture
+## Deliberate boundaries in v0.1
 
-1. **Input and normalization** — ingest manuscript files, preserve chapter/section boundaries, normalize text without destroying meaningful formatting.
-2. **Feature extraction** — calculate reproducible linguistic measurements and retain their underlying evidence.
-3. **Narrative analysis** — extract entities, events, temporal references, topics, and continuity signals.
-4. **Editorial evaluation** — ask one or more independent evaluators to assess defined dimensions using explicit rubrics and textual evidence.
-5. **Revision proposal** — let a writing agent propose targeted changes rather than silently rewriting whole chapters.
-6. **Acceptance gate** — compare the candidate revision with the baseline, check for regressions, and require human approval where appropriate.
-7. **Experiment tracking** — store inputs, configurations, model versions, scores, rationales, and decisions so results can be reproduced.
+- No composite “literary quality” score.
+- Readability formulas are English-only proxies with heuristic syllables; unsupported languages emit warnings and skip them.
+- Syntax measurements are conservative English keyword/suffix diagnostics, not parser-accurate POS or dependency analyses.
+- Narrative/character consistency analysis is deferred to Phase 3; no automatic inconsistency assertions are made.
+- LLM criticism and revision proposals are deferred until the deterministic baseline and human benchmark protocol are stable.
+- Goodreads ratings and other popularity signals are reception data, not literary-quality labels.
+- Deterministic measurements are never treated as validated literary-quality judgements; validation requires independent human labels.
 
-The writing agent and evaluator should be separated. The evaluator should not simply reward the changes proposed by the writing agent.
-
-## Planned repository layout
+## Repository layout
 
 ```text
 eco/
 ├── README.md
 ├── plan.md
-├── .gitmodules
-├── corpora/
-│   └── gutenberg/       # External Project Gutenberg corpus submodule
+├── pyproject.toml
+├── docs/
+│   ├── dimensions.md          # Phase 0 constructs/operational definitions/limitations
+│   ├── data_provenance.md     # dataset suitability, licenses, benchmark targets
+│   ├── metrics.md             # metric registry summary and known biases
+│   └── annotation-guide.md    # human pilot protocol and rubric anchors
+├── experiments/
+│   └── baseline.yaml          # smoke-test benchmark manifest
 ├── data/
-│   ├── raw/             # Acquired data; normally not committed
-│   ├── processed/       # Derived data; normally not committed
-│   └── annotations/    # Human/model annotations; access-controlled as needed
-├── docs/                # Research notes, rubrics, and methodology
-├── experiments/         # Benchmark definitions and experiment configs
-├── src/
-│   └── eco/
-│       ├── analyzer/
-│       ├── critic/
-│       ├── corpus/
-│       ├── lab/
-│       └── loop/
-├── tests/
-└── pyproject.toml
+│   ├── annotations/           # example/synthetic annotations (not validation data)
+│   ├── raw/                   # acquired data; normally not committed
+│   └── processed/             # derived data; normally not committed
+├── examples/                  # small sample manuscript and baseline report
+├── src/eco/
+│   ├── cli.py                 # init/analyze/compare/corpus/benchmark/metrics
+│   ├── config.py              # typed eco.toml configuration and hashing
+│   ├── models/                # document, analysis, annotation, revision, corpus
+│   ├── ingest/                # markdown, plaintext, Gutenberg importers
+│   ├── text/                  # normalization, segmentation, language support
+│   ├── analyzer/              # deterministic metric families + registry
+│   ├── narrative/             # later phase placeholder
+│   ├── critic/                # later phase placeholder
+│   ├── benchmark/             # grouped splits, metrics, benchmark runner
+│   ├── compare/               # report alignment and regression gates
+│   ├── storage/               # deterministic JSON/CSV, manifests, report bundles
+│   └── util/                  # dependency-free YAML subset parser
+└── tests/
+    ├── unit/
+    ├── integration/
+    └── fixtures/
 ```
-
-This is the target structure. Directories and modules will be added as implementation begins.
 
 ## Gutenberg corpus
 
-ECO references the existing [pgcorpus/gutenberg](https://github.com/pgcorpus/gutenberg) project as a Git submodule. This avoids maintaining a second copy of the corpus and keeps its provenance visible.
+ECO references the existing [pgcorpus/gutenberg](https://github.com/pgcorpus/gutenberg) project as a Git submodule at `corpora/gutenberg`. This avoids maintaining a second copy of the corpus and keeps provenance visible. Do not commit a bulk copy of the corpus.
 
-Initialize it after cloning:
+Initialize it after cloning and check it with ECO:
 
 ```bash
 git clone --recurse-submodules https://github.com/bat52/eco.git
 # Or, if already cloned:
 git submodule update --init --recursive
+eco corpus inspect ./corpora/gutenberg
 ```
 
-The upstream project provides tooling and resources for working with a standardized Project Gutenberg corpus. Consult its README, metadata, and licensing/provenance information before acquiring or redistributing any texts. ECO should not commit a bulk copy of the corpus.
+`eco corpus inspect` reports initialized status, text counts, detected metadata, languages, and top authors without modifying the checkout. Consult the upstream README, metadata, and licensing/provenance terms before acquiring or redistributing any texts.
 
 ## Benchmark strategy
 
-The benchmark should distinguish at least three different targets:
+ECO keeps three targets separate in schema and reporting:
 
-1. **Linguistic properties** — measurable characteristics of the text.
-2. **Expert or reader judgements** — assessments of literary or reading qualities.
-3. **Reception and popularity** — ratings, reviews, and readership signals.
+1. **Text properties** — deterministic measurements of the text.
+2. **Human judgements** — independent reader/expert ratings and pairwise preferences under an explicit guide.
+3. **Reception and popularity** — ratings, reviews, or readership signals. Goodreads Book Graph is assessed as reception data only and is not bundled.
 
-Potential sources to investigate:
-
-- **Project Gutenberg Corpus** — a large, structured source of public-domain texts for quantitative language analysis. See the [upstream repository](https://github.com/pgcorpus/gutenberg) and the paper [A standardized Project Gutenberg corpus for statistical analysis of natural language and quantitative linguistics](https://arxiv.org/abs/1812.08092).
-- **A Matter of Perspective** — a dataset described as containing literary novels and quality judgements; investigate its annotation protocol, access conditions, and suitability before adopting it.
-- **CLEAR readability corpus** — a possible source for human readability assessments.
-- **Goodreads Book Graph** — potentially useful for reader reception and book-level ratings, subject to its access and usage restrictions. Goodreads ratings must not be presented as direct labels for prose quality.
-
-A robust evaluation should split data by author and work, not randomly by passage alone, to reduce leakage. Where possible, match editions and record the provenance of every text and annotation.
+The benchmark runner uses deterministic splits grouped so authors and works do not leak across splits, checks for leakage, computes Spearman rank correlations with human ratings, pairwise preference accuracy with configurable metric directions, subgroup analysis by genre/period/variant/length/etc., and provides calibration/error helpers for evaluator validation. The example annotation set in `data/annotations/pilot.example.json` is synthetic smoke-test data, not human validation.
 
 ## Evaluation principles
 
@@ -108,32 +209,8 @@ A robust evaluation should split data by author and work, not randomly by passag
 - Use human pairwise judgements where absolute ratings are unreliable.
 - Measure agreement with human assessments using rank correlation and pairwise accuracy.
 - Test across genres, periods, and author groups.
-- Include adversarial examples: repetitive prose that is intentional, short-sentence monotony, artificially inflated lexical diversity, deliberate ambiguity, and stylistic variation.
-- Preserve the original text and make every proposed revision reviewable and reversible.
-
-## Initial tooling candidates
-
-The first implementation can be a Python CLI. Candidate libraries include:
-
-- [spaCy](https://spacy.io/) for linguistic processing and entity analysis.
-- [textstat](https://github.com/textstat/textstat) for readability measures.
-- [lexicalrichness](https://github.com/LSYS/lexicalrichness) for lexical diversity measures.
-- [LanguageTool](https://languagetool.org/) for grammar and style diagnostics.
-- [scikit-learn](https://scikit-learn.org/) for statistical analysis and baseline models.
-
-These are candidates, not fixed dependencies. Each metric should be justified by the research question it supports.
-
-## Contributing and research discipline
-
-ECO is experimental. Claims about evaluation quality should be supported by benchmark results, not by the apparent sophistication of a metric or an LLM explanation.
-
-Before adding a metric or evaluator:
-1. State what construct it is intended to measure.
-2. Define its observable evidence and limitations.
-3. Specify how it will be validated.
-4. Test for failure cases and unintended incentives.
-
-See [plan.md](plan.md) for the implementation roadmap.
+- Include adversarial examples: intentional repetition, short-sentence monotony, artificially inflated lexical diversity, deliberate ambiguity, and stylistic variation.
+- Preserve original texts and revision history; gates flag changes for human review rather than silently editing manuscripts.
 
 ## License
 

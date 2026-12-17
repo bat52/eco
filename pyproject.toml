@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "eco"
+version = "0.1.0"
+description = "ECO: deterministic literary analysis and evidence-first evaluation tools"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "No project license selected" }
+authors = [{ name = "ECO contributors" }]
+dependencies = []
+
+[project.optional-dependencies]
+dev = []
+
+[project.scripts]
+eco = "eco.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

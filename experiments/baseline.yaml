@@ -1,0 +1,33 @@
+# Example benchmark manifest.
+# The referenced annotation file is synthetic smoke-test data, not human validation.
+name: pilot-baseline
+description: Smoke-test benchmark demonstrating grouped splits and metric calibration tooling.
+language: en
+annotations: ../data/annotations/pilot.example.json
+
+splits:
+  seed: 42
+  ratios: [0.5, 0.25, 0.25]
+
+analysis:
+  enabled_analyzers: [sentence, paragraph, lexical, repetition, readability, syntax]
+  excluded_metrics: []
+
+metrics:
+  - sentence.length.mean
+  - sentence.length.cv
+  - lexical.type_token_ratio
+  - lexical.mattr
+  - repetition.repeated_ngram_types
+  - repetition.local_content_token_ratio
+  - readability.flesch_reading_ease
+
+targets: [clarity, voice]
+
+metric_directions:
+  repetition.repeated_ngram_types: lower
+  repetition.local_content_token_ratio: lower
+  readability.flesch_reading_ease: higher
+  sentence.length.cv: higher
+
+subgroups: [genre, period, variant, length]
