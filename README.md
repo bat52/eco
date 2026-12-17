@@ -35,11 +35,17 @@ python3 -m pip install -e .
 PYTHONPATH=src python3 -m unittest discover -s tests -v
 ```
 
-If you do not install the package, replace `eco` in the examples below with `PYTHONPATH=src python3 -m eco`.
+If you do not install the package, replace `eco` in the examples below with
+`PYTHONPATH=src python3 -m eco` or run the source-checkout wrapper `python3 eco.py`.
 
 ## Command-line usage
 
 ```bash
+# Analyze a local text by title and author (searches data/raw and corpora/gutenberg)
+python3 eco.py -title "Irene Iddesleigh" -author "Amanda McKittrick Ros"
+# Installed equivalent, with optional overrides:
+eco -title "Eveline" -author "James Joyce" -language en -output reports/eveline
+
 # Scaffold a manuscript project (eco.toml, manuscript/, reports/, experiments/)
 eco init ./my-manuscript --language en --name my-manuscript
 
@@ -71,6 +77,37 @@ eco metrics --json
 ```
 
 All commands return non-zero exit codes for invalid input or failed processing. `eco analyze`, `eco benchmark run`, and `eco compare --output` never overwrite existing output unless `--force` is explicitly supplied. `eco compare --fail-on-review` exits 3 when a protected-metric flag requires human review.
+
+### Analyze a local text by title and author
+
+`-title` and `-author` are a shortcut for finding a local Gutenberg/plain-text
+file and running the normal deterministic analysis with default configuration:
+
+```bash
+python3 eco.py -title "Eveline" -author "James Joyce"
+# Optional: choose search roots, config, output directory, or language
+python3 eco.py -title "Eveline" -author "James Joyce" \
+  -search ./data/raw -language en -output reports/eveline
+```
+
+Search defaults to `data/raw` and `corpora/gutenberg` relative to the current
+working directory; pass `-search` (repeatable) to replace them. Matching uses
+Gutenberg/front-matter title and author metadata, then filename fallbacks, and
+allows a unique close title match for typos or a main title without its subtitle
+(e.g. *Bartleby, the scrivener* for *Bartleby, the Scrivener: A Story of
+Wall-Street*). Ambiguous matches are an error, not a silent choice. Language comes from the configuration, `-language`, or explicit
+source metadata (`Language: English` → `en`); otherwise ECO fails rather than
+silently choosing a language. Reports default to `reports/<title-slug>` and
+follow the same no-overwrite rule as `eco analyze` (`-force` to overwrite).
+
+When nothing local matches and `-search` was not set, ECO falls back to the
+Project Gutenberg catalog and downloads the matching text into the gitignored
+`data/raw/` cache. Works that are collections are searched for a matching
+section heading, so a story such as *Eveline* can be resolved from *Dubliners*
+(Project Gutenberg eBook #2814) and saved as a provenance-recorded excerpt.
+Downloaded/excerpted inputs include source URL, edition, license, and extraction
+notes in their Gutenberg-style header. Pass `-offline` to disable this fallback;
+explicit `-search` paths are always local-only.
 
 ### Report outputs
 

@@ -11,8 +11,10 @@ from typing import Any
 from .analyzer import all_definitions
 from .benchmark import BenchmarkError, run_benchmark
 from .compare import compare_reports, evaluate_gate, render_comparison_summary
-from .config import ConfigError, load_config, render_toml
-from .ingest import IngestError, ingest_path, inspect_corpus
+from .config import ConfigError, default_config, load_config, render_toml
+from .fetch import FetchError, resolve_gutenberg_text
+from .ingest import IngestError, ingest_file, ingest_path, inspect_corpus, make_document_id
+from .locate import TextResolutionError, language_code_hint, resolve_text, slugify
 from .storage import (
     build_analysis_report,
     build_input_records,
@@ -96,6 +98,96 @@ def _cmd_analyze(args: argparse.Namespace) -> int:
     report = build_analysis_report(documents, config, input_records)
     output_dir = Path(args.output) if args.output else Path("reports") / "baseline"
     write_report_bundle(report, output_dir, overwrite=args.force)
+    print(f"Wrote ECO analysis report to {output_dir}")
+    print(f"  documents: {len(report.documents)}")
+    print(f"  input hash: {report.manifest.input_hash}")
+    print(f"  config hash: {report.manifest.config_hash}")
+    print(f"  warnings: {len(report.warnings)}")
+    return 0
+
+
+def _cmd_lookup(args: argparse.Namespace) -> int:
+    if args.search:
+        search_roots = [Path(value) for value in args.search]
+        strict_roots = True
+    else:
+        search_roots = [Path("data") / "raw", Path("corpora") / "gutenberg"]
+        strict_roots = False
+    try:
+        candidate = resolve_text(
+            args.title,
+            args.author,
+            search_roots,
+            strict_roots=strict_roots,
+        )
+    except TextResolutionError as local_error:
+        if args.offline or args.search:
+            raise
+        try:
+            candidate = resolve_gutenberg_text(
+                args.title,
+                args.author,
+                language=args.language,
+                cache_dir=Path("data") / "cache",
+                output_dir=Path("data") / "raw",
+            )
+        except FetchError as fetch_error:
+            raise TextResolutionError(
+                f"{local_error}; Project Gutenberg lookup failed: {fetch_error}"
+            ) from fetch_error
+    slug = slugify(candidate.title)
+
+    if args.config:
+        config = load_config(args.config)
+        if args.language:
+            config = dataclasses.replace(
+                config,
+                project=dataclasses.replace(config.project, language=args.language.strip()),
+            )
+    else:
+        language = args.language.strip() if args.language else ""
+        if not language:
+            hint = language_code_hint(candidate.language)
+            if not hint:
+                detail = (
+                    f"source language metadata: {candidate.language!r}"
+                    if candidate.language
+                    else "no source language metadata"
+                )
+                raise ConfigError(
+                    f"language must be declared explicitly ({detail}); pass --language CODE"
+                )
+            language = hint
+        config = default_config(language, name=slug, title=candidate.title)
+
+    if args.include_paragraphs:
+        config = dataclasses.replace(
+            config,
+            report=dataclasses.replace(config.report, include_paragraph_results=True),
+        )
+    if args.include_sections:
+        config = dataclasses.replace(
+            config,
+            report=dataclasses.replace(config.report, include_section_results=True),
+        )
+
+    source_label = candidate.path.name
+    metadata: dict[str, Any] = {}
+    if args.author and not candidate.metadata.get("author"):
+        metadata["author"] = args.author
+    document = ingest_file(
+        candidate.path,
+        config.language,
+        split_chapters=config.segmentation.split_chapters,
+        source=source_label,
+        document_id=make_document_id(source_label),
+        metadata=metadata or None,
+    )
+    input_records = build_input_records([candidate.path], base=candidate.path.resolve().parent)
+    report = build_analysis_report([document], config, input_records)
+    output_dir = Path(args.output) if args.output else Path("reports") / slug
+    write_report_bundle(report, output_dir, overwrite=args.force)
+    print(f"Resolved text: {candidate.path}")
     print(f"Wrote ECO analysis report to {output_dir}")
     print(f"  documents: {len(report.documents)}")
     print(f"  input hash: {report.manifest.input_hash}")
@@ -203,8 +295,65 @@ def _cmd_metrics(args: argparse.Namespace) -> int:
     return 0
 
 
+def build_lookup_parser() -> argparse.ArgumentParser:
+    parser = argparse.ArgumentParser(
+        prog="eco",
+        description=(
+            "Resolve a local text by title and author and run ECO analysis. "
+            "Searches data/raw and corpora/gutenberg by default."
+        ),
+        allow_abbrev=False,
+    )
+    parser.add_argument("-title", "--title", default=None, help="work title (exact or close match)")
+    parser.add_argument("-author", "--author", default=None, help="author name")
+    parser.add_argument("-language", "--language", default=None, help="declared language code")
+    parser.add_argument(
+        "-offline",
+        "--offline",
+        action="store_true",
+        help="do not fall back to Project Gutenberg when no local text matches",
+    )
+    parser.add_argument(
+        "-search",
+        "--search",
+        action="append",
+        default=None,
+        metavar="PATH",
+        help="file or directory to search (repeatable; replaces default search paths)",
+    )
+    parser.add_argument("-config", "--config", default=None, help="ECO configuration file")
+    parser.add_argument(
+        "-output",
+        "--output",
+        default=None,
+        help="report directory (default: reports/<title-slug>)",
+    )
+    parser.add_argument(
+        "-include-paragraphs",
+        "--include-paragraphs",
+        action="store_true",
+        help="include paragraph-level results",
+    )
+    parser.add_argument(
+        "-include-sections",
+        "--include-sections",
+        action="store_true",
+        help="force section-level results even if disabled in config",
+    )
+    parser.add_argument("-force", "--force", action="store_true", help="overwrite an existing report directory")
+    parser.set_defaults(func=_cmd_lookup)
+    return parser
+
+
 def build_parser() -> argparse.ArgumentParser:
-    parser = argparse.ArgumentParser(prog="eco", description="ECO deterministic literary analysis tools")
+    parser = argparse.ArgumentParser(
+        prog="eco",
+        description="ECO deterministic literary analysis tools",
+        epilog=(
+            "Shortcut: `eco -title \"Title\" -author \"Author\"` resolves a local text "
+            "under data/raw or corpora/gutenberg and analyzes it."
+        ),
+    )
     subparsers = parser.add_subparsers(dest="command", required=True)
 
     init_parser = subparsers.add_parser("init", help="initialize a manuscript project")
@@ -270,9 +419,16 @@ def build_parser() -> argparse.ArgumentParser:
     return parser
 
 
+SUBCOMMANDS = {"init", "analyze", "compare", "corpus", "benchmark", "metrics"}
+
+
 def main(argv: list[str] | None = None) -> int:
-    parser = build_parser()
-    args = parser.parse_args(argv)
+    raw_args = list(sys.argv[1:] if argv is None else argv)
+    if raw_args and raw_args[0] not in SUBCOMMANDS and raw_args[0] not in {"-h", "--help"}:
+        parser = build_lookup_parser()
+    else:
+        parser = build_parser()
+    args = parser.parse_args(raw_args)
     try:
         return int(args.func(args))
     except (ConfigError, IngestError, BenchmarkError, FileExistsError, FileNotFoundError, ValueError, OSError) as exc:

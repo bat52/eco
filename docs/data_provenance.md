@@ -62,6 +62,20 @@ same-work/edition groups that need human review before ingestion or splitting.
 }
 ```
 
+## On-demand Gutenberg lookup cache
+
+`eco -title ... -author ...` first searches local paths (`data/raw` and
+`corpora/gutenberg` by default). If nothing matches and the user did not pass
+`-offline` or an explicit `-search` path, it may consult the Project Gutenberg
+catalog (`pg_catalog.csv`, cached under gitignored `data/cache/`), download the
+matching public-domain e-text into gitignored `data/raw/`, or extract a matching
+section heading from a collection into a separate excerpt file. Extracted and
+downloaded inputs carry source URL, edition/source eBook ID, license, and notes
+in their header; their exact bytes and SHA-256 hash are recorded in the analysis
+manifest like any other local input. This cache is for local analysis only and
+must not be committed or redistributed, and `-offline` disables the network
+fallback entirely.
+
 ## Phase 0 corpus governance checklist
 
 - [ ] Record dataset version, retrieval date, source URL/hash, and license.

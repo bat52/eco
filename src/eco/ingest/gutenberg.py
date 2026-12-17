@@ -22,6 +22,9 @@ _HEADER_FIELDS = {
     "credits": "credits",
     "edition": "edition",
     "posting date": "posting_date",
+    "license": "license",
+    "source url": "source_url",
+    "notes": "notes",
 }
 
 

@@ -108,6 +108,80 @@ class CLIIntegrationTests(unittest.TestCase):
             finally:
                 os.chdir(previous)
 
+    def test_lookup_by_title_and_author(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            raw = Path(tmp) / "data" / "raw"
+            raw.mkdir(parents=True)
+            (raw / "eveline.txt").write_text(
+                "Title: Eveline\nAuthor: James Joyce\nLanguage: English\n"
+                "*** START OF THE PROJECT GUTENBERG EBOOK EVELINE ***\n\n"
+                "She sat at the window watching the evening invade the avenue.\n\n"
+                "*** END OF THE PROJECT GUTENBERG EBOOK EVELINE ***\n",
+                encoding="utf-8",
+            )
+            previous = Path.cwd()
+            try:
+                os.chdir(tmp)
+                code, out, err = run_cli([
+                    "-title", "Evelyne", "-author", "James Joyce"
+                ])
+                self.assertEqual(code, 0, err)
+                self.assertIn("Resolved text:", out)
+                report_dir = Path(tmp) / "reports" / "eveline"
+                self.assertTrue((report_dir / "report.json").exists())
+                report = read_json(report_dir / "report.json")
+                self.assertEqual(report["documents"][0]["document"]["title"], "Eveline")
+                self.assertEqual(report["documents"][0]["document"]["author"], "James Joyce")
+                self.assertEqual(report["manifest"]["language"], "en")
+
+                # Existing reports are immutable unless --force is supplied.
+                code, _, err = run_cli(["-title", "Eveline", "-author", "James Joyce"])
+                self.assertNotEqual(code, 0)
+                self.assertIn("overwrite", err)
+                code, _, err = run_cli([
+                    "-title", "Eveline", "-author", "James Joyce", "-force"
+                ])
+                self.assertEqual(code, 0, err)
+            finally:
+                os.chdir(previous)
+
+    def test_lookup_requires_language_without_source_metadata(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            story = Path(tmp) / "plain.txt"
+            story.write_text("A short plain text story. Another sentence follows.\n", encoding="utf-8")
+            previous = Path.cwd()
+            try:
+                os.chdir(tmp)
+                code, _, err = run_cli([
+                    "-title", "plain", "-author", "A Writer",
+                    "-search", str(story), "-output", str(Path(tmp) / "out")
+                ])
+                self.assertNotEqual(code, 0)
+                self.assertIn("language must be declared explicitly", err)
+
+                code, out, err = run_cli([
+                    "-title", "plain", "-author", "A Writer", "-language", "en",
+                    "-search", str(story), "-output", str(Path(tmp) / "out")
+                ])
+                self.assertEqual(code, 0, err)
+                report = read_json(Path(tmp) / "out" / "report.json")
+                self.assertEqual(report["documents"][0]["document"]["author"], "A Writer")
+            finally:
+                os.chdir(previous)
+
+    def test_lookup_offline_reports_no_local_match(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            previous = Path.cwd()
+            try:
+                os.chdir(tmp)
+                code, _, err = run_cli([
+                    "-title", "Missing Story", "-author", "Nobody", "-offline"
+                ])
+                self.assertNotEqual(code, 0)
+                self.assertIn("no supported text files", err)
+            finally:
+                os.chdir(previous)
+
     def test_corpus_inspect_and_metrics(self):
         with tempfile.TemporaryDirectory() as tmp:
             missing = Path(tmp) / "corpora" / "gutenberg"
