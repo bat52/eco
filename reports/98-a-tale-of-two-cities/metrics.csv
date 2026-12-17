@@ -1,0 +1,145 @@
+document_id,document_title,scope,scope_id,metric_id,version,construct,value,unit,sample_size,warnings,evidence_count
+doc-c59deb4c6625,A Tale of Two Cities,document,doc-c59deb4c6625,sentence.count,0.1,text_length_and_rhythm,7552,sentences,7552,,0
+doc-c59deb4c6625,A Tale of Two Cities,document,doc-c59deb4c6625,sentence.length.mean,0.1,text_length_and_rhythm,18.0769,tokens/sentence,7552,,0
+doc-c59deb4c6625,A Tale of Two Cities,document,doc-c59deb4c6625,sentence.length.median,0.1,text_length_and_rhythm,14.0,tokens/sentence,7552,,0
+doc-c59deb4c6625,A Tale of Two Cities,document,doc-c59deb4c6625,sentence.length.stdev,0.1,text_length_and_rhythm,16.3279,tokens,7552,,0
+doc-c59deb4c6625,A Tale of Two Cities,document,doc-c59deb4c6625,sentence.length.percentiles,0.1,text_length_and_rhythm,"{""p10"": 3.0, ""p25"": 6.0, ""p75"": 25.0, ""p90"": 40.0}",tokens,7552,,0
+doc-c59deb4c6625,A Tale of Two Cities,document,doc-c59deb4c6625,sentence.length.histogram,0.1,text_length_and_rhythm,"{""0-5"": 1661, ""11-15"": 1126, ""16-20"": 865, ""21-25"": 658, ""26-30"": 513, ""31-40"": 624, ""41+"": 708, ""6-10"": 1397}",sentences,7552,,0
+doc-c59deb4c6625,A Tale of Two Cities,document,doc-c59deb4c6625,sentence.length.cv,0.1,text_length_and_rhythm,0.9032,ratio,7552,,0
+doc-c59deb4c6625,A Tale of Two Cities,document,doc-c59deb4c6625,paragraph.count,0.1,paragraph_structure,3324,paragraphs,3324,,0
+doc-c59deb4c6625,A Tale of Two Cities,document,doc-c59deb4c6625,paragraph.sentence_count.mean,0.1,paragraph_structure,2.272,sentences/paragraph,3324,,0
+doc-c59deb4c6625,A Tale of Two Cities,document,doc-c59deb4c6625,paragraph.word_count.mean,0.1,paragraph_structure,41.0701,tokens/paragraph,3324,,0
+doc-c59deb4c6625,A Tale of Two Cities,document,doc-c59deb4c6625,paragraph.dialogue_tagged_ratio,0.1,paragraph_structure,0.6134,ratio,3324,,0
+doc-c59deb4c6625,A Tale of Two Cities,document,doc-c59deb4c6625,dialogue.character_ratio,0.1,paragraph_structure,0.311,ratio,3324,,0
+doc-c59deb4c6625,A Tale of Two Cities,document,doc-c59deb4c6625,lexical.token_count,0.1,lexical_variety,136517,tokens,136517,,0
+doc-c59deb4c6625,A Tale of Two Cities,document,doc-c59deb4c6625,lexical.type_count,0.1,lexical_variety,10209,types,10209,,0
+doc-c59deb4c6625,A Tale of Two Cities,document,doc-c59deb4c6625,lexical.type_token_ratio,0.1,lexical_variety,0.0748,ratio,136517,,0
+doc-c59deb4c6625,A Tale of Two Cities,document,doc-c59deb4c6625,lexical.mattr,0.1,lexical_variety,0.789,ratio,136517,,0
+doc-c59deb4c6625,A Tale of Two Cities,document,doc-c59deb4c6625,lexical.mtld,0.1,lexical_variety,76.409,tokens/factor,136517,,0
+doc-c59deb4c6625,A Tale of Two Cities,document,doc-c59deb4c6625,lexical.hapax_ratio,0.1,lexical_variety,0.034,ratio,136517,,0
+doc-c59deb4c6625,A Tale of Two Cities,document,doc-c59deb4c6625,repetition.repeated_content_word_types,0.1,repetition,5407,types,63583,repetition may be rhetorical or thematic; review evidence before editing,0
+doc-c59deb4c6625,A Tale of Two Cities,document,doc-c59deb4c6625,repetition.top_content_words,0.1,repetition,"[{""count"": 661, ""word"": ""said""}, {""count"": 622, ""word"": ""mr""}, {""count"": 437, ""word"": ""one""}, {""count"": 339, ""word"": ""lorry""}, {""count"": 290, ""word"": ""will""}, {""count"": 289, ""word"": ""upon""}, {""count"": 282, ""word"": ""defarge""}, {""count"": 280, ""word"": ""man""}, {""count"": 267, ""word"": ""little""}, {""count"": 265, ""word"": ""time""}, {""count"": 262, ""word"": ""now""}, {""count"": 249, ""word"": ""hand""}, {""count"": 233, ""word"": ""miss""}, {""count"": 231, ""word"": ""know""}, {""count"": 210, ""word"": ""good""}, {""count"": 209, ""word"": ""like""}, {""count"": 209, ""word"": ""two""}, {""count"": 197, ""word"": ""see""}, {""count"": 195, ""word"": ""looked""}, {""count"": 194, ""word"": ""never""}]",word-count list,63583,repetition may be rhetorical or thematic; review evidence before editing,10
+doc-c59deb4c6625,A Tale of Two Cities,document,doc-c59deb4c6625,repetition.repeated_ngram_types,0.1,repetition,20466,ngram types,136517,repetition may be rhetorical or thematic; review evidence before editing,0
+doc-c59deb4c6625,A Tale of Two Cities,document,doc-c59deb4c6625,repetition.top_ngrams,0.1,repetition,"[{""count"": 313, ""n"": 2, ""ngram"": ""mr lorry""}, {""count"": 144, ""n"": 2, ""ngram"": ""miss pross""}, {""count"": 117, ""n"": 2, ""ngram"": ""said the""}, {""count"": 113, ""n"": 2, ""ngram"": ""madame defarge""}, {""count"": 110, ""n"": 2, ""ngram"": ""said mr""}, {""count"": 97, ""n"": 2, ""ngram"": ""a little""}, {""count"": 92, ""n"": 2, ""ngram"": ""mr cruncher""}, {""count"": 92, ""n"": 2, ""ngram"": ""one of""}, {""count"": 87, ""n"": 2, ""ngram"": ""the prisoner""}, {""count"": 82, ""n"": 2, ""ngram"": ""the doctor""}]",ngram-count list,136517,repetition may be rhetorical or thematic; review evidence before editing,10
+doc-c59deb4c6625,A Tale of Two Cities,document,doc-c59deb4c6625,repetition.local_content_token_ratio,0.1,repetition,0.0799,ratio,63583,repetition may be rhetorical or thematic; review evidence before editing,0
+doc-c59deb4c6625,A Tale of Two Cities,document,doc-c59deb4c6625,readability.flesch_reading_ease,0.1,readability,69.5784,score,136512,,0
+doc-c59deb4c6625,A Tale of Two Cities,document,doc-c59deb4c6625,readability.flesch_kincaid_grade,0.1,readability,8.1743,grade,136512,,0
+doc-c59deb4c6625,A Tale of Two Cities,document,doc-c59deb4c6625,readability.coleman_liau_index,0.1,readability,7.8,grade,136512,,0
+doc-c59deb4c6625,A Tale of Two Cities,document,doc-c59deb4c6625,readability.automated_readability_index,0.1,readability,8.0471,grade,136512,,0
+doc-c59deb4c6625,A Tale of Two Cities,document,doc-c59deb4c6625,readability.smog_index,0.1,readability,10.5986,grade,7341,,0
+doc-c59deb4c6625,A Tale of Two Cities,document,doc-c59deb4c6625,syntax.clause_marker_rate,0.1,syntactic_variety,9.9079,markers/100 tokens,136517,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-c59deb4c6625,A Tale of Two Cities,document,doc-c59deb4c6625,syntax.subordinate_marker_rate,0.1,syntactic_variety,4.2669,markers/100 tokens,136517,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-c59deb4c6625,A Tale of Two Cities,document,doc-c59deb4c6625,syntax.passive_sentence_ratio,0.1,syntactic_variety,0.1045,ratio,7552,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",5
+doc-c59deb4c6625,A Tale of Two Cities,document,doc-c59deb4c6625,syntax.sentence_opener_diversity,0.1,syntactic_variety,0.1075,ratio,7552,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-c59deb4c6625,A Tale of Two Cities,document,doc-c59deb4c6625,syntax.question_sentence_ratio,0.1,syntactic_variety,0.1198,ratio,7552,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-c59deb4c6625,A Tale of Two Cities,document,doc-c59deb4c6625,syntax.exclamation_sentence_ratio,0.1,syntactic_variety,0.122,ratio,7552,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-c59deb4c6625,A Tale of Two Cities,document,doc-c59deb4c6625,syntax.comma_per_sentence,0.1,syntactic_variety,1.7381,commas/sentence,7552,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-c59deb4c6625,A Tale of Two Cities,document,doc-c59deb4c6625,syntax.adverb_rate,0.1,syntactic_variety,1.0988,tokens/100 tokens,136517,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-c59deb4c6625,A Tale of Two Cities,section,s001,sentence.count,0.1,text_length_and_rhythm,0,sentences,0,,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s001,sentence.length.mean,0.1,text_length_and_rhythm,,tokens/sentence,0,no sentences detected; sentence statistics are undefined,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s001,sentence.length.median,0.1,text_length_and_rhythm,,tokens/sentence,0,no sentences detected; sentence statistics are undefined,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s001,sentence.length.stdev,0.1,text_length_and_rhythm,,tokens,0,no sentences detected; sentence statistics are undefined,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s001,sentence.length.percentiles,0.1,text_length_and_rhythm,{},tokens,0,no sentences detected; sentence statistics are undefined,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s001,sentence.length.histogram,0.1,text_length_and_rhythm,{},sentences,0,no sentences detected; sentence statistics are undefined,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s001,sentence.length.cv,0.1,text_length_and_rhythm,,ratio,0,no sentences detected; sentence statistics are undefined,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s001,paragraph.count,0.1,paragraph_structure,0,paragraphs,0,,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s001,paragraph.sentence_count.mean,0.1,paragraph_structure,,sentences/paragraph,0,no paragraphs detected; paragraph statistics are undefined,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s001,paragraph.word_count.mean,0.1,paragraph_structure,,tokens/paragraph,0,no paragraphs detected; paragraph statistics are undefined,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s001,paragraph.dialogue_tagged_ratio,0.1,paragraph_structure,,ratio,0,no paragraphs detected; paragraph statistics are undefined,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s001,dialogue.character_ratio,0.1,paragraph_structure,,ratio,0,no paragraphs detected; paragraph statistics are undefined,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s001,lexical.token_count,0.1,lexical_variety,0,tokens,0,,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s001,lexical.type_count,0.1,lexical_variety,0,types,0,,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s001,lexical.type_token_ratio,0.1,lexical_variety,,ratio,0,no tokens; lexical diversity is undefined,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s001,lexical.mattr,0.1,lexical_variety,,ratio,0,no tokens; lexical diversity is undefined,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s001,lexical.mtld,0.1,lexical_variety,,tokens/factor,0,no tokens; lexical diversity is undefined,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s001,lexical.hapax_ratio,0.1,lexical_variety,,ratio,0,no tokens; lexical diversity is undefined,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s001,repetition.repeated_content_word_types,0.1,repetition,0,types,0,repetition may be rhetorical or thematic; review evidence before editing; very short text; repetition diagnostics are unstable,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s001,repetition.top_content_words,0.1,repetition,[],word-count list,0,repetition may be rhetorical or thematic; review evidence before editing; very short text; repetition diagnostics are unstable,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s001,repetition.repeated_ngram_types,0.1,repetition,0,ngram types,0,repetition may be rhetorical or thematic; review evidence before editing; very short text; repetition diagnostics are unstable,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s001,repetition.top_ngrams,0.1,repetition,[],ngram-count list,0,repetition may be rhetorical or thematic; review evidence before editing; very short text; repetition diagnostics are unstable,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s001,repetition.local_content_token_ratio,0.1,repetition,,ratio,0,repetition may be rhetorical or thematic; review evidence before editing; very short text; repetition diagnostics are unstable,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s001,readability.flesch_reading_ease,0.1,readability,,score,0,no words; readability measures are undefined,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s001,readability.flesch_kincaid_grade,0.1,readability,,grade,0,no words; readability measures are undefined,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s001,readability.coleman_liau_index,0.1,readability,,grade,0,no words; readability measures are undefined,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s001,readability.automated_readability_index,0.1,readability,,grade,0,no words; readability measures are undefined,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s001,readability.smog_index,0.1,readability,,grade,0,no words; readability measures are undefined,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s001,syntax.clause_marker_rate,0.1,syntactic_variety,,markers/100 tokens,0,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-c59deb4c6625,A Tale of Two Cities,section,s001,syntax.subordinate_marker_rate,0.1,syntactic_variety,,markers/100 tokens,0,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-c59deb4c6625,A Tale of Two Cities,section,s001,syntax.passive_sentence_ratio,0.1,syntactic_variety,,ratio,0,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt; no sentences; ratio is undefined",0
+doc-c59deb4c6625,A Tale of Two Cities,section,s001,syntax.sentence_opener_diversity,0.1,syntactic_variety,,ratio,0,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt; no sentences; ratio is undefined",0
+doc-c59deb4c6625,A Tale of Two Cities,section,s001,syntax.question_sentence_ratio,0.1,syntactic_variety,,ratio,0,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt; no sentences; ratio is undefined",0
+doc-c59deb4c6625,A Tale of Two Cities,section,s001,syntax.exclamation_sentence_ratio,0.1,syntactic_variety,,ratio,0,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt; no sentences; ratio is undefined",0
+doc-c59deb4c6625,A Tale of Two Cities,section,s001,syntax.comma_per_sentence,0.1,syntactic_variety,,commas/sentence,0,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt; no sentences; ratio is undefined",0
+doc-c59deb4c6625,A Tale of Two Cities,section,s001,syntax.adverb_rate,0.1,syntactic_variety,,tokens/100 tokens,0,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-c59deb4c6625,A Tale of Two Cities,section,s002,sentence.count,0.1,text_length_and_rhythm,1,sentences,1,,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s002,sentence.length.mean,0.1,text_length_and_rhythm,3.0,tokens/sentence,1,,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s002,sentence.length.median,0.1,text_length_and_rhythm,3.0,tokens/sentence,1,,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s002,sentence.length.stdev,0.1,text_length_and_rhythm,0.0,tokens,1,fewer than 2 sentences; variability is unstable,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s002,sentence.length.percentiles,0.1,text_length_and_rhythm,"{""p10"": 3.0, ""p25"": 3.0, ""p75"": 3.0, ""p90"": 3.0}",tokens,1,fewer than 2 sentences; variability is unstable,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s002,sentence.length.histogram,0.1,text_length_and_rhythm,"{""0-5"": 1, ""11-15"": 0, ""16-20"": 0, ""21-25"": 0, ""26-30"": 0, ""31-40"": 0, ""41+"": 0, ""6-10"": 0}",sentences,1,,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s002,sentence.length.cv,0.1,text_length_and_rhythm,0.0,ratio,1,fewer than 2 sentences; variability is unstable,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s002,paragraph.count,0.1,paragraph_structure,1,paragraphs,1,,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s002,paragraph.sentence_count.mean,0.1,paragraph_structure,1.0,sentences/paragraph,1,,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s002,paragraph.word_count.mean,0.1,paragraph_structure,3.0,tokens/paragraph,1,,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s002,paragraph.dialogue_tagged_ratio,0.1,paragraph_structure,0.0,ratio,1,,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s002,dialogue.character_ratio,0.1,paragraph_structure,0.0,ratio,1,,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s002,lexical.token_count,0.1,lexical_variety,3,tokens,3,,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s002,lexical.type_count,0.1,lexical_variety,3,types,3,,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s002,lexical.type_token_ratio,0.1,lexical_variety,1.0,ratio,3,TTR is length-sensitive; compare texts of similar length,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s002,lexical.mattr,0.1,lexical_variety,1.0,ratio,3,text has fewer than 50 tokens; MATTR falls back to full-text TTR,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s002,lexical.mtld,0.1,lexical_variety,3.0,tokens/factor,3,MTLD is unstable on short texts,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s002,lexical.hapax_ratio,0.1,lexical_variety,1.0,ratio,3,TTR is length-sensitive; compare texts of similar length,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s002,repetition.repeated_content_word_types,0.1,repetition,0,types,2,repetition may be rhetorical or thematic; review evidence before editing; very short text; repetition diagnostics are unstable,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s002,repetition.top_content_words,0.1,repetition,[],word-count list,2,repetition may be rhetorical or thematic; review evidence before editing; very short text; repetition diagnostics are unstable,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s002,repetition.repeated_ngram_types,0.1,repetition,0,ngram types,3,repetition may be rhetorical or thematic; review evidence before editing; very short text; repetition diagnostics are unstable,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s002,repetition.top_ngrams,0.1,repetition,[],ngram-count list,3,repetition may be rhetorical or thematic; review evidence before editing; very short text; repetition diagnostics are unstable,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s002,repetition.local_content_token_ratio,0.1,repetition,0.0,ratio,2,repetition may be rhetorical or thematic; review evidence before editing; very short text; repetition diagnostics are unstable,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s002,readability.flesch_reading_ease,0.1,readability,62.79,score,3,short sample: 3 words is below configured min_words=30,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s002,readability.flesch_kincaid_grade,0.1,readability,5.2467,grade,3,short sample: 3 words is below configured min_words=30,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s002,readability.coleman_liau_index,0.1,readability,5.6933,grade,3,short sample: 3 words is below configured min_words=30,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s002,readability.automated_readability_index,0.1,readability,5.19,grade,3,short sample: 3 words is below configured min_words=30,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s002,readability.smog_index,0.1,readability,3.1291,grade,1,short sample: 3 words is below configured min_words=30; SMOG is unreliable with fewer than 30 sentences (found 1),0
+doc-c59deb4c6625,A Tale of Two Cities,section,s002,syntax.clause_marker_rate,0.1,syntactic_variety,0.0,markers/100 tokens,3,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-c59deb4c6625,A Tale of Two Cities,section,s002,syntax.subordinate_marker_rate,0.1,syntactic_variety,0.0,markers/100 tokens,3,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-c59deb4c6625,A Tale of Two Cities,section,s002,syntax.passive_sentence_ratio,0.1,syntactic_variety,0.0,ratio,1,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-c59deb4c6625,A Tale of Two Cities,section,s002,syntax.sentence_opener_diversity,0.1,syntactic_variety,1.0,ratio,1,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-c59deb4c6625,A Tale of Two Cities,section,s002,syntax.question_sentence_ratio,0.1,syntactic_variety,0.0,ratio,1,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-c59deb4c6625,A Tale of Two Cities,section,s002,syntax.exclamation_sentence_ratio,0.1,syntactic_variety,0.0,ratio,1,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-c59deb4c6625,A Tale of Two Cities,section,s002,syntax.comma_per_sentence,0.1,syntactic_variety,0.0,commas/sentence,1,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-c59deb4c6625,A Tale of Two Cities,section,s002,syntax.adverb_rate,0.1,syntactic_variety,0.0,tokens/100 tokens,3,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-c59deb4c6625,A Tale of Two Cities,section,s003,sentence.count,0.1,text_length_and_rhythm,7551,sentences,7551,,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s003,sentence.length.mean,0.1,text_length_and_rhythm,18.0789,tokens/sentence,7551,,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s003,sentence.length.median,0.1,text_length_and_rhythm,14.0,tokens/sentence,7551,,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s003,sentence.length.stdev,0.1,text_length_and_rhythm,16.3281,tokens,7551,,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s003,sentence.length.percentiles,0.1,text_length_and_rhythm,"{""p10"": 3.0, ""p25"": 6.0, ""p75"": 25.0, ""p90"": 40.0}",tokens,7551,,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s003,sentence.length.histogram,0.1,text_length_and_rhythm,"{""0-5"": 1660, ""11-15"": 1126, ""16-20"": 865, ""21-25"": 658, ""26-30"": 513, ""31-40"": 624, ""41+"": 708, ""6-10"": 1397}",sentences,7551,,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s003,sentence.length.cv,0.1,text_length_and_rhythm,0.9032,ratio,7551,,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s003,paragraph.count,0.1,paragraph_structure,3323,paragraphs,3323,,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s003,paragraph.sentence_count.mean,0.1,paragraph_structure,2.2723,sentences/paragraph,3323,,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s003,paragraph.word_count.mean,0.1,paragraph_structure,41.0816,tokens/paragraph,3323,,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s003,paragraph.dialogue_tagged_ratio,0.1,paragraph_structure,0.6136,ratio,3323,,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s003,dialogue.character_ratio,0.1,paragraph_structure,0.311,ratio,3323,,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s003,lexical.token_count,0.1,lexical_variety,136514,tokens,136514,,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s003,lexical.type_count,0.1,lexical_variety,10208,types,10208,,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s003,lexical.type_token_ratio,0.1,lexical_variety,0.0748,ratio,136514,,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s003,lexical.mattr,0.1,lexical_variety,0.789,ratio,136514,,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s003,lexical.mtld,0.1,lexical_variety,76.386,tokens/factor,136514,,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s003,lexical.hapax_ratio,0.1,lexical_variety,0.034,ratio,136514,,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s003,repetition.repeated_content_word_types,0.1,repetition,5407,types,63581,repetition may be rhetorical or thematic; review evidence before editing,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s003,repetition.top_content_words,0.1,repetition,"[{""count"": 661, ""word"": ""said""}, {""count"": 622, ""word"": ""mr""}, {""count"": 437, ""word"": ""one""}, {""count"": 339, ""word"": ""lorry""}, {""count"": 290, ""word"": ""will""}, {""count"": 289, ""word"": ""upon""}, {""count"": 282, ""word"": ""defarge""}, {""count"": 280, ""word"": ""man""}, {""count"": 267, ""word"": ""little""}, {""count"": 265, ""word"": ""time""}, {""count"": 262, ""word"": ""now""}, {""count"": 249, ""word"": ""hand""}, {""count"": 233, ""word"": ""miss""}, {""count"": 231, ""word"": ""know""}, {""count"": 210, ""word"": ""good""}, {""count"": 209, ""word"": ""like""}, {""count"": 209, ""word"": ""two""}, {""count"": 197, ""word"": ""see""}, {""count"": 195, ""word"": ""looked""}, {""count"": 194, ""word"": ""never""}]",word-count list,63581,repetition may be rhetorical or thematic; review evidence before editing,10
+doc-c59deb4c6625,A Tale of Two Cities,section,s003,repetition.repeated_ngram_types,0.1,repetition,20466,ngram types,136514,repetition may be rhetorical or thematic; review evidence before editing,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s003,repetition.top_ngrams,0.1,repetition,"[{""count"": 313, ""n"": 2, ""ngram"": ""mr lorry""}, {""count"": 144, ""n"": 2, ""ngram"": ""miss pross""}, {""count"": 117, ""n"": 2, ""ngram"": ""said the""}, {""count"": 113, ""n"": 2, ""ngram"": ""madame defarge""}, {""count"": 110, ""n"": 2, ""ngram"": ""said mr""}, {""count"": 97, ""n"": 2, ""ngram"": ""a little""}, {""count"": 92, ""n"": 2, ""ngram"": ""mr cruncher""}, {""count"": 92, ""n"": 2, ""ngram"": ""one of""}, {""count"": 87, ""n"": 2, ""ngram"": ""the prisoner""}, {""count"": 82, ""n"": 2, ""ngram"": ""the doctor""}]",ngram-count list,136514,repetition may be rhetorical or thematic; review evidence before editing,10
+doc-c59deb4c6625,A Tale of Two Cities,section,s003,repetition.local_content_token_ratio,0.1,repetition,0.0799,ratio,63581,repetition may be rhetorical or thematic; review evidence before editing,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s003,readability.flesch_reading_ease,0.1,readability,69.5793,score,136509,,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s003,readability.flesch_kincaid_grade,0.1,readability,8.174,grade,136509,,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s003,readability.coleman_liau_index,0.1,readability,7.7999,grade,136509,,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s003,readability.automated_readability_index,0.1,readability,8.0467,grade,136509,,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s003,readability.smog_index,0.1,readability,10.5986,grade,7341,,0
+doc-c59deb4c6625,A Tale of Two Cities,section,s003,syntax.clause_marker_rate,0.1,syntactic_variety,9.9081,markers/100 tokens,136514,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-c59deb4c6625,A Tale of Two Cities,section,s003,syntax.subordinate_marker_rate,0.1,syntactic_variety,4.267,markers/100 tokens,136514,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-c59deb4c6625,A Tale of Two Cities,section,s003,syntax.passive_sentence_ratio,0.1,syntactic_variety,0.1045,ratio,7551,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",5
+doc-c59deb4c6625,A Tale of Two Cities,section,s003,syntax.sentence_opener_diversity,0.1,syntactic_variety,0.1075,ratio,7551,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-c59deb4c6625,A Tale of Two Cities,section,s003,syntax.question_sentence_ratio,0.1,syntactic_variety,0.1199,ratio,7551,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-c59deb4c6625,A Tale of Two Cities,section,s003,syntax.exclamation_sentence_ratio,0.1,syntactic_variety,0.122,ratio,7551,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-c59deb4c6625,A Tale of Two Cities,section,s003,syntax.comma_per_sentence,0.1,syntactic_variety,1.7383,commas/sentence,7551,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-c59deb4c6625,A Tale of Two Cities,section,s003,syntax.adverb_rate,0.1,syntactic_variety,1.0988,tokens/100 tokens,136514,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0

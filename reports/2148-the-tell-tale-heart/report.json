@@ -1,0 +1,1718 @@
+{
+  "documents": [
+    {
+      "document": {
+        "author": "Edgar Allan Poe",
+        "edition": "Extracted from Project Gutenberg eBook #2148 (The Works of Edgar Allan Poe — Volume 2)",
+        "id": "doc-bb83cd4acf73",
+        "language": "en",
+        "license": "Public-domain text via Project Gutenberg; verify local jurisdiction and terms before redistribution.",
+        "metadata": {
+          "author": "Edgar Allan Poe",
+          "edition": "Extracted from Project Gutenberg eBook #2148 (The Works of Edgar Allan Poe — Volume 2)",
+          "encoding": "utf-8",
+          "gutenberg_id": "2148",
+          "gutenberg_language": "English",
+          "license": "Public-domain text via Project Gutenberg; verify local jurisdiction and terms before redistribution.",
+          "notes": "Section 'THE TELL-TALE HEART.' extracted from Project Gutenberg eBook #2148.",
+          "provenance": "Project Gutenberg eBook #2148",
+          "source_format": "gutenberg",
+          "source_url": "https://www.gutenberg.org/ebooks/2148",
+          "title": "The Tell-Tale Heart"
+        },
+        "paragraph_count": 19,
+        "provenance": "Project Gutenberg eBook #2148",
+        "section_count": 1,
+        "source": "gutenberg-2148-the-tell-tale-heart.txt",
+        "title": "The Tell-Tale Heart",
+        "token_count": 2149
+      },
+      "metrics": [
+        {
+          "construct": "text_length_and_rhythm",
+          "evidence": [],
+          "metric_id": "sentence.count",
+          "sample_size": 148,
+          "scope": "document",
+          "scope_id": "doc-bb83cd4acf73",
+          "unit": "sentences",
+          "value": 148,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "text_length_and_rhythm",
+          "evidence": [],
+          "metric_id": "sentence.length.mean",
+          "sample_size": 148,
+          "scope": "document",
+          "scope_id": "doc-bb83cd4acf73",
+          "unit": "tokens/sentence",
+          "value": 14.5203,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "text_length_and_rhythm",
+          "evidence": [],
+          "metric_id": "sentence.length.median",
+          "sample_size": 148,
+          "scope": "document",
+          "scope_id": "doc-bb83cd4acf73",
+          "unit": "tokens/sentence",
+          "value": 11.0,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "text_length_and_rhythm",
+          "evidence": [],
+          "metric_id": "sentence.length.stdev",
+          "sample_size": 148,
+          "scope": "document",
+          "scope_id": "doc-bb83cd4acf73",
+          "unit": "tokens",
+          "value": 10.7411,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "text_length_and_rhythm",
+          "evidence": [],
+          "metric_id": "sentence.length.percentiles",
+          "sample_size": 148,
+          "scope": "document",
+          "scope_id": "doc-bb83cd4acf73",
+          "unit": "tokens",
+          "value": {
+            "p10": 5.0,
+            "p25": 6.0,
+            "p75": 18.25,
+            "p90": 30.3
+          },
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "text_length_and_rhythm",
+          "evidence": [],
+          "metric_id": "sentence.length.histogram",
+          "sample_size": 148,
+          "scope": "document",
+          "scope_id": "doc-bb83cd4acf73",
+          "unit": "sentences",
+          "value": {
+            "0-5": 25,
+            "11-15": 27,
+            "16-20": 19,
+            "21-25": 10,
+            "26-30": 8,
+            "31-40": 11,
+            "41+": 4,
+            "6-10": 44
+          },
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "text_length_and_rhythm",
+          "evidence": [],
+          "metric_id": "sentence.length.cv",
+          "sample_size": 148,
+          "scope": "document",
+          "scope_id": "doc-bb83cd4acf73",
+          "unit": "ratio",
+          "value": 0.7397,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "paragraph_structure",
+          "evidence": [],
+          "metric_id": "paragraph.count",
+          "sample_size": 19,
+          "scope": "document",
+          "scope_id": "doc-bb83cd4acf73",
+          "unit": "paragraphs",
+          "value": 19,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "paragraph_structure",
+          "evidence": [],
+          "metric_id": "paragraph.sentence_count.mean",
+          "sample_size": 19,
+          "scope": "document",
+          "scope_id": "doc-bb83cd4acf73",
+          "unit": "sentences/paragraph",
+          "value": 7.7895,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "paragraph_structure",
+          "evidence": [],
+          "metric_id": "paragraph.word_count.mean",
+          "sample_size": 19,
+          "scope": "document",
+          "scope_id": "doc-bb83cd4acf73",
+          "unit": "tokens/paragraph",
+          "value": 113.1053,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "paragraph_structure",
+          "evidence": [],
+          "metric_id": "paragraph.dialogue_tagged_ratio",
+          "sample_size": 19,
+          "scope": "document",
+          "scope_id": "doc-bb83cd4acf73",
+          "unit": "ratio",
+          "value": 0.0526,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "paragraph_structure",
+          "evidence": [],
+          "metric_id": "dialogue.character_ratio",
+          "sample_size": 19,
+          "scope": "document",
+          "scope_id": "doc-bb83cd4acf73",
+          "unit": "ratio",
+          "value": 0.0252,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "lexical_variety",
+          "evidence": [],
+          "metric_id": "lexical.token_count",
+          "sample_size": 2149,
+          "scope": "document",
+          "scope_id": "doc-bb83cd4acf73",
+          "unit": "tokens",
+          "value": 2149,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "lexical_variety",
+          "evidence": [],
+          "metric_id": "lexical.type_count",
+          "sample_size": 643,
+          "scope": "document",
+          "scope_id": "doc-bb83cd4acf73",
+          "unit": "types",
+          "value": 643,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "lexical_variety",
+          "evidence": [],
+          "metric_id": "lexical.type_token_ratio",
+          "sample_size": 2149,
+          "scope": "document",
+          "scope_id": "doc-bb83cd4acf73",
+          "unit": "ratio",
+          "value": 0.2992,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "lexical_variety",
+          "evidence": [],
+          "metric_id": "lexical.mattr",
+          "sample_size": 2149,
+          "scope": "document",
+          "scope_id": "doc-bb83cd4acf73",
+          "unit": "ratio",
+          "value": 0.7673,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "lexical_variety",
+          "evidence": [],
+          "metric_id": "lexical.mtld",
+          "sample_size": 2149,
+          "scope": "document",
+          "scope_id": "doc-bb83cd4acf73",
+          "unit": "tokens/factor",
+          "value": 61.2263,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "lexical_variety",
+          "evidence": [],
+          "metric_id": "lexical.hapax_ratio",
+          "sample_size": 2149,
+          "scope": "document",
+          "scope_id": "doc-bb83cd4acf73",
+          "unit": "ratio",
+          "value": 0.1805,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "repetition",
+          "evidence": [],
+          "metric_id": "repetition.repeated_content_word_types",
+          "sample_size": 977,
+          "scope": "document",
+          "scope_id": "doc-bb83cd4acf73",
+          "unit": "types",
+          "value": 176,
+          "version": "0.1",
+          "warnings": [
+            "repetition may be rhetorical or thematic; review evidence before editing"
+          ]
+        },
+        {
+          "construct": "repetition",
+          "evidence": [
+            {
+              "end": 172,
+              "excerpt": "ne. Passion there was none. I loved the old man. He had never wronged me. He had ne",
+              "paragraph_id": "p0003",
+              "scope": "paragraph",
+              "scope_id": "p0003",
+              "start": 169
+            },
+            {
+              "end": 392,
+              "excerpt": ", with a film over it. Whenever it fell upon me, my blood ran cold; and so by degree",
+              "paragraph_id": "p0003",
+              "scope": "paragraph",
+              "scope_id": "p0003",
+              "start": 388
+            },
+            {
+              "end": 244,
+              "excerpt": "eased. It grew quicker and quicker, and louder and louder every instant. The old man’s",
+              "paragraph_id": "p0012",
+              "scope": "paragraph",
+              "scope_id": "p0012",
+              "start": 238
+            },
+            {
+              "end": 108,
+              "excerpt": "t once conceived, it haunted me day and night. Object there was none. Passion there w",
+              "paragraph_id": "p0003",
+              "scope": "paragraph",
+              "scope_id": "p0003",
+              "start": 103
+            },
+            {
+              "end": 285,
+              "excerpt": "old I had no desire. I think it was his eye! yes, it was this! He had the eye of a ",
+              "paragraph_id": "p0003",
+              "scope": "paragraph",
+              "scope_id": "p0003",
+              "start": 282
+            },
+            {
+              "end": 215,
+              "excerpt": "e all was the sense of hearing acute. I heard all things in the heaven and in the ear",
+              "paragraph_id": "p0002",
+              "scope": "paragraph",
+              "scope_id": "p0002",
+              "start": 210
+            },
+            {
+              "end": 19,
+              "excerpt": "THE TELL-TALE HEART.",
+              "paragraph_id": "p0001",
+              "scope": "paragraph",
+              "scope_id": "p0001",
+              "start": 14
+            },
+            {
+              "end": 176,
+              "excerpt": "Passion there was none. I loved the old man. He had never wronged me. He had never ",
+              "paragraph_id": "p0003",
+              "scope": "paragraph",
+              "scope_id": "p0003",
+              "start": 173
+            },
+            {
+              "end": 155,
+              "excerpt": "of grief—oh, no!—it was the low stifled sound that arises from the bottom of the soul",
+              "paragraph_id": "p0008",
+              "scope": "paragraph",
+              "scope_id": "p0008",
+              "start": 150
+            },
+            {
+              "end": 18,
+              "excerpt": "I kept quite still and said nothing. For a whole hour I di",
+              "paragraph_id": "p0007",
+              "scope": "paragraph",
+              "scope_id": "p0007",
+              "start": 13
+            }
+          ],
+          "metric_id": "repetition.top_content_words",
+          "sample_size": 977,
+          "scope": "document",
+          "scope_id": "doc-bb83cd4acf73",
+          "unit": "word-count list",
+          "value": [
+            {
+              "count": 15,
+              "word": "old"
+            },
+            {
+              "count": 15,
+              "word": "upon"
+            },
+            {
+              "count": 13,
+              "word": "louder"
+            },
+            {
+              "count": 13,
+              "word": "night"
+            },
+            {
+              "count": 11,
+              "word": "eye"
+            },
+            {
+              "count": 11,
+              "word": "heard"
+            },
+            {
+              "count": 9,
+              "word": "heart"
+            },
+            {
+              "count": 9,
+              "word": "man"
+            },
+            {
+              "count": 9,
+              "word": "sound"
+            },
+            {
+              "count": 9,
+              "word": "still"
+            },
+            {
+              "count": 8,
+              "word": "head"
+            },
+            {
+              "count": 8,
+              "word": "knew"
+            },
+            {
+              "count": 8,
+              "word": "now"
+            },
+            {
+              "count": 7,
+              "word": "bed"
+            },
+            {
+              "count": 7,
+              "word": "increased"
+            },
+            {
+              "count": 7,
+              "word": "noise"
+            },
+            {
+              "count": 6,
+              "word": "every"
+            },
+            {
+              "count": 6,
+              "word": "grew"
+            },
+            {
+              "count": 6,
+              "word": "lantern"
+            },
+            {
+              "count": 6,
+              "word": "open"
+            }
+          ],
+          "version": "0.1",
+          "warnings": [
+            "repetition may be rhetorical or thematic; review evidence before editing"
+          ]
+        },
+        {
+          "construct": "repetition",
+          "evidence": [],
+          "metric_id": "repetition.repeated_ngram_types",
+          "sample_size": 2149,
+          "scope": "document",
+          "scope_id": "doc-bb83cd4acf73",
+          "unit": "ngram types",
+          "value": 202,
+          "version": "0.1",
+          "warnings": [
+            "repetition may be rhetorical or thematic; review evidence before editing"
+          ]
+        },
+        {
+          "construct": "repetition",
+          "evidence": [
+            {
+              "end": 172,
+              "excerpt": "s none. Passion there was none. I loved the old man. He had never wronged me. He had ne",
+              "paragraph_id": "p0003",
+              "scope": "paragraph",
+              "scope_id": "p0003",
+              "start": 165
+            },
+            {
+              "end": 176,
+              "excerpt": "ne. Passion there was none. I loved the old man. He had never wronged me. He had never ",
+              "paragraph_id": "p0003",
+              "scope": "paragraph",
+              "scope_id": "p0003",
+              "start": 169
+            },
+            {
+              "end": 1048,
+              "excerpt": "ust so much that a single thin ray fell upon the vulture eye. And this I did for seven l",
+              "paragraph_id": "p0004",
+              "scope": "paragraph",
+              "scope_id": "p0004",
+              "start": 1040
+            },
+            {
+              "end": 176,
+              "excerpt": "s none. Passion there was none. I loved the old man. He had never wronged me. He had never ",
+              "paragraph_id": "p0003",
+              "scope": "paragraph",
+              "scope_id": "p0003",
+              "start": 165
+            },
+            {
+              "end": 663,
+              "excerpt": "tened, through fear of robbers,) and so I knew that he could not see the opening of th",
+              "paragraph_id": "p0005",
+              "scope": "paragraph",
+              "scope_id": "p0005",
+              "start": 657
+            },
+            {
+              "end": 666,
+              "excerpt": "d and stood still. But the beating grew louder, louder! I thought the heart must burst. And no",
+              "paragraph_id": "p0012",
+              "scope": "paragraph",
+              "scope_id": "p0012",
+              "start": 652
+            },
+            {
+              "end": 447,
+              "excerpt": "en I had made an opening sufficient for my head, I put in a dark lantern, all closed, c",
+              "paragraph_id": "p0004",
+              "scope": "paragraph",
+              "scope_id": "p0004",
+              "start": 440
+            },
+            {
+              "end": 691,
+              "excerpt": "ery slowly, so that I might not disturb the old man’s sleep. It took me an hour to place my w",
+              "paragraph_id": "p0004",
+              "scope": "paragraph",
+              "scope_id": "p0004",
+              "start": 678
+            },
+            {
+              "end": 691,
+              "excerpt": "slowly, so that I might not disturb the old man’s sleep. It took me an hour to place my w",
+              "paragraph_id": "p0004",
+              "scope": "paragraph",
+              "scope_id": "p0004",
+              "start": 682
+            },
+            {
+              "end": 922,
+              "excerpt": "n my head was well in the room, I undid the lantern cautiously—oh, so cautiously—cautiously",
+              "paragraph_id": "p0004",
+              "scope": "paragraph",
+              "scope_id": "p0004",
+              "start": 911
+            }
+          ],
+          "metric_id": "repetition.top_ngrams",
+          "sample_size": 2149,
+          "scope": "document",
+          "scope_id": "doc-bb83cd4acf73",
+          "unit": "ngram-count list",
+          "value": [
+            {
+              "count": 13,
+              "n": 2,
+              "ngram": "the old"
+            },
+            {
+              "count": 9,
+              "n": 2,
+              "ngram": "old man"
+            },
+            {
+              "count": 9,
+              "n": 2,
+              "ngram": "upon the"
+            },
+            {
+              "count": 8,
+              "n": 3,
+              "ngram": "the old man"
+            },
+            {
+              "count": 7,
+              "n": 2,
+              "ngram": "i knew"
+            },
+            {
+              "count": 6,
+              "n": 2,
+              "ngram": "louder louder"
+            },
+            {
+              "count": 6,
+              "n": 2,
+              "ngram": "my head"
+            },
+            {
+              "count": 5,
+              "n": 3,
+              "ngram": "the old man's"
+            },
+            {
+              "count": 5,
+              "n": 2,
+              "ngram": "old man's"
+            },
+            {
+              "count": 5,
+              "n": 2,
+              "ngram": "the lantern"
+            }
+          ],
+          "version": "0.1",
+          "warnings": [
+            "repetition may be rhetorical or thematic; review evidence before editing"
+          ]
+        },
+        {
+          "construct": "repetition",
+          "evidence": [],
+          "metric_id": "repetition.local_content_token_ratio",
+          "sample_size": 977,
+          "scope": "document",
+          "scope_id": "doc-bb83cd4acf73",
+          "unit": "ratio",
+          "value": 0.0778,
+          "version": "0.1",
+          "warnings": [
+            "repetition may be rhetorical or thematic; review evidence before editing"
+          ]
+        },
+        {
+          "construct": "readability",
+          "evidence": [],
+          "metric_id": "readability.flesch_reading_ease",
+          "sample_size": 2149,
+          "scope": "document",
+          "scope_id": "doc-bb83cd4acf73",
+          "unit": "score",
+          "value": 78.8949,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "readability",
+          "evidence": [],
+          "metric_id": "readability.flesch_kincaid_grade",
+          "sample_size": 2149,
+          "scope": "document",
+          "scope_id": "doc-bb83cd4acf73",
+          "unit": "grade",
+          "value": 5.8869,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "readability",
+          "evidence": [],
+          "metric_id": "readability.coleman_liau_index",
+          "sample_size": 2149,
+          "scope": "document",
+          "scope_id": "doc-bb83cd4acf73",
+          "unit": "grade",
+          "value": 5.8074,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "readability",
+          "evidence": [],
+          "metric_id": "readability.automated_readability_index",
+          "sample_size": 2149,
+          "scope": "document",
+          "scope_id": "doc-bb83cd4acf73",
+          "unit": "grade",
+          "value": 4.8094,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "readability",
+          "evidence": [],
+          "metric_id": "readability.smog_index",
+          "sample_size": 147,
+          "scope": "document",
+          "scope_id": "doc-bb83cd4acf73",
+          "unit": "grade",
+          "value": 8.9763,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "syntactic_variety",
+          "evidence": [],
+          "metric_id": "syntax.clause_marker_rate",
+          "sample_size": 2149,
+          "scope": "document",
+          "scope_id": "doc-bb83cd4acf73",
+          "unit": "markers/100 tokens",
+          "value": 9.7255,
+          "version": "0.1",
+          "warnings": [
+            "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+          ]
+        },
+        {
+          "construct": "syntactic_variety",
+          "evidence": [],
+          "metric_id": "syntax.subordinate_marker_rate",
+          "sample_size": 2149,
+          "scope": "document",
+          "scope_id": "doc-bb83cd4acf73",
+          "unit": "markers/100 tokens",
+          "value": 3.49,
+          "version": "0.1",
+          "warnings": [
+            "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+          ]
+        },
+        {
+          "construct": "syntactic_variety",
+          "evidence": [
+            {
+              "end": 66,
+              "excerpt": "It was open—wide, wide open—and I grew furious as I gazed upon it.",
+              "paragraph_id": "p0010",
+              "scope": "paragraph",
+              "scope_id": "p0010",
+              "start": 0
+            },
+            {
+              "end": 540,
+              "excerpt": "A shriek had been heard by a neighbour during the night; suspicion of foul play had been aroused; information had been lodged at the police office, and they (the officers) had bee…",
+              "paragraph_id": "p0015",
+              "scope": "paragraph",
+              "scope_id": "p0015",
+              "start": 328
+            },
+            {
+              "end": 28,
+              "excerpt": "The officers were satisfied.",
+              "paragraph_id": "p0017",
+              "scope": "paragraph",
+              "scope_id": "p0017",
+              "start": 0
+            }
+          ],
+          "metric_id": "syntax.passive_sentence_ratio",
+          "sample_size": 148,
+          "scope": "document",
+          "scope_id": "doc-bb83cd4acf73",
+          "unit": "ratio",
+          "value": 0.0203,
+          "version": "0.1",
+          "warnings": [
+            "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+          ]
+        },
+        {
+          "construct": "syntactic_variety",
+          "evidence": [],
+          "metric_id": "syntax.sentence_opener_diversity",
+          "sample_size": 148,
+          "scope": "document",
+          "scope_id": "doc-bb83cd4acf73",
+          "unit": "ratio",
+          "value": 0.3243,
+          "version": "0.1",
+          "warnings": [
+            "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+          ]
+        },
+        {
+          "construct": "syntactic_variety",
+          "evidence": [],
+          "metric_id": "syntax.question_sentence_ratio",
+          "sample_size": 148,
+          "scope": "document",
+          "scope_id": "doc-bb83cd4acf73",
+          "unit": "ratio",
+          "value": 0.0811,
+          "version": "0.1",
+          "warnings": [
+            "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+          ]
+        },
+        {
+          "construct": "syntactic_variety",
+          "evidence": [],
+          "metric_id": "syntax.exclamation_sentence_ratio",
+          "sample_size": 148,
+          "scope": "document",
+          "scope_id": "doc-bb83cd4acf73",
+          "unit": "ratio",
+          "value": 0.1757,
+          "version": "0.1",
+          "warnings": [
+            "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+          ]
+        },
+        {
+          "construct": "syntactic_variety",
+          "evidence": [],
+          "metric_id": "syntax.comma_per_sentence",
+          "sample_size": 148,
+          "scope": "document",
+          "scope_id": "doc-bb83cd4acf73",
+          "unit": "commas/sentence",
+          "value": 0.9797,
+          "version": "0.1",
+          "warnings": [
+            "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+          ]
+        },
+        {
+          "construct": "syntactic_variety",
+          "evidence": [],
+          "metric_id": "syntax.adverb_rate",
+          "sample_size": 2149,
+          "scope": "document",
+          "scope_id": "doc-bb83cd4acf73",
+          "unit": "tokens/100 tokens",
+          "value": 2.0475,
+          "version": "0.1",
+          "warnings": [
+            "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "heading": "",
+          "id": "s001",
+          "metrics": [
+            {
+              "construct": "text_length_and_rhythm",
+              "evidence": [],
+              "metric_id": "sentence.count",
+              "sample_size": 148,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "sentences",
+              "value": 148,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "text_length_and_rhythm",
+              "evidence": [],
+              "metric_id": "sentence.length.mean",
+              "sample_size": 148,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "tokens/sentence",
+              "value": 14.5203,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "text_length_and_rhythm",
+              "evidence": [],
+              "metric_id": "sentence.length.median",
+              "sample_size": 148,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "tokens/sentence",
+              "value": 11.0,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "text_length_and_rhythm",
+              "evidence": [],
+              "metric_id": "sentence.length.stdev",
+              "sample_size": 148,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "tokens",
+              "value": 10.7411,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "text_length_and_rhythm",
+              "evidence": [],
+              "metric_id": "sentence.length.percentiles",
+              "sample_size": 148,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "tokens",
+              "value": {
+                "p10": 5.0,
+                "p25": 6.0,
+                "p75": 18.25,
+                "p90": 30.3
+              },
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "text_length_and_rhythm",
+              "evidence": [],
+              "metric_id": "sentence.length.histogram",
+              "sample_size": 148,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "sentences",
+              "value": {
+                "0-5": 25,
+                "11-15": 27,
+                "16-20": 19,
+                "21-25": 10,
+                "26-30": 8,
+                "31-40": 11,
+                "41+": 4,
+                "6-10": 44
+              },
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "text_length_and_rhythm",
+              "evidence": [],
+              "metric_id": "sentence.length.cv",
+              "sample_size": 148,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "ratio",
+              "value": 0.7397,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "paragraph_structure",
+              "evidence": [],
+              "metric_id": "paragraph.count",
+              "sample_size": 19,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "paragraphs",
+              "value": 19,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "paragraph_structure",
+              "evidence": [],
+              "metric_id": "paragraph.sentence_count.mean",
+              "sample_size": 19,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "sentences/paragraph",
+              "value": 7.7895,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "paragraph_structure",
+              "evidence": [],
+              "metric_id": "paragraph.word_count.mean",
+              "sample_size": 19,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "tokens/paragraph",
+              "value": 113.1053,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "paragraph_structure",
+              "evidence": [],
+              "metric_id": "paragraph.dialogue_tagged_ratio",
+              "sample_size": 19,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "ratio",
+              "value": 0.0526,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "paragraph_structure",
+              "evidence": [],
+              "metric_id": "dialogue.character_ratio",
+              "sample_size": 19,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "ratio",
+              "value": 0.0252,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "lexical_variety",
+              "evidence": [],
+              "metric_id": "lexical.token_count",
+              "sample_size": 2149,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "tokens",
+              "value": 2149,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "lexical_variety",
+              "evidence": [],
+              "metric_id": "lexical.type_count",
+              "sample_size": 643,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "types",
+              "value": 643,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "lexical_variety",
+              "evidence": [],
+              "metric_id": "lexical.type_token_ratio",
+              "sample_size": 2149,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "ratio",
+              "value": 0.2992,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "lexical_variety",
+              "evidence": [],
+              "metric_id": "lexical.mattr",
+              "sample_size": 2149,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "ratio",
+              "value": 0.7673,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "lexical_variety",
+              "evidence": [],
+              "metric_id": "lexical.mtld",
+              "sample_size": 2149,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "tokens/factor",
+              "value": 61.2263,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "lexical_variety",
+              "evidence": [],
+              "metric_id": "lexical.hapax_ratio",
+              "sample_size": 2149,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "ratio",
+              "value": 0.1805,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "repetition",
+              "evidence": [],
+              "metric_id": "repetition.repeated_content_word_types",
+              "sample_size": 977,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "types",
+              "value": 176,
+              "version": "0.1",
+              "warnings": [
+                "repetition may be rhetorical or thematic; review evidence before editing"
+              ]
+            },
+            {
+              "construct": "repetition",
+              "evidence": [
+                {
+                  "end": 172,
+                  "excerpt": "ne. Passion there was none. I loved the old man. He had never wronged me. He had ne",
+                  "paragraph_id": "p0003",
+                  "scope": "paragraph",
+                  "scope_id": "p0003",
+                  "start": 169
+                },
+                {
+                  "end": 392,
+                  "excerpt": ", with a film over it. Whenever it fell upon me, my blood ran cold; and so by degree",
+                  "paragraph_id": "p0003",
+                  "scope": "paragraph",
+                  "scope_id": "p0003",
+                  "start": 388
+                },
+                {
+                  "end": 244,
+                  "excerpt": "eased. It grew quicker and quicker, and louder and louder every instant. The old man’s",
+                  "paragraph_id": "p0012",
+                  "scope": "paragraph",
+                  "scope_id": "p0012",
+                  "start": 238
+                },
+                {
+                  "end": 108,
+                  "excerpt": "t once conceived, it haunted me day and night. Object there was none. Passion there w",
+                  "paragraph_id": "p0003",
+                  "scope": "paragraph",
+                  "scope_id": "p0003",
+                  "start": 103
+                },
+                {
+                  "end": 285,
+                  "excerpt": "old I had no desire. I think it was his eye! yes, it was this! He had the eye of a ",
+                  "paragraph_id": "p0003",
+                  "scope": "paragraph",
+                  "scope_id": "p0003",
+                  "start": 282
+                },
+                {
+                  "end": 215,
+                  "excerpt": "e all was the sense of hearing acute. I heard all things in the heaven and in the ear",
+                  "paragraph_id": "p0002",
+                  "scope": "paragraph",
+                  "scope_id": "p0002",
+                  "start": 210
+                },
+                {
+                  "end": 19,
+                  "excerpt": "THE TELL-TALE HEART.",
+                  "paragraph_id": "p0001",
+                  "scope": "paragraph",
+                  "scope_id": "p0001",
+                  "start": 14
+                },
+                {
+                  "end": 176,
+                  "excerpt": "Passion there was none. I loved the old man. He had never wronged me. He had never ",
+                  "paragraph_id": "p0003",
+                  "scope": "paragraph",
+                  "scope_id": "p0003",
+                  "start": 173
+                },
+                {
+                  "end": 155,
+                  "excerpt": "of grief—oh, no!—it was the low stifled sound that arises from the bottom of the soul",
+                  "paragraph_id": "p0008",
+                  "scope": "paragraph",
+                  "scope_id": "p0008",
+                  "start": 150
+                },
+                {
+                  "end": 18,
+                  "excerpt": "I kept quite still and said nothing. For a whole hour I di",
+                  "paragraph_id": "p0007",
+                  "scope": "paragraph",
+                  "scope_id": "p0007",
+                  "start": 13
+                }
+              ],
+              "metric_id": "repetition.top_content_words",
+              "sample_size": 977,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "word-count list",
+              "value": [
+                {
+                  "count": 15,
+                  "word": "old"
+                },
+                {
+                  "count": 15,
+                  "word": "upon"
+                },
+                {
+                  "count": 13,
+                  "word": "louder"
+                },
+                {
+                  "count": 13,
+                  "word": "night"
+                },
+                {
+                  "count": 11,
+                  "word": "eye"
+                },
+                {
+                  "count": 11,
+                  "word": "heard"
+                },
+                {
+                  "count": 9,
+                  "word": "heart"
+                },
+                {
+                  "count": 9,
+                  "word": "man"
+                },
+                {
+                  "count": 9,
+                  "word": "sound"
+                },
+                {
+                  "count": 9,
+                  "word": "still"
+                },
+                {
+                  "count": 8,
+                  "word": "head"
+                },
+                {
+                  "count": 8,
+                  "word": "knew"
+                },
+                {
+                  "count": 8,
+                  "word": "now"
+                },
+                {
+                  "count": 7,
+                  "word": "bed"
+                },
+                {
+                  "count": 7,
+                  "word": "increased"
+                },
+                {
+                  "count": 7,
+                  "word": "noise"
+                },
+                {
+                  "count": 6,
+                  "word": "every"
+                },
+                {
+                  "count": 6,
+                  "word": "grew"
+                },
+                {
+                  "count": 6,
+                  "word": "lantern"
+                },
+                {
+                  "count": 6,
+                  "word": "open"
+                }
+              ],
+              "version": "0.1",
+              "warnings": [
+                "repetition may be rhetorical or thematic; review evidence before editing"
+              ]
+            },
+            {
+              "construct": "repetition",
+              "evidence": [],
+              "metric_id": "repetition.repeated_ngram_types",
+              "sample_size": 2149,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "ngram types",
+              "value": 202,
+              "version": "0.1",
+              "warnings": [
+                "repetition may be rhetorical or thematic; review evidence before editing"
+              ]
+            },
+            {
+              "construct": "repetition",
+              "evidence": [
+                {
+                  "end": 172,
+                  "excerpt": "s none. Passion there was none. I loved the old man. He had never wronged me. He had ne",
+                  "paragraph_id": "p0003",
+                  "scope": "paragraph",
+                  "scope_id": "p0003",
+                  "start": 165
+                },
+                {
+                  "end": 176,
+                  "excerpt": "ne. Passion there was none. I loved the old man. He had never wronged me. He had never ",
+                  "paragraph_id": "p0003",
+                  "scope": "paragraph",
+                  "scope_id": "p0003",
+                  "start": 169
+                },
+                {
+                  "end": 1048,
+                  "excerpt": "ust so much that a single thin ray fell upon the vulture eye. And this I did for seven l",
+                  "paragraph_id": "p0004",
+                  "scope": "paragraph",
+                  "scope_id": "p0004",
+                  "start": 1040
+                },
+                {
+                  "end": 176,
+                  "excerpt": "s none. Passion there was none. I loved the old man. He had never wronged me. He had never ",
+                  "paragraph_id": "p0003",
+                  "scope": "paragraph",
+                  "scope_id": "p0003",
+                  "start": 165
+                },
+                {
+                  "end": 663,
+                  "excerpt": "tened, through fear of robbers,) and so I knew that he could not see the opening of th",
+                  "paragraph_id": "p0005",
+                  "scope": "paragraph",
+                  "scope_id": "p0005",
+                  "start": 657
+                },
+                {
+                  "end": 666,
+                  "excerpt": "d and stood still. But the beating grew louder, louder! I thought the heart must burst. And no",
+                  "paragraph_id": "p0012",
+                  "scope": "paragraph",
+                  "scope_id": "p0012",
+                  "start": 652
+                },
+                {
+                  "end": 447,
+                  "excerpt": "en I had made an opening sufficient for my head, I put in a dark lantern, all closed, c",
+                  "paragraph_id": "p0004",
+                  "scope": "paragraph",
+                  "scope_id": "p0004",
+                  "start": 440
+                },
+                {
+                  "end": 691,
+                  "excerpt": "ery slowly, so that I might not disturb the old man’s sleep. It took me an hour to place my w",
+                  "paragraph_id": "p0004",
+                  "scope": "paragraph",
+                  "scope_id": "p0004",
+                  "start": 678
+                },
+                {
+                  "end": 691,
+                  "excerpt": "slowly, so that I might not disturb the old man’s sleep. It took me an hour to place my w",
+                  "paragraph_id": "p0004",
+                  "scope": "paragraph",
+                  "scope_id": "p0004",
+                  "start": 682
+                },
+                {
+                  "end": 922,
+                  "excerpt": "n my head was well in the room, I undid the lantern cautiously—oh, so cautiously—cautiously",
+                  "paragraph_id": "p0004",
+                  "scope": "paragraph",
+                  "scope_id": "p0004",
+                  "start": 911
+                }
+              ],
+              "metric_id": "repetition.top_ngrams",
+              "sample_size": 2149,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "ngram-count list",
+              "value": [
+                {
+                  "count": 13,
+                  "n": 2,
+                  "ngram": "the old"
+                },
+                {
+                  "count": 9,
+                  "n": 2,
+                  "ngram": "old man"
+                },
+                {
+                  "count": 9,
+                  "n": 2,
+                  "ngram": "upon the"
+                },
+                {
+                  "count": 8,
+                  "n": 3,
+                  "ngram": "the old man"
+                },
+                {
+                  "count": 7,
+                  "n": 2,
+                  "ngram": "i knew"
+                },
+                {
+                  "count": 6,
+                  "n": 2,
+                  "ngram": "louder louder"
+                },
+                {
+                  "count": 6,
+                  "n": 2,
+                  "ngram": "my head"
+                },
+                {
+                  "count": 5,
+                  "n": 3,
+                  "ngram": "the old man's"
+                },
+                {
+                  "count": 5,
+                  "n": 2,
+                  "ngram": "old man's"
+                },
+                {
+                  "count": 5,
+                  "n": 2,
+                  "ngram": "the lantern"
+                }
+              ],
+              "version": "0.1",
+              "warnings": [
+                "repetition may be rhetorical or thematic; review evidence before editing"
+              ]
+            },
+            {
+              "construct": "repetition",
+              "evidence": [],
+              "metric_id": "repetition.local_content_token_ratio",
+              "sample_size": 977,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "ratio",
+              "value": 0.0778,
+              "version": "0.1",
+              "warnings": [
+                "repetition may be rhetorical or thematic; review evidence before editing"
+              ]
+            },
+            {
+              "construct": "readability",
+              "evidence": [],
+              "metric_id": "readability.flesch_reading_ease",
+              "sample_size": 2149,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "score",
+              "value": 78.8949,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "readability",
+              "evidence": [],
+              "metric_id": "readability.flesch_kincaid_grade",
+              "sample_size": 2149,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "grade",
+              "value": 5.8869,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "readability",
+              "evidence": [],
+              "metric_id": "readability.coleman_liau_index",
+              "sample_size": 2149,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "grade",
+              "value": 5.8074,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "readability",
+              "evidence": [],
+              "metric_id": "readability.automated_readability_index",
+              "sample_size": 2149,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "grade",
+              "value": 4.8094,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "readability",
+              "evidence": [],
+              "metric_id": "readability.smog_index",
+              "sample_size": 147,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "grade",
+              "value": 8.9763,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "syntactic_variety",
+              "evidence": [],
+              "metric_id": "syntax.clause_marker_rate",
+              "sample_size": 2149,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "markers/100 tokens",
+              "value": 9.7255,
+              "version": "0.1",
+              "warnings": [
+                "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+              ]
+            },
+            {
+              "construct": "syntactic_variety",
+              "evidence": [],
+              "metric_id": "syntax.subordinate_marker_rate",
+              "sample_size": 2149,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "markers/100 tokens",
+              "value": 3.49,
+              "version": "0.1",
+              "warnings": [
+                "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+              ]
+            },
+            {
+              "construct": "syntactic_variety",
+              "evidence": [
+                {
+                  "end": 66,
+                  "excerpt": "It was open—wide, wide open—and I grew furious as I gazed upon it.",
+                  "paragraph_id": "p0010",
+                  "scope": "paragraph",
+                  "scope_id": "p0010",
+                  "start": 0
+                },
+                {
+                  "end": 540,
+                  "excerpt": "A shriek had been heard by a neighbour during the night; suspicion of foul play had been aroused; information had been lodged at the police office, and they (the officers) had bee…",
+                  "paragraph_id": "p0015",
+                  "scope": "paragraph",
+                  "scope_id": "p0015",
+                  "start": 328
+                },
+                {
+                  "end": 28,
+                  "excerpt": "The officers were satisfied.",
+                  "paragraph_id": "p0017",
+                  "scope": "paragraph",
+                  "scope_id": "p0017",
+                  "start": 0
+                }
+              ],
+              "metric_id": "syntax.passive_sentence_ratio",
+              "sample_size": 148,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "ratio",
+              "value": 0.0203,
+              "version": "0.1",
+              "warnings": [
+                "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+              ]
+            },
+            {
+              "construct": "syntactic_variety",
+              "evidence": [],
+              "metric_id": "syntax.sentence_opener_diversity",
+              "sample_size": 148,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "ratio",
+              "value": 0.3243,
+              "version": "0.1",
+              "warnings": [
+                "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+              ]
+            },
+            {
+              "construct": "syntactic_variety",
+              "evidence": [],
+              "metric_id": "syntax.question_sentence_ratio",
+              "sample_size": 148,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "ratio",
+              "value": 0.0811,
+              "version": "0.1",
+              "warnings": [
+                "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+              ]
+            },
+            {
+              "construct": "syntactic_variety",
+              "evidence": [],
+              "metric_id": "syntax.exclamation_sentence_ratio",
+              "sample_size": 148,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "ratio",
+              "value": 0.1757,
+              "version": "0.1",
+              "warnings": [
+                "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+              ]
+            },
+            {
+              "construct": "syntactic_variety",
+              "evidence": [],
+              "metric_id": "syntax.comma_per_sentence",
+              "sample_size": 148,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "commas/sentence",
+              "value": 0.9797,
+              "version": "0.1",
+              "warnings": [
+                "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+              ]
+            },
+            {
+              "construct": "syntactic_variety",
+              "evidence": [],
+              "metric_id": "syntax.adverb_rate",
+              "sample_size": 2149,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "tokens/100 tokens",
+              "value": 2.0475,
+              "version": "0.1",
+              "warnings": [
+                "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+              ]
+            }
+          ],
+          "order": 1,
+          "paragraph_count": 19,
+          "paragraphs": []
+        }
+      ]
+    }
+  ],
+  "manifest": {
+    "config": {
+      "analysis": {
+        "enabled_analyzers": [
+          "sentence",
+          "paragraph",
+          "lexical",
+          "repetition",
+          "readability",
+          "syntax"
+        ],
+        "excluded_metrics": []
+      },
+      "compare": {
+        "absolute_tolerance": 0.0,
+        "protected_metrics": [],
+        "relative_tolerance": 0.05
+      },
+      "lexical": {
+        "mattr_window": 50,
+        "mtld_threshold": 0.72,
+        "top_content_words": 20
+      },
+      "project": {
+        "language": "en",
+        "name": "eco-example",
+        "title": "The Lantern"
+      },
+      "readability": {
+        "formulas": [
+          "flesch_reading_ease",
+          "flesch_kincaid_grade",
+          "coleman_liau_index",
+          "automated_readability_index",
+          "smog_index"
+        ],
+        "min_words": 30
+      },
+      "repetition": {
+        "max_examples": 10,
+        "ngram_max": 3,
+        "ngram_min": 2,
+        "ngram_min_count": 2,
+        "window_tokens": 30
+      },
+      "report": {
+        "include_paragraph_results": false,
+        "include_section_results": true
+      },
+      "segmentation": {
+        "sentence_splitter": "rule_based",
+        "split_chapters": true
+      }
+    },
+    "config_hash": "1c4699c93b308905727effbfdc11648acb5b26b5285ab26fa3ecc3bdb9f0d67e",
+    "dependency_versions": {
+      "eco": "0.1.0",
+      "implementation": "CPython",
+      "python": "3.14.10",
+      "runtime_dependencies": "standard library only"
+    },
+    "eco_version": "0.1.0",
+    "enabled_analyzers": [
+      "sentence",
+      "paragraph",
+      "lexical",
+      "repetition",
+      "readability",
+      "syntax"
+    ],
+    "excluded_metrics": [],
+    "input_hash": "bc1954c96b68c9fa8fd06914f85a198acbfea4cb6f484e00d810dea2379d2f29",
+    "inputs": [
+      {
+        "bytes": 13003,
+        "document_id": null,
+        "path": "gutenberg-2148-the-tell-tale-heart.txt",
+        "sha256": "2ce6f3693cd677eb3b8befd27acee724f47311f1ec52d167596fd72c1896c1c3"
+      }
+    ],
+    "language": "en",
+    "resources": {
+      "pos_tagger": "not enabled (conservative syntax heuristics in v0.1)",
+      "readability_syllables": "heuristic English counter",
+      "sentence_splitter": "rule_based"
+    },
+    "schema_version": "0.1",
+    "timestamp": "2026-12-17T21:34:48Z"
+  },
+  "schema_version": "0.1",
+  "warnings": []
+}
