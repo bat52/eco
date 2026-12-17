@@ -155,3 +155,250 @@ This document turns the ECO research concept into a staged implementation roadma
 6. Add tests for empty text, very short text, dialogue-heavy text, and intentionally repetitive prose.
 
 Do not begin with an LLM-generated overall score. First establish a reproducible baseline and a small human-judged evaluation set.
+
+
+---
+
+# Detailed implementation proposal
+
+This section proposes a concrete first architecture and implementation sequence. It is intentionally conservative: the first useful release should be a reproducible local analysis tool, not an autonomous literary judge.
+
+## 1. Scope of the first release
+
+The first release (ECO v0.1) should do four things well:
+
+1. Ingest a manuscript or a small corpus of plain-text/Markdown documents.
+2. Produce reproducible, explainable linguistic measurements at document, chapter, and paragraph level.
+3. Save machine-readable results with enough metadata to reproduce an analysis.
+4. Compare two versions of a passage and show which measurements changed.
+
+Defer full-book LLM criticism, narrative graph inference, and autonomous revision until the analyzer and evaluation protocol are stable.
+
+### Proposed command-line interface
+
+The exact syntax can evolve, but the first commands should follow this shape:
+
+```bash
+eco init ./my-manuscript
+eco analyze ./my-manuscript --config eco.toml --output reports/baseline
+eco compare reports/baseline reports/revision
+eco corpus inspect ./corpora/gutenberg
+eco benchmark run experiments/baseline.yaml
+```
+
+The CLI should return non-zero exit codes for invalid input or failed processing, and should never overwrite a report unless explicitly requested.
+
+## 2. Proposed software architecture
+
+Use a Python package with clear boundaries between orchestration, metrics, persistence, and model-backed evaluation.
+
+```text
+src/eco/
+├── cli.py                 # CLI entry point and command dispatch
+├── config.py              # Typed configuration and defaults
+├── models/
+│   ├── document.py        # Document/chapter/paragraph data structures
+│   ├── analysis.py        # Metric result and analysis manifest
+│   ├── annotation.py      # Human/LLM annotation schemas
+│   └── revision.py        # Revision pair, diff, and decision records
+├── ingest/
+│   ├── markdown.py
+│   ├── plaintext.py
+│   └── gutenberg.py
+├── text/
+│   ├── normalize.py
+│   ├── segment.py
+│   └── language.py
+├── analyzer/
+│   ├── base.py
+│   ├── sentence.py
+│   ├── lexical.py
+│   ├── repetition.py
+│   ├── readability.py
+│   └── syntax.py
+├── narrative/             # Later phase
+├── critic/                # Later phase; provider-independent interface
+├── benchmark/
+│   ├── splits.py
+│   ├── metrics.py
+│   └── reports.py
+├── compare/
+│   ├── alignment.py
+│   └── regression.py
+└── storage/
+    ├── json.py
+    └── manifest.py
+tests/
+├── unit/
+├── integration/
+└── fixtures/
+```
+
+Keep the core data structures independent of spaCy, LanguageTool, and any LLM provider. External libraries should sit behind adapters so they can be replaced without changing the report format.
+
+### Core data model
+
+- **Document**: stable ID, title, author (if known), language, source, edition, and ordered sections.
+- **Section**: stable ID, heading, order, and paragraphs.
+- **Paragraph**: stable ID, order, and source text.
+- **AnalysisManifest**: ECO version, input hash, configuration hash, timestamp, language resources, dependency versions, and enabled analyzers.
+- **MetricResult**: metric ID/version, scope, value(s), unit, sample size, warnings, and evidence references.
+- **Annotation**: rubric/version, evaluator identity/type, model and prompt versions where applicable, dimension scores, evidence spans, rationale, and confidence/abstention.
+- **RevisionRecord**: source and candidate hashes, diff, objective, writer metadata, evaluator results, gate decision, and human approval.
+
+Use JSON as the canonical interchange format initially. CSV can be generated for tabular metric summaries; do not make CSV the primary store because it loses nested metadata and provenance.
+
+## 3. Metric design and implementation order
+
+Every metric must have a stable identifier, definition, scope, formula or procedure, expected interpretation, known confounders, and tests.
+
+### Analyzer v0: implement first
+
+| Metric family | Initial measurements | Important caveat |
+|---|---|---|
+| Length and rhythm | sentence count, mean/median/stddev, percentiles, sentence-length histogram | Averages hide distribution shape; do not label a sentence length as intrinsically good |
+| Paragraph structure | paragraph lengths, sentence counts, dialogue-tagged paragraph ratio | Formatting and genre strongly affect these |
+| Lexical profile | token count, type-token ratio, moving-average TTR or MTLD, hapax ratio | Length-sensitive measures must be identified as such |
+| Repetition | repeated n-grams, repeated content words, local repetition windows | Repetition may be rhetorical or thematic, not necessarily an error |
+| Readability | language-appropriate readability measures where valid | Many formulas are language-specific and are not literary-quality measures |
+| Syntax | POS distributions, clause/dependency features, syntactic length proxies | Parser accuracy and language coverage constrain validity |
+
+Do not create a composite “quality” score in v0.1. Present each measurement with a short neutral explanation and, where possible, a comparison to the same author's baseline or a declared reference corpus.
+
+### Narrative analysis: later, evidence-first
+
+Start with entity mentions and coreference candidates, not an automatically asserted character knowledge graph. Store every inferred relationship with source spans and confidence. Add event and temporal extraction only after a manual audit set exists. A detected inconsistency should be a review candidate, not an automatic error.
+
+## 4. Configuration and report formats
+
+A project-level `eco.toml` should declare language, segmentation options, enabled metrics, exclusions, and reference profiles. Avoid silently selecting a language or readability formula.
+
+A report should contain:
+
+- Input and configuration hashes.
+- Tool and model versions.
+- Document-level and section-level results.
+- Warnings for insufficient sample size or unsupported language.
+- Evidence locations (section/paragraph/sentence IDs, with character offsets where stable).
+- A human-readable summary generated from the stored results, not a separate untraceable analysis.
+
+Reports should be immutable by default. A new run creates a new report directory; comparison links the two manifests.
+
+## 5. Benchmark and annotation protocol
+
+Build the benchmark before optimizing the evaluator.
+
+1. Select a manageable pilot set of passages across different authors, periods, and genres.
+2. Define a short annotation guide with dimension-specific anchors and examples.
+3. Ask at least two human readers to rate selected dimensions independently; use pairwise preference for direct comparisons.
+4. Record annotator disagreement rather than averaging it away without inspection.
+5. Create controlled edits with known intent (clarification, compression, reduced repetition, altered rhythm, over-explanation, and degradation).
+6. Keep author/work groups separated between development and held-out evaluation.
+7. Compare automated measures and LLM judgements with human labels using rank correlation, pairwise accuracy, calibration, and subgroup/error analysis.
+
+For the first pilot, a few hundred passages are more useful than millions of unlabelled books. The Gutenberg corpus is primarily a source of text and reference distributions; it does not supply literary-quality ground truth.
+
+## 6. LLM evaluator design
+
+Add an evaluator only after the benchmark rubric is stable.
+
+- Define a provider-neutral interface such as `evaluate_passage(input, rubric, context) -> Annotation`.
+- Require structured output validated against a versioned schema.
+- Require evidence spans for every substantive criticism or score.
+- Permit abstention and explicit uncertainty.
+- Record model identifier, prompt hash, temperature/settings, token usage, and timestamp.
+- Use blind pairwise comparison for revision candidates where possible.
+- Keep the writer and critic prompts, state, and model calls separate.
+- Run a small fixed calibration suite whenever prompts or models change.
+
+Avoid asking an LLM to infer all chapter-level context from a complete novel in one prompt. Use staged context: local passage, chapter summary, relevant character/entity facts, and selected preceding/following passages. Each supplied context item should retain provenance.
+
+## 7. Revision loop and regression gates
+
+The revision loop should be a proposal system, not an unattended manuscript editor.
+
+1. User selects a passage and states an editorial objective.
+2. Writer agent proposes one or more localized candidates and explains intended changes.
+3. ECO computes deterministic metrics for source and candidates.
+4. Independent critic evaluates source and candidates against the same rubric.
+5. Regression checks identify protected dimensions that deteriorated.
+6. User reviews a side-by-side diff and evidence.
+7. Only explicit approval writes the accepted revision; rejected candidates remain available as experiment records.
+
+A gate should not reject a revision solely because a numeric metric moved in an unexpected direction. It should flag the change for review. Thresholds should be calibrated on the controlled revision benchmark.
+
+## 8. Token-based effort estimate
+
+The estimates below refer to **LLM tokens consumed by coding/research agents while implementing ECO** (combined prompt/input and generated/output tokens). They are not human-hours, monetary prices, or the runtime token cost of analyzing an entire corpus.
+
+They assume:
+- One developer using a coding agent, with a human making architecture and acceptance decisions.
+- Python CLI, local-first execution, JSON reports, and a modest initial benchmark.
+- Existing libraries are used where appropriate rather than reimplementing NLP infrastructure.
+- Iterative agent sessions include repository context, tests, debugging, and documentation.
+- The estimates exclude the tokens needed to analyze every Gutenberg book with an LLM.
+
+| Work package | Estimated implementation tokens |
+|---|---:|
+| Phase 0 — research specification and data governance | 80k–180k |
+| Phase 1 — corpus ingestion and normalization | 180k–350k |
+| Phase 2 — deterministic analyzer v0 | 250k–500k |
+| Phase 3 — narrative/style prototype | 350k–700k |
+| Phase 4 — structured LLM critic | 250k–500k |
+| Phase 5 — annotation and benchmark tooling | 250k–550k |
+| Phase 6 — controlled revision loop | 250k–500k |
+| Phase 7 — robustness, packaging, and release | 150k–300k |
+| **Total** | **1.76M–3.58M tokens** |
+
+These are planning ranges, not measured commitments. The lower end assumes straightforward integration and limited rework; the upper end allows for debugging, schema changes, prompt calibration, and benchmark iteration. Narrative analysis and evaluation calibration are the least predictable packages.
+
+### Token budget by type
+
+As a rough planning split, expect:
+- **Input/context tokens:** 65–80% of the total, including repository files, tool outputs, test logs, and repeated context.
+- **Generated tokens:** 20–35%, including code, tests, documentation, and analysis.
+
+Actual ratios depend heavily on the coding agent's context management and whether it re-reads large files on every iteration. Keep tasks small, ask agents to inspect only relevant modules, and summarize stable decisions in repository documentation to reduce repeated context.
+
+### Separate runtime evaluation budget
+
+LLM inference for the benchmark is a different cost from implementation. Estimate it from the actual passage lengths and rubric:
+
+`runtime tokens ≈ number of evaluations × (average input tokens + average output tokens)`
+
+For example, evaluating 500 passages once with an average of 1,500 input tokens and 400 output tokens consumes approximately 950k tokens. Two independent evaluators roughly double that amount; pairwise comparisons and chapter-context windows add more. Run a small pilot first and measure actual usage before scaling.
+
+Deterministic analyzer runs should not consume LLM tokens. Do not send the full Gutenberg corpus to an LLM by default.
+
+### How to track the estimate
+
+For each implementation task, record:
+- task ID and phase;
+- model/provider and model version;
+- input and output tokens;
+- number of agent iterations;
+- files changed and tests run;
+- whether the task passed acceptance criteria.
+
+After the first two milestones, replace these broad estimates with observed median and 90th-percentile token usage per task type. Report cumulative usage separately for implementation, benchmark inference, and manuscript analysis.
+
+## 9. Recommended execution sequence
+
+The original phases are not strictly sequential. The practical critical path is:
+
+1. **Foundation:** Phase 0 plus the package skeleton, data model, configuration, and test harness.
+2. **Useful baseline:** Phase 1 ingestion plus Phase 2 analyzer v0. Deliver a working CLI before any LLM integration.
+3. **Measurement validity:** Build the human pilot and benchmark harness from Phase 5 early; do not wait until all analyzers are implemented.
+4. **Interpretive layer:** Add Phase 4 critic against the fixed rubric and pilot benchmark.
+5. **Narrative research:** Prototype Phase 3 only for a few carefully annotated cases; expand only if it demonstrates useful agreement with human review.
+6. **Revision experiments:** Phase 6 controlled loop, initially on short passages and explicit objectives.
+7. **Hardening:** Phase 7 reproducibility, docs, packaging, and held-out evaluation.
+
+### Definition of done for ECO v0.1
+
+- A user can install the package and analyze a Markdown/plain-text manuscript from the CLI.
+- The run emits a reproducible JSON report and a readable summary.
+- At least the initial length/rhythm, lexical, repetition, and basic readability metrics have tests and documented limitations.
+- The report records input/configuration hashes and tool versions.
+- A comparison command highlights changes between two reports.
+- No composite literary-quality score or autonomous rewrite is presented as validated.
