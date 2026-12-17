@@ -6,7 +6,10 @@ __pycache__/
 venv/
 dist/
 build/
-reports/
+reports/*
+# Calibration reports shared for review; other generated reports stay local.
+!reports/irene-iddesleigh/
+!reports/metamorphosis/
 *.tmp
 
 # Derived/generated corpus data is normally not committed.
