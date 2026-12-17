@@ -164,7 +164,6 @@ This document turns the ECO research concept into a staged implementation roadma
 
 Do not begin with an LLM-generated overall score. First establish a reproducible baseline and a small human-judged evaluation set.
 
-
 ---
 
 # Detailed implementation proposal
@@ -411,7 +410,6 @@ The original phases are not strictly sequential. The practical critical path is:
 - A comparison command highlights changes between two reports.
 - No composite literary-quality score or autonomous rewrite is presented as validated.
 
-
 ## Phase 5A — Book-level quality estimation
 
 This is an experimental track built on top of Phase 5. Its purpose is to investigate whether ECO's measurements contain useful signal about literary quality. It must not turn the current deterministic analyzer into an unsupported universal judge.
@@ -503,3 +501,185 @@ A large number of unlabelled Gutenberg texts does not replace a smaller, careful
 - Performance, uncertainty, subgroup limitations, and failure cases are reported.
 - ECO does not present a general-purpose numerical literary-quality score until held-out evidence supports that claim.
 
+## Phase 5B — FabulaNet research and feature comparison
+
+This is a focused external-research experiment under Phase 5A. Its purpose is to use the published FabulaNet corpus and its accompanying research resources to contextualize ECO's current feature set, identify comparable measurements, and test whether different indicators of literary recognition are associated with different linguistic characteristics. FabulaNet is a research reference and comparison dataset, not ground truth and not a replacement for ECO's own corpus.
+
+### Research questions
+
+1. **Coverage:** Which linguistic constructs already measured by FabulaNet overlap with ECO's sentence, paragraph, lexical, repetition, readability, and syntax analyzers?
+2. **Incremental value:** Do ECO's measurements provide information not already represented by FabulaNet's published feature set, where records and definitions can be matched?
+3. **Target dependence:** Do stylistic/linguistic features relate differently to reader ratings, library presence, award longlists, and canonical-anthology presence?
+4. **Confounding:** How much of an observed relationship can be explained by publication period, genre, length, author, language, or other available metadata?
+5. **Gaps:** Which potentially relevant dimensions—especially semantic, sentiment, and narrative progression—are absent from ECO's deterministic reports and worth investigating next?
+
+### Stage B1 — Acquire, inventory, and document
+
+**Tasks**
+- Locate the official FabulaNet project page, the CLARIN repository record, its data files, documentation, cited papers, and companion code repository.
+- Record the exact dataset version, download date, source URLs, authorship, citation requirements, license, and any access/use conditions in an experiment manifest.
+- Inspect the stated CC BY-NC-ND 4.0 terms before using or modifying the downloadable data. Treat the dataset as non-redistributable by default; do not commit its source files, derived redistributed tables, or novel text to ECO unless the license and any separate terms explicitly permit that use.
+- Prefer scripts that download from the official source or accept a user-supplied local file. Do not check large external corpus files into the repository.
+- Inventory file formats, sheets/tables, row counts, column names, data types, missingness, identifier fields, and available metadata.
+- Read the dataset documentation and relevant paper(s) to establish what each feature and proxy actually means. Do not infer definitions from column names alone.
+
+**Deliverables**
+- `experiments/fabulanet/README.md`: purpose, citation, source/version, license summary, setup and reproducibility instructions.
+- `experiments/fabulanet/manifest.yaml`: source URLs, version/date, checksums for downloaded inputs, license/provenance notes, and script/config versions.
+- `experiments/fabulanet/results/dataset_inventory.json`: machine-readable inventory and completeness report.
+- A short human-readable inventory report.
+
+**Acceptance criteria**
+- The experiment can be reproduced from a documented source file without committing the corpus itself.
+- Every field used downstream has a documented definition or is explicitly marked unresolved.
+- License and redistribution constraints are recorded before any data is copied into the repository.
+
+### Stage B2 — Understand the targets and sampling
+
+FabulaNet describes literary quality as a multidimensional construct and includes distinct observable proxies, including Goodreads ratings, library holdings, award longlists, and canonical-anthology presence. Preserve these as separate outcomes.
+
+**Tasks**
+- Map each available outcome to one of three broad target families: reader reception, institutional/critical recognition, or canonisation. Retain the original variable and its exact operational definition.
+- Record rating counts or other support/sample-size fields where available; a mean rating with few votes is not equivalent to one supported by many readers.
+- Inspect class balance, skew, missingness, date coverage, and selection mechanisms for every target.
+- Determine whether the dataset contains all 9,089 novels for every feature/target or only subsets.
+- Check whether books, authors, or editions are duplicated, and whether multiple records refer to the same work.
+- Document that awards and anthology presence are selective institutional signals, and library holdings may reflect availability, age, language, and collection policy as well as literary reputation.
+
+**Deliverables**
+- Target dictionary with definitions, provenance, sample counts, and caveats.
+- Per-target descriptive statistics and missingness tables.
+- A written sampling/selection-bias note.
+
+**Acceptance criteria**
+- No single composite “FabulaNet quality label” is created by default.
+- All analyses state the exact target and eligible sample.
+- Missing labels are not treated as negative labels.
+
+### Stage B3 — Map FabulaNet features to ECO constructs
+
+Create an explicit feature crosswalk before comparing values.
+
+**Tasks**
+- Build a table with one row per feature from both systems: name, definition, unit, scope (document/section/sentence), language dependence, implementation, and known confounders.
+- Classify each pair as **directly comparable**, **conceptually related but not equivalent**, or **not comparable**.
+- Compare definitions and procedures, not just similar names. For example, two lexical-diversity measures may use different windows or tokenization; two sentence-complexity measures may operate on different syntactic representations.
+- Identify FabulaNet dimensions that ECO does not currently measure, especially semantic/sentiment features, and ECO measurements that appear absent from FabulaNet.
+- Do not manufacture an ECO equivalent for a feature that cannot be computed from ECO's stored reports or source texts.
+
+**Deliverables**
+- `feature_crosswalk.csv` with definitions, mapping status, units, and caveats.
+- `feature_gaps.md` listing missing constructs and candidate future analyzers.
+- A proposed minimal set of genuinely comparable features.
+
+**Acceptance criteria**
+- Every claimed comparison is supported by a documented definition.
+- Non-equivalent features remain separate rather than being presented as interchangeable.
+- Unavailable measurements are explicitly marked, not imputed as zero.
+
+### Stage B4 — Match works to ECO reports
+
+The first comparison should use works already present in ECO's committed `reports/` corpus. Do not attempt to acquire thousands of full novels before proving that a clean match is possible.
+
+**Tasks**
+- Extract ECO report metadata (title, author, language, edition/source, token count, and input hash) from the existing report corpus.
+- Match records using normalized title and author as initial keys, then verify publication/edition details where available.
+- Maintain a match table with match method, confidence, evidence, and status: exact/verified, probable, ambiguous, or unmatched.
+- Treat translations and materially different editions as distinct text inputs. A match at the work-title level does not prove that the analyzed text is the same edition or translation.
+- Manually inspect every proposed match in the initial small corpus. Never silently accept fuzzy matches.
+- If FabulaNet supplies only aggregate linguistic measurements and not source texts, compare those measurements only where their definitions and scopes are sufficiently compatible. Do not claim to have rerun ECO on the FabulaNet novels.
+- If full texts are separately available, verify their source and usage rights independently before downloading or analyzing them. FabulaNet's metadata license does not automatically grant rights to the underlying novels.
+
+**Deliverables**
+- `matched_works.csv` with match evidence and comparability flags.
+- A report of match rate and reasons for exclusions.
+- A frozen list of eligible matched works for the pilot.
+
+**Acceptance criteria**
+- All matches in the pilot are manually verified.
+- Ambiguous matches are excluded from primary analyses and retained in an audit list.
+- Work identity and text/edition identity are recorded separately.
+
+### Stage B5 — Descriptive and statistical comparison
+
+Run exploratory analyses before fitting a predictor.
+
+**Tasks**
+- Compare distributions and correlations for the crosswalk's directly comparable features on the eligible matched sample.
+- Quantify agreement between conceptually related measurements without assuming they should be numerically identical.
+- Examine feature-feature correlations and redundancy within each feature family.
+- For each FabulaNet target separately, estimate univariate associations with features using suitable methods for the variable type and distribution.
+- Report effect sizes, uncertainty intervals, eligible sample sizes, and missing-data handling—not only p-values.
+- Correct for multiple comparisons when testing many features; distinguish exploratory findings from pre-registered or confirmatory hypotheses.
+- Inspect nonlinear patterns and subgroup variation only where sample sizes support them.
+- Control or stratify for available confounders such as publication period, genre, length, and author. Treat these controls as imperfect, especially where metadata is missing.
+- Use author-grouped resampling or author-level aggregation where feasible; avoid treating many books by one author as independent evidence.
+- Use permutation or bootstrap procedures that respect the sampling/grouping structure.
+
+**Deliverables**
+- `feature_comparison.csv`: paired feature values, match IDs, and comparability metadata.
+- `target_associations.csv`: effect sizes, confidence intervals, sample counts, raw and adjusted significance measures where applicable.
+- Plots for distributions, feature relationships, and target-specific effects.
+- A concise findings report separating robust patterns, weak/exploratory patterns, and null results.
+
+**Acceptance criteria**
+- Results can be regenerated from scripts and the manifest.
+- Multiple-testing correction and grouping choices are documented.
+- No causal claim is made from observational associations.
+- A null result is reported as a result, not hidden.
+
+### Stage B6 — Optional incremental-prediction experiment
+
+Only proceed if the inventory, feature crosswalk, match quality, sample size, and target coverage justify it. This is not the first milestone.
+
+**Tasks**
+- Define one prediction task per target; do not train on a blended label.
+- Establish baselines using the target's prevalence/mean and available metadata alone.
+- Compare: (a) metadata-only, (b) FabulaNet linguistic features, (c) ECO features on matched works, and (d) combined features where the samples permit a fair comparison.
+- Use regularized linear/ordinal models first. Add tree-based models only as secondary comparisons.
+- Use author-held-out validation; group related editions/works together. Keep feature selection and preprocessing inside training folds.
+- Compare performance and uncertainty using appropriate ranking/classification/regression metrics. Report confidence intervals and subgroup limitations.
+- Run ablations to establish whether ECO features add out-of-sample information beyond the existing feature set and metadata.
+- Do not interpret feature importance as a causal explanation or as a universal rule of good writing.
+
+**Deliverables**
+- Reproducible experiment configuration and split manifest.
+- Baseline and model comparison report.
+- Feature-ablation results and error analysis.
+
+**Acceptance criteria**
+- The model beats a relevant baseline on author-held-out data with uncertainty reported.
+- Any claimed incremental value from ECO features is supported by held-out comparisons.
+- If the sample is too small or target coverage too sparse, stop at descriptive analysis and document why.
+
+### Stage B7 — Research conclusions and ECO roadmap update
+
+**Tasks**
+- Summarize which ECO features overlap with established research measurements and whether they are reproducible/comparable.
+- Identify which feature families show consistent associations across different targets and which are target-specific.
+- List the strongest confounds and dataset limitations.
+- Prioritize possible ECO extensions (e.g. sentiment progression, semantic coherence, narrative progression) only when the dataset and papers provide a defensible rationale.
+- Update the Phase 5A experiment priorities based on the findings; do not automatically add every FabulaNet feature to ECO.
+- Keep the FabulaNet analysis as a separate experiment with a versioned report.
+
+**Deliverables**
+- `experiments/fabulanet/results/findings.md`.
+- A short decision record: continue to predictive modeling, collect better human labels, add a candidate analyzer, or stop due to insufficient comparability/data.
+- Updated Phase 5A priorities, with links to evidence from the experiment.
+
+**Acceptance criteria**
+- Conclusions distinguish reader reception, institutional recognition, and canonisation.
+- Findings state the matched sample, target definitions, uncertainty, and limitations.
+- No claim that ECO predicts literary merit is made unless independently validated against human literary-merit judgements.
+
+### Recommended first sprint for FabulaNet
+
+1. Create the experiment directory and write its README/manifest template.
+2. Obtain the official dataset and documentation locally; record version, checksum, citation, and license.
+3. Implement an inventory script that reports sheets/tables, columns, row counts, missingness, and basic distributions.
+4. Read the paper/documentation and produce a target dictionary and feature dictionary.
+5. Crosswalk FabulaNet's features against the ECO metrics already present in the committed reports.
+6. Match only the current ECO report corpus and manually verify candidate matches.
+7. Produce a feasibility note before writing any predictive-model code.
+
+**Explicit non-goals for this first sprint:** training a quality predictor, combining all proxies into one score, downloading or redistributing the underlying novels, or changing ECO's production metrics. The first decision gate is whether there is enough documented overlap and enough verified matched works to justify a statistically meaningful comparison.
