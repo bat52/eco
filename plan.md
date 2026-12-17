@@ -9,7 +9,8 @@ This document turns the ECO research concept into a staged implementation roadma
 - Keep the writing agent separate from the evaluator.
 - Preserve source texts and revision history.
 - Validate metrics against independent human judgements.
-- Treat Goodreads ratings and other popularity signals as reception data, not direct literary-quality labels.
+- Treat Goodreads ratings and other popularity signals as reader-reception data, not direct literary-quality labels.
+- Treat the existing `reports/` directory as the initial empirical ECO results corpus; do not assume that analysis metrics themselves are quality labels.
 - Do not redistribute corpus data without checking the relevant terms.
 
 ## Phase 0 — Research design and data governance
@@ -91,10 +92,15 @@ This document turns the ECO research concept into a staged implementation roadma
 ## Phase 5 — Benchmark and metric calibration
 
 **Deliverables**
+- Inventory and ingest the existing ECO analysis reports under `reports/` as the initial book-level feature dataset.
+- Build a report importer that extracts document-level and, where useful, section-level metrics while retaining report path, ECO/schema versions, input/configuration hashes, language, title, author, token count, and warnings.
+- Validate report compatibility and flag missing, malformed, duplicate, partial, or incomparable reports rather than silently combining them.
 - Human annotation protocol and annotation guide.
-- A curated set of passages with independent ratings and pairwise preferences.
+- A curated set of passages and whole books with independent ratings and pairwise preferences.
 - Controlled variants: clearer, more concise, less repetitive, rhythmically varied, over-explained, and deliberately degraded.
 - Evaluation scripts for Spearman rank correlation, pairwise ranking accuracy, calibration, and subgroup analysis.
+- A book-level metadata/labels table that keeps literary merit, reader reception, and critical recognition as separate targets.
+- A feature table joining ECO measurements to book metadata and independently sourced labels; retain provenance and confidence for every label.
 - Error analysis by genre, period, length, and author group.
 
 **Acceptance criteria**
@@ -102,6 +108,8 @@ This document turns the ECO research concept into a staged implementation roadma
 - Data splits prevent author/work leakage.
 - The evaluator is tested against adversarial examples, including intentional repetition and purposeful ambiguity.
 - No metric is retained solely because it correlates with popularity.
+- Existing `reports/` results can be reproduced into a consistent feature table, with all exclusions and compatibility warnings documented.
+- Human literary-quality labels are not inferred from Goodreads ratings, bestseller status, or Gutenberg availability.
 
 ## Phase 6 — ECO Loop: controlled revision
 
@@ -402,3 +410,96 @@ The original phases are not strictly sequential. The practical critical path is:
 - The report records input/configuration hashes and tool versions.
 - A comparison command highlights changes between two reports.
 - No composite literary-quality score or autonomous rewrite is presented as validated.
+
+
+## Phase 5A — Book-level quality estimation
+
+This is an experimental track built on top of Phase 5. Its purpose is to investigate whether ECO's measurements contain useful signal about literary quality. It must not turn the current deterministic analyzer into an unsupported universal judge.
+
+### Targets: keep distinct
+
+Maintain separate target variables rather than collapsing all forms of reception into one score:
+
+1. **Literary merit** — independent human assessments using a documented rubric, ideally including qualified/experienced readers and multiple annotators.
+2. **Reader reception** — reader ratings and review-derived signals, including Goodreads where data access and terms permit. Record rating count, collection date, and source; treat these as noisy, audience-dependent reception measures.
+3. **Critical recognition** — curated critical assessments, scholarly reception, and literary awards. Record the evidence and its provenance; recognition is not identical to intrinsic quality.
+
+Do not use one target as a substitute for another. Keep ratings, awards, reputation, and human rubric scores as separate columns.
+
+### Dataset schema
+
+Create one record per work/edition, with a stable work ID and edition/source ID. At minimum retain:
+
+- Work ID, title, author, language, publication year/period, genre (if known), edition/translator, source, license/provenance, and word/token count.
+- ECO report path, ECO version, schema version, analyzer/configuration hash, input hash, analysis date, and warnings.
+- Document-level feature values and selected distributional/section-level summaries.
+- Separate label fields for literary merit, reader reception, and critical recognition, each with source, collection date, sample size, confidence, and annotation/evidence provenance.
+- Exclusion and comparability flags, including translation, genre, text length, incomplete report, and parsing/segmentation concerns.
+
+The report files already committed under `reports/` are the initial analysis corpus. Build an importer over that directory rather than manually copying metrics into a spreadsheet. Keep raw reports immutable and generate a derived manifest/CSV/Parquet feature table. Do not assume every report has identical schema, enabled analyzers, language, or analysis scope.
+
+### Feature groups and interpretation
+
+Organize candidate predictors into interpretable groups:
+
+| Dimension | Candidate ECO features | Caution |
+|---|---|---|
+| Stylistic control and rhythm | Sentence-length distributions, percentiles, variability, punctuation | No universally optimal sentence length or variance |
+| Paragraph structure | Paragraph length/count distributions, dialogue ratios | Strongly affected by genre, dialogue, formatting, and edition |
+| Lexical profile | MATTR, MTLD, hapax ratio, vocabulary distributions | Vocabulary richness is not precision or quality; control for text length |
+| Concision and redundancy | Repeated content words, n-grams, local repetition | Repetition can be rhetorical, thematic, or character-specific |
+| Readability | Language-appropriate readability measures | Readability is not literary merit; formulas are language-dependent |
+| Syntax | POS/dependency distributions, clause and syntactic-complexity proxies | Parser coverage and accuracy constrain validity |
+| Semantic quality (future) | Precision, coherence, metaphor/cliché quality, semantic redundancy | Requires evidence-based interpretive assessment |
+| Narrative quality (future) | Continuity, progression, characterization, consistency | Requires context and human-audited labels |
+
+Keep raw features available. Standardize or transform features only within the training pipeline, and document transformations. Avoid hard-coded assumptions that high lexical diversity, low readability, long sentences, or low repetition are inherently good.
+
+### Baseline modeling sequence
+
+Start with descriptive analysis and simple, interpretable baselines:
+
+1. Inspect feature distributions, missingness, outliers, report-version compatibility, and pairwise correlations.
+2. Compare feature distributions across the deliberately contrasting benchmark works; use these as diagnostic examples, not sufficient training data.
+3. Establish naive baselines (mean/median target, and simple metadata-only baselines).
+4. Fit regularized linear/ordinal models to establish interpretable feature relationships.
+5. Only then compare tree-based models such as Random Forest or gradient boosting for nonlinear effects.
+6. Use feature ablations to test whether each analyzer family adds signal beyond metadata and simpler features.
+7. Keep model outputs dimension-specific where possible. If an aggregate score is explored, publish its definition, uncertainty, and limitations.
+
+Do not begin with a neural network or manually chosen weighted sum. The initial objective is to learn whether any stable predictive relationship exists and identify confounds, not to maximize a headline score.
+
+### Evaluation and leakage control
+
+- Split by **author and work**, not by randomly splitting chapters or passages from the same book. Hold out authors for the primary generalization test.
+- Where dataset size permits, add temporal and genre-based holdouts.
+- Report Spearman rank correlation for ranking, pairwise preference accuracy, mean absolute error or ordinal agreement where appropriate, calibration/uncertainty, and confidence intervals.
+- Compare against metadata-only and simple feature baselines.
+- Perform subgroup/error analysis by genre, period, language, translation status, length, and author group.
+- Keep a final held-out test set untouched during feature selection and model tuning.
+- Evaluate against human literary-merit labels separately from reader ratings and critical-recognition proxies.
+- Document label disagreement. Do not erase annotator disagreement by averaging without analysis.
+- Test adversarial/contrastive cases: intentional repetition, purposeful ambiguity, simple but effective prose, difficult but accomplished prose, and verbose but weak prose.
+
+### Dataset growth and readiness gates
+
+Use the following as planning targets, not statistical guarantees:
+
+| Corpus size | Intended use |
+|---:|---|
+| 10–20 works | Manual inspection, feature sanity checks, and hypothesis generation |
+| 50–100 works | Exploratory correlations and identification of confounds |
+| 200–500 works | First serious baseline models and author-held-out validation |
+| 1,000+ works | More robust subgroup and generalization analysis, provided labels are adequate |
+
+A large number of unlabelled Gutenberg texts does not replace a smaller, carefully annotated dataset. Prioritize label quality and coverage over raw book count.
+
+### Acceptance criteria
+
+- The reports importer produces a reproducible feature table from `reports/` and preserves report provenance.
+- Literary merit, reader reception, and critical recognition remain distinct targets.
+- At least one human annotation protocol and one independent label source are documented.
+- Baselines are compared with metadata-only predictors and evaluated on author-held-out works.
+- Performance, uncertainty, subgroup limitations, and failure cases are reported.
+- ECO does not present a general-purpose numerical literary-quality score until held-out evidence supports that claim.
+
