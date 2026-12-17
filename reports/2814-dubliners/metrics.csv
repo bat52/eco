@@ -1,0 +1,793 @@
+document_id,document_title,scope,scope_id,metric_id,version,construct,value,unit,sample_size,warnings,evidence_count
+doc-bbdf4cb6bb69,Dubliners,document,doc-bbdf4cb6bb69,sentence.count,0.1,text_length_and_rhythm,4719,sentences,4719,,0
+doc-bbdf4cb6bb69,Dubliners,document,doc-bbdf4cb6bb69,sentence.length.mean,0.1,text_length_and_rhythm,14.3185,tokens/sentence,4719,,0
+doc-bbdf4cb6bb69,Dubliners,document,doc-bbdf4cb6bb69,sentence.length.median,0.1,text_length_and_rhythm,12.0,tokens/sentence,4719,,0
+doc-bbdf4cb6bb69,Dubliners,document,doc-bbdf4cb6bb69,sentence.length.stdev,0.1,text_length_and_rhythm,10.184,tokens,4719,,0
+doc-bbdf4cb6bb69,Dubliners,document,doc-bbdf4cb6bb69,sentence.length.percentiles,0.1,text_length_and_rhythm,"{""p10"": 4.0, ""p25"": 7.0, ""p75"": 19.0, ""p90"": 27.0}",tokens,4719,,0
+doc-bbdf4cb6bb69,Dubliners,document,doc-bbdf4cb6bb69,sentence.length.histogram,0.1,text_length_and_rhythm,"{""0-5"": 819, ""11-15"": 967, ""16-20"": 706, ""21-25"": 440, ""26-30"": 248, ""31-40"": 218, ""41+"": 104, ""6-10"": 1217}",sentences,4719,,0
+doc-bbdf4cb6bb69,Dubliners,document,doc-bbdf4cb6bb69,sentence.length.cv,0.1,text_length_and_rhythm,0.7112,ratio,4719,,0
+doc-bbdf4cb6bb69,Dubliners,document,doc-bbdf4cb6bb69,paragraph.count,0.1,paragraph_structure,1672,paragraphs,1672,,0
+doc-bbdf4cb6bb69,Dubliners,document,doc-bbdf4cb6bb69,paragraph.sentence_count.mean,0.1,paragraph_structure,2.8224,sentences/paragraph,1672,,0
+doc-bbdf4cb6bb69,Dubliners,document,doc-bbdf4cb6bb69,paragraph.word_count.mean,0.1,paragraph_structure,40.4121,tokens/paragraph,1672,,0
+doc-bbdf4cb6bb69,Dubliners,document,doc-bbdf4cb6bb69,paragraph.dialogue_tagged_ratio,0.1,paragraph_structure,0.573,ratio,1672,,0
+doc-bbdf4cb6bb69,Dubliners,document,doc-bbdf4cb6bb69,dialogue.character_ratio,0.1,paragraph_structure,0.2084,ratio,1672,,0
+doc-bbdf4cb6bb69,Dubliners,document,doc-bbdf4cb6bb69,lexical.token_count,0.1,lexical_variety,67569,tokens,67569,,0
+doc-bbdf4cb6bb69,Dubliners,document,doc-bbdf4cb6bb69,lexical.type_count,0.1,lexical_variety,7516,types,7516,,0
+doc-bbdf4cb6bb69,Dubliners,document,doc-bbdf4cb6bb69,lexical.type_token_ratio,0.1,lexical_variety,0.1112,ratio,67569,,0
+doc-bbdf4cb6bb69,Dubliners,document,doc-bbdf4cb6bb69,lexical.mattr,0.1,lexical_variety,0.7922,ratio,67569,,0
+doc-bbdf4cb6bb69,Dubliners,document,doc-bbdf4cb6bb69,lexical.mtld,0.1,lexical_variety,79.0738,tokens/factor,67569,,0
+doc-bbdf4cb6bb69,Dubliners,document,doc-bbdf4cb6bb69,lexical.hapax_ratio,0.1,lexical_variety,0.0575,ratio,67569,,0
+doc-bbdf4cb6bb69,Dubliners,document,doc-bbdf4cb6bb69,repetition.repeated_content_word_types,0.1,repetition,3470,types,33218,repetition may be rhetorical or thematic; review evidence before editing,0
+doc-bbdf4cb6bb69,Dubliners,document,doc-bbdf4cb6bb69,repetition.top_content_words,0.1,repetition,"[{""count"": 755, ""word"": ""said""}, {""count"": 576, ""word"": ""mr""}, {""count"": 221, ""word"": ""man""}, {""count"": 210, ""word"": ""little""}, {""count"": 208, ""word"": ""one""}, {""count"": 145, ""word"": ""old""}, {""count"": 142, ""word"": ""gabriel""}, {""count"": 131, ""word"": ""like""}, {""count"": 131, ""word"": ""now""}, {""count"": 127, ""word"": ""asked""}, {""count"": 125, ""word"": ""aunt""}, {""count"": 117, ""word"": ""mrs""}, {""count"": 117, ""word"": ""two""}, {""count"": 114, ""word"": ""time""}, {""count"": 114, ""word"": ""well""}, {""count"": 113, ""word"": ""know""}, {""count"": 113, ""word"": ""went""}, {""count"": 111, ""word"": ""young""}, {""count"": 109, ""word"": ""face""}, {""count"": 101, ""word"": ""came""}]",word-count list,33218,repetition may be rhetorical or thematic; review evidence before editing,10
+doc-bbdf4cb6bb69,Dubliners,document,doc-bbdf4cb6bb69,repetition.repeated_ngram_types,0.1,repetition,9581,ngram types,67569,repetition may be rhetorical or thematic; review evidence before editing,0
+doc-bbdf4cb6bb69,Dubliners,document,doc-bbdf4cb6bb69,repetition.top_ngrams,0.1,repetition,"[{""count"": 200, ""n"": 2, ""ngram"": ""said mr""}, {""count"": 124, ""n"": 2, ""ngram"": ""he said""}, {""count"": 87, ""n"": 2, ""ngram"": ""began to""}, {""count"": 80, ""n"": 2, ""ngram"": ""a little""}, {""count"": 72, ""n"": 2, ""ngram"": ""the old""}, {""count"": 65, ""n"": 2, ""ngram"": ""aunt kate""}, {""count"": 59, ""n"": 2, ""ngram"": ""one of""}, {""count"": 57, ""n"": 2, ""ngram"": ""the room""}, {""count"": 57, ""n"": 2, ""ngram"": ""the table""}, {""count"": 56, ""n"": 2, ""ngram"": ""and said""}]",ngram-count list,67569,repetition may be rhetorical or thematic; review evidence before editing,10
+doc-bbdf4cb6bb69,Dubliners,document,doc-bbdf4cb6bb69,repetition.local_content_token_ratio,0.1,repetition,0.0878,ratio,33218,repetition may be rhetorical or thematic; review evidence before editing,0
+doc-bbdf4cb6bb69,Dubliners,document,doc-bbdf4cb6bb69,readability.flesch_reading_ease,0.1,readability,74.8809,score,67564,,0
+doc-bbdf4cb6bb69,Dubliners,document,doc-bbdf4cb6bb69,readability.flesch_kincaid_grade,0.1,readability,6.5574,grade,67564,,0
+doc-bbdf4cb6bb69,Dubliners,document,doc-bbdf4cb6bb69,readability.coleman_liau_index,0.1,readability,7.0855,grade,67564,,0
+doc-bbdf4cb6bb69,Dubliners,document,doc-bbdf4cb6bb69,readability.automated_readability_index,0.1,readability,6.0079,grade,67564,,0
+doc-bbdf4cb6bb69,Dubliners,document,doc-bbdf4cb6bb69,readability.smog_index,0.1,readability,9.476,grade,4485,,0
+doc-bbdf4cb6bb69,Dubliners,document,doc-bbdf4cb6bb69,syntax.clause_marker_rate,0.1,syntactic_variety,8.4935,markers/100 tokens,67569,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,document,doc-bbdf4cb6bb69,syntax.subordinate_marker_rate,0.1,syntactic_variety,3.3773,markers/100 tokens,67569,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,document,doc-bbdf4cb6bb69,syntax.passive_sentence_ratio,0.1,syntactic_variety,0.0617,ratio,4719,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",5
+doc-bbdf4cb6bb69,Dubliners,document,doc-bbdf4cb6bb69,syntax.sentence_opener_diversity,0.1,syntactic_variety,0.1017,ratio,4719,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,document,doc-bbdf4cb6bb69,syntax.question_sentence_ratio,0.1,syntactic_variety,0.0835,ratio,4719,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,document,doc-bbdf4cb6bb69,syntax.exclamation_sentence_ratio,0.1,syntactic_variety,0.0615,ratio,4719,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,document,doc-bbdf4cb6bb69,syntax.comma_per_sentence,0.1,syntactic_variety,0.7372,commas/sentence,4719,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,document,doc-bbdf4cb6bb69,syntax.adverb_rate,0.1,syntactic_variety,1.3571,tokens/100 tokens,67569,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s001,sentence.count,0.1,text_length_and_rhythm,1,sentences,1,,0
+doc-bbdf4cb6bb69,Dubliners,section,s001,sentence.length.mean,0.1,text_length_and_rhythm,1.0,tokens/sentence,1,,0
+doc-bbdf4cb6bb69,Dubliners,section,s001,sentence.length.median,0.1,text_length_and_rhythm,1.0,tokens/sentence,1,,0
+doc-bbdf4cb6bb69,Dubliners,section,s001,sentence.length.stdev,0.1,text_length_and_rhythm,0.0,tokens,1,fewer than 2 sentences; variability is unstable,0
+doc-bbdf4cb6bb69,Dubliners,section,s001,sentence.length.percentiles,0.1,text_length_and_rhythm,"{""p10"": 1.0, ""p25"": 1.0, ""p75"": 1.0, ""p90"": 1.0}",tokens,1,fewer than 2 sentences; variability is unstable,0
+doc-bbdf4cb6bb69,Dubliners,section,s001,sentence.length.histogram,0.1,text_length_and_rhythm,"{""0-5"": 1, ""11-15"": 0, ""16-20"": 0, ""21-25"": 0, ""26-30"": 0, ""31-40"": 0, ""41+"": 0, ""6-10"": 0}",sentences,1,,0
+doc-bbdf4cb6bb69,Dubliners,section,s001,sentence.length.cv,0.1,text_length_and_rhythm,0.0,ratio,1,fewer than 2 sentences; variability is unstable,0
+doc-bbdf4cb6bb69,Dubliners,section,s001,paragraph.count,0.1,paragraph_structure,1,paragraphs,1,,0
+doc-bbdf4cb6bb69,Dubliners,section,s001,paragraph.sentence_count.mean,0.1,paragraph_structure,1.0,sentences/paragraph,1,,0
+doc-bbdf4cb6bb69,Dubliners,section,s001,paragraph.word_count.mean,0.1,paragraph_structure,1.0,tokens/paragraph,1,,0
+doc-bbdf4cb6bb69,Dubliners,section,s001,paragraph.dialogue_tagged_ratio,0.1,paragraph_structure,0.0,ratio,1,,0
+doc-bbdf4cb6bb69,Dubliners,section,s001,dialogue.character_ratio,0.1,paragraph_structure,0.0,ratio,1,,0
+doc-bbdf4cb6bb69,Dubliners,section,s001,lexical.token_count,0.1,lexical_variety,1,tokens,1,,0
+doc-bbdf4cb6bb69,Dubliners,section,s001,lexical.type_count,0.1,lexical_variety,1,types,1,,0
+doc-bbdf4cb6bb69,Dubliners,section,s001,lexical.type_token_ratio,0.1,lexical_variety,1.0,ratio,1,TTR is length-sensitive; compare texts of similar length,0
+doc-bbdf4cb6bb69,Dubliners,section,s001,lexical.mattr,0.1,lexical_variety,1.0,ratio,1,text has fewer than 50 tokens; MATTR falls back to full-text TTR,0
+doc-bbdf4cb6bb69,Dubliners,section,s001,lexical.mtld,0.1,lexical_variety,1.0,tokens/factor,1,MTLD is unstable on short texts,0
+doc-bbdf4cb6bb69,Dubliners,section,s001,lexical.hapax_ratio,0.1,lexical_variety,1.0,ratio,1,TTR is length-sensitive; compare texts of similar length,0
+doc-bbdf4cb6bb69,Dubliners,section,s001,repetition.repeated_content_word_types,0.1,repetition,0,types,1,repetition may be rhetorical or thematic; review evidence before editing; very short text; repetition diagnostics are unstable,0
+doc-bbdf4cb6bb69,Dubliners,section,s001,repetition.top_content_words,0.1,repetition,[],word-count list,1,repetition may be rhetorical or thematic; review evidence before editing; very short text; repetition diagnostics are unstable,0
+doc-bbdf4cb6bb69,Dubliners,section,s001,repetition.repeated_ngram_types,0.1,repetition,0,ngram types,1,repetition may be rhetorical or thematic; review evidence before editing; very short text; repetition diagnostics are unstable,0
+doc-bbdf4cb6bb69,Dubliners,section,s001,repetition.top_ngrams,0.1,repetition,[],ngram-count list,1,repetition may be rhetorical or thematic; review evidence before editing; very short text; repetition diagnostics are unstable,0
+doc-bbdf4cb6bb69,Dubliners,section,s001,repetition.local_content_token_ratio,0.1,repetition,0.0,ratio,1,repetition may be rhetorical or thematic; review evidence before editing; very short text; repetition diagnostics are unstable,0
+doc-bbdf4cb6bb69,Dubliners,section,s001,readability.flesch_reading_ease,0.1,readability,36.62,score,1,short sample: 1 words is below configured min_words=30,0
+doc-bbdf4cb6bb69,Dubliners,section,s001,readability.flesch_kincaid_grade,0.1,readability,8.4,grade,1,short sample: 1 words is below configured min_words=30,0
+doc-bbdf4cb6bb69,Dubliners,section,s001,readability.coleman_liau_index,0.1,readability,-16.0,grade,1,short sample: 1 words is below configured min_words=30,0
+doc-bbdf4cb6bb69,Dubliners,section,s001,readability.automated_readability_index,0.1,readability,2.62,grade,1,short sample: 1 words is below configured min_words=30,0
+doc-bbdf4cb6bb69,Dubliners,section,s001,readability.smog_index,0.1,readability,3.1291,grade,1,short sample: 1 words is below configured min_words=30; SMOG is unreliable with fewer than 30 sentences (found 1),0
+doc-bbdf4cb6bb69,Dubliners,section,s001,syntax.clause_marker_rate,0.1,syntactic_variety,0.0,markers/100 tokens,1,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s001,syntax.subordinate_marker_rate,0.1,syntactic_variety,0.0,markers/100 tokens,1,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s001,syntax.passive_sentence_ratio,0.1,syntactic_variety,0.0,ratio,1,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s001,syntax.sentence_opener_diversity,0.1,syntactic_variety,1.0,ratio,1,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s001,syntax.question_sentence_ratio,0.1,syntactic_variety,0.0,ratio,1,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s001,syntax.exclamation_sentence_ratio,0.1,syntactic_variety,0.0,ratio,1,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s001,syntax.comma_per_sentence,0.1,syntactic_variety,0.0,commas/sentence,1,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s001,syntax.adverb_rate,0.1,syntactic_variety,0.0,tokens/100 tokens,1,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s002,sentence.count,0.1,text_length_and_rhythm,3,sentences,3,,0
+doc-bbdf4cb6bb69,Dubliners,section,s002,sentence.length.mean,0.1,text_length_and_rhythm,12.3333,tokens/sentence,3,,0
+doc-bbdf4cb6bb69,Dubliners,section,s002,sentence.length.median,0.1,text_length_and_rhythm,3.0,tokens/sentence,3,,0
+doc-bbdf4cb6bb69,Dubliners,section,s002,sentence.length.stdev,0.1,text_length_and_rhythm,14.6363,tokens,3,,0
+doc-bbdf4cb6bb69,Dubliners,section,s002,sentence.length.percentiles,0.1,text_length_and_rhythm,"{""p10"": 1.4, ""p25"": 2.0, ""p75"": 18.0, ""p90"": 27.0}",tokens,3,,0
+doc-bbdf4cb6bb69,Dubliners,section,s002,sentence.length.histogram,0.1,text_length_and_rhythm,"{""0-5"": 2, ""11-15"": 0, ""16-20"": 0, ""21-25"": 0, ""26-30"": 0, ""31-40"": 1, ""41+"": 0, ""6-10"": 0}",sentences,3,,0
+doc-bbdf4cb6bb69,Dubliners,section,s002,sentence.length.cv,0.1,text_length_and_rhythm,1.1867,ratio,3,,0
+doc-bbdf4cb6bb69,Dubliners,section,s002,paragraph.count,0.1,paragraph_structure,3,paragraphs,3,,0
+doc-bbdf4cb6bb69,Dubliners,section,s002,paragraph.sentence_count.mean,0.1,paragraph_structure,1.0,sentences/paragraph,3,,0
+doc-bbdf4cb6bb69,Dubliners,section,s002,paragraph.word_count.mean,0.1,paragraph_structure,12.3333,tokens/paragraph,3,,0
+doc-bbdf4cb6bb69,Dubliners,section,s002,paragraph.dialogue_tagged_ratio,0.1,paragraph_structure,0.0,ratio,3,,0
+doc-bbdf4cb6bb69,Dubliners,section,s002,dialogue.character_ratio,0.1,paragraph_structure,0.0,ratio,3,,0
+doc-bbdf4cb6bb69,Dubliners,section,s002,lexical.token_count,0.1,lexical_variety,37,tokens,37,,0
+doc-bbdf4cb6bb69,Dubliners,section,s002,lexical.type_count,0.1,lexical_variety,31,types,31,,0
+doc-bbdf4cb6bb69,Dubliners,section,s002,lexical.type_token_ratio,0.1,lexical_variety,0.8378,ratio,37,TTR is length-sensitive; compare texts of similar length,0
+doc-bbdf4cb6bb69,Dubliners,section,s002,lexical.mattr,0.1,lexical_variety,0.8378,ratio,37,text has fewer than 50 tokens; MATTR falls back to full-text TTR,0
+doc-bbdf4cb6bb69,Dubliners,section,s002,lexical.mtld,0.1,lexical_variety,63.8867,tokens/factor,37,MTLD is unstable on short texts,0
+doc-bbdf4cb6bb69,Dubliners,section,s002,lexical.hapax_ratio,0.1,lexical_variety,0.7838,ratio,37,TTR is length-sensitive; compare texts of similar length,0
+doc-bbdf4cb6bb69,Dubliners,section,s002,repetition.repeated_content_word_types,0.1,repetition,0,types,25,repetition may be rhetorical or thematic; review evidence before editing,0
+doc-bbdf4cb6bb69,Dubliners,section,s002,repetition.top_content_words,0.1,repetition,[],word-count list,25,repetition may be rhetorical or thematic; review evidence before editing,0
+doc-bbdf4cb6bb69,Dubliners,section,s002,repetition.repeated_ngram_types,0.1,repetition,0,ngram types,37,repetition may be rhetorical or thematic; review evidence before editing,0
+doc-bbdf4cb6bb69,Dubliners,section,s002,repetition.top_ngrams,0.1,repetition,[],ngram-count list,37,repetition may be rhetorical or thematic; review evidence before editing,0
+doc-bbdf4cb6bb69,Dubliners,section,s002,repetition.local_content_token_ratio,0.1,repetition,0.0,ratio,25,repetition may be rhetorical or thematic; review evidence before editing,0
+doc-bbdf4cb6bb69,Dubliners,section,s002,readability.flesch_reading_ease,0.1,readability,41.2368,score,37,,0
+doc-bbdf4cb6bb69,Dubliners,section,s002,readability.flesch_kincaid_grade,0.1,readability,16.6995,grade,37,,0
+doc-bbdf4cb6bb69,Dubliners,section,s002,readability.coleman_liau_index,0.1,readability,11.2108,grade,37,,0
+doc-bbdf4cb6bb69,Dubliners,section,s002,readability.automated_readability_index,0.1,readability,19.347,grade,37,,0
+doc-bbdf4cb6bb69,Dubliners,section,s002,readability.smog_index,0.1,readability,15.9032,grade,1,SMOG is unreliable with fewer than 30 sentences (found 1),0
+doc-bbdf4cb6bb69,Dubliners,section,s002,syntax.clause_marker_rate,0.1,syntactic_variety,2.7027,markers/100 tokens,37,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s002,syntax.subordinate_marker_rate,0.1,syntactic_variety,2.7027,markers/100 tokens,37,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s002,syntax.passive_sentence_ratio,0.1,syntactic_variety,0.0,ratio,3,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s002,syntax.sentence_opener_diversity,0.1,syntactic_variety,1.0,ratio,3,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s002,syntax.question_sentence_ratio,0.1,syntactic_variety,0.0,ratio,3,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s002,syntax.exclamation_sentence_ratio,0.1,syntactic_variety,0.0,ratio,3,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s002,syntax.comma_per_sentence,0.1,syntactic_variety,0.0,commas/sentence,3,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s002,syntax.adverb_rate,0.1,syntactic_variety,0.0,tokens/100 tokens,37,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s003,sentence.count,0.1,text_length_and_rhythm,200,sentences,200,,0
+doc-bbdf4cb6bb69,Dubliners,section,s003,sentence.length.mean,0.1,text_length_and_rhythm,15.45,tokens/sentence,200,,0
+doc-bbdf4cb6bb69,Dubliners,section,s003,sentence.length.median,0.1,text_length_and_rhythm,13.0,tokens/sentence,200,,0
+doc-bbdf4cb6bb69,Dubliners,section,s003,sentence.length.stdev,0.1,text_length_and_rhythm,10.7605,tokens,200,,0
+doc-bbdf4cb6bb69,Dubliners,section,s003,sentence.length.percentiles,0.1,text_length_and_rhythm,"{""p10"": 5.0, ""p25"": 7.0, ""p75"": 20.25, ""p90"": 30.1}",tokens,200,,0
+doc-bbdf4cb6bb69,Dubliners,section,s003,sentence.length.histogram,0.1,text_length_and_rhythm,"{""0-5"": 29, ""11-15"": 35, ""16-20"": 33, ""21-25"": 23, ""26-30"": 7, ""31-40"": 15, ""41+"": 5, ""6-10"": 53}",sentences,200,,0
+doc-bbdf4cb6bb69,Dubliners,section,s003,sentence.length.cv,0.1,text_length_and_rhythm,0.6965,ratio,200,,0
+doc-bbdf4cb6bb69,Dubliners,section,s003,paragraph.count,0.1,paragraph_structure,75,paragraphs,75,,0
+doc-bbdf4cb6bb69,Dubliners,section,s003,paragraph.sentence_count.mean,0.1,paragraph_structure,2.6667,sentences/paragraph,75,,0
+doc-bbdf4cb6bb69,Dubliners,section,s003,paragraph.word_count.mean,0.1,paragraph_structure,41.2,tokens/paragraph,75,,0
+doc-bbdf4cb6bb69,Dubliners,section,s003,paragraph.dialogue_tagged_ratio,0.1,paragraph_structure,0.5867,ratio,75,,0
+doc-bbdf4cb6bb69,Dubliners,section,s003,dialogue.character_ratio,0.1,paragraph_structure,0.3302,ratio,75,,0
+doc-bbdf4cb6bb69,Dubliners,section,s003,lexical.token_count,0.1,lexical_variety,3090,tokens,3090,,0
+doc-bbdf4cb6bb69,Dubliners,section,s003,lexical.type_count,0.1,lexical_variety,902,types,902,,0
+doc-bbdf4cb6bb69,Dubliners,section,s003,lexical.type_token_ratio,0.1,lexical_variety,0.2919,ratio,3090,,0
+doc-bbdf4cb6bb69,Dubliners,section,s003,lexical.mattr,0.1,lexical_variety,0.792,ratio,3090,,0
+doc-bbdf4cb6bb69,Dubliners,section,s003,lexical.mtld,0.1,lexical_variety,75.5619,tokens/factor,3090,,0
+doc-bbdf4cb6bb69,Dubliners,section,s003,lexical.hapax_ratio,0.1,lexical_variety,0.1809,ratio,3090,,0
+doc-bbdf4cb6bb69,Dubliners,section,s003,repetition.repeated_content_word_types,0.1,repetition,244,types,1381,repetition may be rhetorical or thematic; review evidence before editing,0
+doc-bbdf4cb6bb69,Dubliners,section,s003,repetition.top_content_words,0.1,repetition,"[{""count"": 37, ""word"": ""said""}, {""count"": 19, ""word"": ""aunt""}, {""count"": 19, ""word"": ""old""}, {""count"": 13, ""word"": ""eliza""}, {""count"": 11, ""word"": ""cotter""}, {""count"": 10, ""word"": ""head""}, {""count"": 10, ""word"": ""one""}, {""count"": 10, ""word"": ""us""}, {""count"": 9, ""word"": ""little""}, {""count"": 9, ""word"": ""poor""}, {""count"": 8, ""word"": ""great""}, {""count"": 8, ""word"": ""say""}, {""count"": 8, ""word"": ""went""}, {""count"": 7, ""word"": ""house""}, {""count"": 7, ""word"": ""knew""}, {""count"": 7, ""word"": ""like""}, {""count"": 7, ""word"": ""night""}, {""count"": 7, ""word"": ""now""}, {""count"": 7, ""word"": ""something""}, {""count"": 6, ""word"": ""always""}]",word-count list,1381,repetition may be rhetorical or thematic; review evidence before editing,10
+doc-bbdf4cb6bb69,Dubliners,section,s003,repetition.repeated_ngram_types,0.1,repetition,255,ngram types,3090,repetition may be rhetorical or thematic; review evidence before editing,0
+doc-bbdf4cb6bb69,Dubliners,section,s003,repetition.top_ngrams,0.1,repetition,"[{""count"": 19, ""n"": 2, ""ngram"": ""my aunt""}, {""count"": 10, ""n"": 2, ""ngram"": ""said my""}, {""count"": 9, ""n"": 3, ""ngram"": ""said my aunt""}, {""count"": 8, ""n"": 2, ""ngram"": ""the old""}, {""count"": 7, ""n"": 2, ""ngram"": ""old cotter""}, {""count"": 6, ""n"": 2, ""ngram"": ""she said""}, {""count"": 6, ""n"": 2, ""ngram"": ""used to""}, {""count"": 5, ""n"": 3, ""ngram"": ""he used to""}, {""count"": 5, ""n"": 2, ""ngram"": ""a great""}, {""count"": 5, ""n"": 2, ""ngram"": ""began to""}]",ngram-count list,3090,repetition may be rhetorical or thematic; review evidence before editing,10
+doc-bbdf4cb6bb69,Dubliners,section,s003,repetition.local_content_token_ratio,0.1,repetition,0.0659,ratio,1381,repetition may be rhetorical or thematic; review evidence before editing,0
+doc-bbdf4cb6bb69,Dubliners,section,s003,readability.flesch_reading_ease,0.1,readability,76.2865,score,3089,,0
+doc-bbdf4cb6bb69,Dubliners,section,s003,readability.flesch_kincaid_grade,0.1,readability,6.6792,grade,3089,,0
+doc-bbdf4cb6bb69,Dubliners,section,s003,readability.coleman_liau_index,0.1,readability,6.3962,grade,3089,,0
+doc-bbdf4cb6bb69,Dubliners,section,s003,readability.automated_readability_index,0.1,readability,5.9723,grade,3089,,0
+doc-bbdf4cb6bb69,Dubliners,section,s003,readability.smog_index,0.1,readability,9.6466,grade,189,,0
+doc-bbdf4cb6bb69,Dubliners,section,s003,syntax.clause_marker_rate,0.1,syntactic_variety,10.1294,markers/100 tokens,3090,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s003,syntax.subordinate_marker_rate,0.1,syntactic_variety,4.0777,markers/100 tokens,3090,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s003,syntax.passive_sentence_ratio,0.1,syntactic_variety,0.04,ratio,200,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",5
+doc-bbdf4cb6bb69,Dubliners,section,s003,syntax.sentence_opener_diversity,0.1,syntactic_variety,0.35,ratio,200,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s003,syntax.question_sentence_ratio,0.1,syntactic_variety,0.055,ratio,200,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s003,syntax.exclamation_sentence_ratio,0.1,syntactic_variety,0.04,ratio,200,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s003,syntax.comma_per_sentence,0.1,syntactic_variety,0.66,commas/sentence,200,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s003,syntax.adverb_rate,0.1,syntactic_variety,1.2298,tokens/100 tokens,3090,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s004,sentence.count,0.1,text_length_and_rhythm,188,sentences,188,,0
+doc-bbdf4cb6bb69,Dubliners,section,s004,sentence.length.mean,0.1,text_length_and_rhythm,17.266,tokens/sentence,188,,0
+doc-bbdf4cb6bb69,Dubliners,section,s004,sentence.length.median,0.1,text_length_and_rhythm,16.0,tokens/sentence,188,,0
+doc-bbdf4cb6bb69,Dubliners,section,s004,sentence.length.stdev,0.1,text_length_and_rhythm,9.973,tokens,188,,0
+doc-bbdf4cb6bb69,Dubliners,section,s004,sentence.length.percentiles,0.1,text_length_and_rhythm,"{""p10"": 5.0, ""p25"": 9.75, ""p75"": 24.0, ""p90"": 31.0}",tokens,188,,0
+doc-bbdf4cb6bb69,Dubliners,section,s004,sentence.length.histogram,0.1,text_length_and_rhythm,"{""0-5"": 24, ""11-15"": 36, ""16-20"": 34, ""21-25"": 26, ""26-30"": 18, ""31-40"": 18, ""41+"": 3, ""6-10"": 29}",sentences,188,,0
+doc-bbdf4cb6bb69,Dubliners,section,s004,sentence.length.cv,0.1,text_length_and_rhythm,0.5776,ratio,188,,0
+doc-bbdf4cb6bb69,Dubliners,section,s004,paragraph.count,0.1,paragraph_structure,40,paragraphs,40,,0
+doc-bbdf4cb6bb69,Dubliners,section,s004,paragraph.sentence_count.mean,0.1,paragraph_structure,4.7,sentences/paragraph,40,,0
+doc-bbdf4cb6bb69,Dubliners,section,s004,paragraph.word_count.mean,0.1,paragraph_structure,81.15,tokens/paragraph,40,,0
+doc-bbdf4cb6bb69,Dubliners,section,s004,paragraph.dialogue_tagged_ratio,0.1,paragraph_structure,0.375,ratio,40,,0
+doc-bbdf4cb6bb69,Dubliners,section,s004,dialogue.character_ratio,0.1,paragraph_structure,0.0766,ratio,40,,0
+doc-bbdf4cb6bb69,Dubliners,section,s004,lexical.token_count,0.1,lexical_variety,3246,tokens,3246,,0
+doc-bbdf4cb6bb69,Dubliners,section,s004,lexical.type_count,0.1,lexical_variety,981,types,981,,0
+doc-bbdf4cb6bb69,Dubliners,section,s004,lexical.type_token_ratio,0.1,lexical_variety,0.3022,ratio,3246,,0
+doc-bbdf4cb6bb69,Dubliners,section,s004,lexical.mattr,0.1,lexical_variety,0.7915,ratio,3246,,0
+doc-bbdf4cb6bb69,Dubliners,section,s004,lexical.mtld,0.1,lexical_variety,79.8656,tokens/factor,3246,,0
+doc-bbdf4cb6bb69,Dubliners,section,s004,lexical.hapax_ratio,0.1,lexical_variety,0.1922,ratio,3246,,0
+doc-bbdf4cb6bb69,Dubliners,section,s004,repetition.repeated_content_word_types,0.1,repetition,261,types,1514,repetition may be rhetorical or thematic; review evidence before editing,0
+doc-bbdf4cb6bb69,Dubliners,section,s004,repetition.top_content_words,0.1,repetition,"[{""count"": 27, ""word"": ""us""}, {""count"": 24, ""word"": ""said""}, {""count"": 21, ""word"": ""mahony""}, {""count"": 13, ""word"": ""man""}, {""count"": 12, ""word"": ""dillon""}, {""count"": 11, ""word"": ""began""}, {""count"": 11, ""word"": ""came""}, {""count"": 11, ""word"": ""school""}, {""count"": 10, ""word"": ""boys""}, {""count"": 10, ""word"": ""eyes""}, {""count"": 9, ""word"": ""boy""}, {""count"": 9, ""word"": ""field""}, {""count"": 9, ""word"": ""leo""}, {""count"": 9, ""word"": ""one""}, {""count"": 9, ""word"": ""seemed""}, {""count"": 9, ""word"": ""slowly""}, {""count"": 9, ""word"": ""time""}, {""count"": 7, ""word"": ""asked""}, {""count"": 7, ""word"": ""girls""}, {""count"": 7, ""word"": ""saw""}]",word-count list,1514,repetition may be rhetorical or thematic; review evidence before editing,10
+doc-bbdf4cb6bb69,Dubliners,section,s004,repetition.repeated_ngram_types,0.1,repetition,262,ngram types,3246,repetition may be rhetorical or thematic; review evidence before editing,0
+doc-bbdf4cb6bb69,Dubliners,section,s004,repetition.top_ngrams,0.1,repetition,"[{""count"": 13, ""n"": 2, ""ngram"": ""he said""}, {""count"": 10, ""n"": 2, ""ngram"": ""began to""}, {""count"": 10, ""n"": 2, ""ngram"": ""the man""}, {""count"": 9, ""n"": 2, ""ngram"": ""seemed to""}, {""count"": 8, ""n"": 2, ""ngram"": ""leo dillon""}, {""count"": 8, ""n"": 2, ""ngram"": ""the field""}, {""count"": 7, ""n"": 2, ""ngram"": ""said that""}, {""count"": 6, ""n"": 2, ""ngram"": ""a boy""}, {""count"": 5, ""n"": 3, ""ngram"": ""he began to""}, {""count"": 5, ""n"": 3, ""ngram"": ""he said that""}]",ngram-count list,3246,repetition may be rhetorical or thematic; review evidence before editing,10
+doc-bbdf4cb6bb69,Dubliners,section,s004,repetition.local_content_token_ratio,0.1,repetition,0.0746,ratio,1514,repetition may be rhetorical or thematic; review evidence before editing,0
+doc-bbdf4cb6bb69,Dubliners,section,s004,readability.flesch_reading_ease,0.1,readability,72.7861,score,3246,,0
+doc-bbdf4cb6bb69,Dubliners,section,s004,readability.flesch_kincaid_grade,0.1,readability,7.5871,grade,3246,,0
+doc-bbdf4cb6bb69,Dubliners,section,s004,readability.coleman_liau_index,0.1,readability,6.8467,grade,3246,,0
+doc-bbdf4cb6bb69,Dubliners,section,s004,readability.automated_readability_index,0.1,readability,7.0419,grade,3246,,0
+doc-bbdf4cb6bb69,Dubliners,section,s004,readability.smog_index,0.1,readability,10.2159,grade,180,,0
+doc-bbdf4cb6bb69,Dubliners,section,s004,syntax.clause_marker_rate,0.1,syntactic_variety,10.1047,markers/100 tokens,3246,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s004,syntax.subordinate_marker_rate,0.1,syntactic_variety,4.7135,markers/100 tokens,3246,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s004,syntax.passive_sentence_ratio,0.1,syntactic_variety,0.1117,ratio,188,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",5
+doc-bbdf4cb6bb69,Dubliners,section,s004,syntax.sentence_opener_diversity,0.1,syntactic_variety,0.2979,ratio,188,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s004,syntax.question_sentence_ratio,0.1,syntactic_variety,0.0426,ratio,188,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s004,syntax.exclamation_sentence_ratio,0.1,syntactic_variety,0.0691,ratio,188,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s004,syntax.comma_per_sentence,0.1,syntactic_variety,0.6011,commas/sentence,188,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s004,syntax.adverb_rate,0.1,syntactic_variety,1.5096,tokens/100 tokens,3246,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s005,sentence.count,0.1,text_length_and_rhythm,147,sentences,147,,0
+doc-bbdf4cb6bb69,Dubliners,section,s005,sentence.length.mean,0.1,text_length_and_rhythm,15.8367,tokens/sentence,147,,0
+doc-bbdf4cb6bb69,Dubliners,section,s005,sentence.length.median,0.1,text_length_and_rhythm,14.0,tokens/sentence,147,,0
+doc-bbdf4cb6bb69,Dubliners,section,s005,sentence.length.stdev,0.1,text_length_and_rhythm,9.3627,tokens,147,,0
+doc-bbdf4cb6bb69,Dubliners,section,s005,sentence.length.percentiles,0.1,text_length_and_rhythm,"{""p10"": 4.6, ""p25"": 10.0, ""p75"": 20.5, ""p90"": 27.4}",tokens,147,,0
+doc-bbdf4cb6bb69,Dubliners,section,s005,sentence.length.histogram,0.1,text_length_and_rhythm,"{""0-5"": 17, ""11-15"": 38, ""16-20"": 30, ""21-25"": 19, ""26-30"": 12, ""31-40"": 4, ""41+"": 2, ""6-10"": 25}",sentences,147,,0
+doc-bbdf4cb6bb69,Dubliners,section,s005,sentence.length.cv,0.1,text_length_and_rhythm,0.5912,ratio,147,,0
+doc-bbdf4cb6bb69,Dubliners,section,s005,paragraph.count,0.1,paragraph_structure,37,paragraphs,37,,0
+doc-bbdf4cb6bb69,Dubliners,section,s005,paragraph.sentence_count.mean,0.1,paragraph_structure,3.973,sentences/paragraph,37,,0
+doc-bbdf4cb6bb69,Dubliners,section,s005,paragraph.word_count.mean,0.1,paragraph_structure,62.9189,tokens/paragraph,37,,0
+doc-bbdf4cb6bb69,Dubliners,section,s005,paragraph.dialogue_tagged_ratio,0.1,paragraph_structure,0.3784,ratio,37,,0
+doc-bbdf4cb6bb69,Dubliners,section,s005,dialogue.character_ratio,0.1,paragraph_structure,0.0425,ratio,37,,0
+doc-bbdf4cb6bb69,Dubliners,section,s005,lexical.token_count,0.1,lexical_variety,2328,tokens,2328,,0
+doc-bbdf4cb6bb69,Dubliners,section,s005,lexical.type_count,0.1,lexical_variety,822,types,822,,0
+doc-bbdf4cb6bb69,Dubliners,section,s005,lexical.type_token_ratio,0.1,lexical_variety,0.3531,ratio,2328,,0
+doc-bbdf4cb6bb69,Dubliners,section,s005,lexical.mattr,0.1,lexical_variety,0.7802,ratio,2328,,0
+doc-bbdf4cb6bb69,Dubliners,section,s005,lexical.mtld,0.1,lexical_variety,77.8671,tokens/factor,2328,,0
+doc-bbdf4cb6bb69,Dubliners,section,s005,lexical.hapax_ratio,0.1,lexical_variety,0.241,ratio,2328,,0
+doc-bbdf4cb6bb69,Dubliners,section,s005,repetition.repeated_content_word_types,0.1,repetition,183,types,1093,repetition may be rhetorical or thematic; review evidence before editing,0
+doc-bbdf4cb6bb69,Dubliners,section,s005,repetition.top_content_words,0.1,repetition,"[{""count"": 11, ""word"": ""go""}, {""count"": 10, ""word"": ""said""}, {""count"": 10, ""word"": ""street""}, {""count"": 9, ""word"": ""bazaar""}, {""count"": 9, ""word"": ""one""}, {""count"": 8, ""word"": ""came""}, {""count"": 8, ""word"": ""house""}, {""count"": 8, ""word"": ""stood""}, {""count"": 7, ""word"": ""asked""}, {""count"": 7, ""word"": ""dark""}, {""count"": 6, ""word"": ""heard""}, {""count"": 6, ""word"": ""like""}, {""count"": 6, ""word"": ""o""}, {""count"": 6, ""word"": ""two""}, {""count"": 6, ""word"": ""young""}, {""count"": 5, ""word"": ""aunt""}, {""count"": 5, ""word"": ""back""}, {""count"": 5, ""word"": ""hall""}, {""count"": 5, ""word"": ""left""}, {""count"": 5, ""word"": ""room""}]",word-count list,1093,repetition may be rhetorical or thematic; review evidence before editing,10
+doc-bbdf4cb6bb69,Dubliners,section,s005,repetition.repeated_ngram_types,0.1,repetition,145,ngram types,2328,repetition may be rhetorical or thematic; review evidence before editing,0
+doc-bbdf4cb6bb69,Dubliners,section,s005,repetition.top_ngrams,0.1,repetition,"[{""count"": 7, ""n"": 2, ""ngram"": ""the bazaar""}, {""count"": 6, ""n"": 2, ""ngram"": ""the street""}, {""count"": 6, ""n"": 2, ""ngram"": ""to go""}, {""count"": 5, ""n"": 2, ""ngram"": ""i heard""}, {""count"": 5, ""n"": 2, ""ngram"": ""my aunt""}, {""count"": 5, ""n"": 2, ""ngram"": ""my uncle""}, {""count"": 5, ""n"": 2, ""ngram"": ""one of""}, {""count"": 5, ""n"": 2, ""ngram"": ""the dark""}, {""count"": 4, ""n"": 3, ""ngram"": ""one of the""}, {""count"": 4, ""n"": 3, ""ngram"": ""to go to""}]",ngram-count list,2328,repetition may be rhetorical or thematic; review evidence before editing,10
+doc-bbdf4cb6bb69,Dubliners,section,s005,repetition.local_content_token_ratio,0.1,repetition,0.0448,ratio,1093,repetition may be rhetorical or thematic; review evidence before editing,0
+doc-bbdf4cb6bb69,Dubliners,section,s005,readability.flesch_reading_ease,0.1,readability,75.5124,score,2328,,0
+doc-bbdf4cb6bb69,Dubliners,section,s005,readability.flesch_kincaid_grade,0.1,readability,6.7712,grade,2328,,0
+doc-bbdf4cb6bb69,Dubliners,section,s005,readability.coleman_liau_index,0.1,readability,6.6595,grade,2328,,0
+doc-bbdf4cb6bb69,Dubliners,section,s005,readability.automated_readability_index,0.1,readability,6.1568,grade,2328,,0
+doc-bbdf4cb6bb69,Dubliners,section,s005,readability.smog_index,0.1,readability,9.0189,grade,143,,0
+doc-bbdf4cb6bb69,Dubliners,section,s005,syntax.clause_marker_rate,0.1,syntactic_variety,7.8608,markers/100 tokens,2328,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s005,syntax.subordinate_marker_rate,0.1,syntactic_variety,3.4364,markers/100 tokens,2328,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s005,syntax.passive_sentence_ratio,0.1,syntactic_variety,0.0884,ratio,147,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",5
+doc-bbdf4cb6bb69,Dubliners,section,s005,syntax.sentence_opener_diversity,0.1,syntactic_variety,0.3605,ratio,147,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s005,syntax.question_sentence_ratio,0.1,syntactic_variety,0.0204,ratio,147,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s005,syntax.exclamation_sentence_ratio,0.1,syntactic_variety,0.0476,ratio,147,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s005,syntax.comma_per_sentence,0.1,syntactic_variety,0.5374,commas/sentence,147,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s005,syntax.adverb_rate,0.1,syntactic_variety,0.7732,tokens/100 tokens,2328,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s006,sentence.count,0.1,text_length_and_rhythm,133,sentences,133,,0
+doc-bbdf4cb6bb69,Dubliners,section,s006,sentence.length.mean,0.1,text_length_and_rhythm,13.7368,tokens/sentence,133,,0
+doc-bbdf4cb6bb69,Dubliners,section,s006,sentence.length.median,0.1,text_length_and_rhythm,11.0,tokens/sentence,133,,0
+doc-bbdf4cb6bb69,Dubliners,section,s006,sentence.length.stdev,0.1,text_length_and_rhythm,9.8758,tokens,133,,0
+doc-bbdf4cb6bb69,Dubliners,section,s006,sentence.length.percentiles,0.1,text_length_and_rhythm,"{""p10"": 3.0, ""p25"": 6.0, ""p75"": 20.0, ""p90"": 28.0}",tokens,133,,0
+doc-bbdf4cb6bb69,Dubliners,section,s006,sentence.length.histogram,0.1,text_length_and_rhythm,"{""0-5"": 28, ""11-15"": 22, ""16-20"": 15, ""21-25"": 11, ""26-30"": 12, ""31-40"": 5, ""41+"": 3, ""6-10"": 37}",sentences,133,,0
+doc-bbdf4cb6bb69,Dubliners,section,s006,sentence.length.cv,0.1,text_length_and_rhythm,0.7189,ratio,133,,0
+doc-bbdf4cb6bb69,Dubliners,section,s006,paragraph.count,0.1,paragraph_structure,26,paragraphs,26,,0
+doc-bbdf4cb6bb69,Dubliners,section,s006,paragraph.sentence_count.mean,0.1,paragraph_structure,5.1154,sentences/paragraph,26,,0
+doc-bbdf4cb6bb69,Dubliners,section,s006,paragraph.word_count.mean,0.1,paragraph_structure,70.2692,tokens/paragraph,26,,0
+doc-bbdf4cb6bb69,Dubliners,section,s006,paragraph.dialogue_tagged_ratio,0.1,paragraph_structure,0.3462,ratio,26,,0
+doc-bbdf4cb6bb69,Dubliners,section,s006,dialogue.character_ratio,0.1,paragraph_structure,0.027,ratio,26,,0
+doc-bbdf4cb6bb69,Dubliners,section,s006,lexical.token_count,0.1,lexical_variety,1827,tokens,1827,,0
+doc-bbdf4cb6bb69,Dubliners,section,s006,lexical.type_count,0.1,lexical_variety,625,types,625,,0
+doc-bbdf4cb6bb69,Dubliners,section,s006,lexical.type_token_ratio,0.1,lexical_variety,0.3421,ratio,1827,,0
+doc-bbdf4cb6bb69,Dubliners,section,s006,lexical.mattr,0.1,lexical_variety,0.7568,ratio,1827,,0
+doc-bbdf4cb6bb69,Dubliners,section,s006,lexical.mtld,0.1,lexical_variety,58.9957,tokens/factor,1827,,0
+doc-bbdf4cb6bb69,Dubliners,section,s006,lexical.hapax_ratio,0.1,lexical_variety,0.2233,ratio,1827,,0
+doc-bbdf4cb6bb69,Dubliners,section,s006,repetition.repeated_content_word_types,0.1,repetition,148,types,824,repetition may be rhetorical or thematic; review evidence before editing,0
+doc-bbdf4cb6bb69,Dubliners,section,s006,repetition.top_content_words,0.1,repetition,"[{""count"": 11, ""word"": ""father""}, {""count"": 11, ""word"": ""used""}, {""count"": 10, ""word"": ""home""}, {""count"": 7, ""word"": ""life""}, {""count"": 6, ""word"": ""frank""}, {""count"": 6, ""word"": ""go""}, {""count"": 6, ""word"": ""like""}, {""count"": 5, ""word"": ""always""}, {""count"": 5, ""word"": ""away""}, {""count"": 5, ""word"": ""come""}, {""count"": 5, ""word"": ""felt""}, {""count"": 5, ""word"": ""harry""}, {""count"": 5, ""word"": ""money""}, {""count"": 5, ""word"": ""mother""}, {""count"": 5, ""word"": ""mother's""}, {""count"": 5, ""word"": ""never""}, {""count"": 5, ""word"": ""now""}, {""count"": 5, ""word"": ""see""}, {""count"": 4, ""word"": ""avenue""}, {""count"": 4, ""word"": ""back""}]",word-count list,824,repetition may be rhetorical or thematic; review evidence before editing,10
+doc-bbdf4cb6bb69,Dubliners,section,s006,repetition.repeated_ngram_types,0.1,repetition,137,ngram types,1827,repetition may be rhetorical or thematic; review evidence before editing,0
+doc-bbdf4cb6bb69,Dubliners,section,s006,repetition.top_ngrams,0.1,repetition,"[{""count"": 11, ""n"": 2, ""ngram"": ""her father""}, {""count"": 10, ""n"": 2, ""ngram"": ""used to""}, {""count"": 6, ""n"": 2, ""ngram"": ""to go""}, {""count"": 4, ""n"": 3, ""ngram"": ""to go away""}, {""count"": 4, ""n"": 2, ""ngram"": ""go away""}, {""count"": 4, ""n"": 2, ""ngram"": ""her home""}, {""count"": 4, ""n"": 2, ""ngram"": ""her mother""}, {""count"": 4, ""n"": 2, ""ngram"": ""her mother's""}, {""count"": 4, ""n"": 2, ""ngram"": ""she remembered""}, {""count"": 4, ""n"": 2, ""ngram"": ""the avenue""}]",ngram-count list,1827,repetition may be rhetorical or thematic; review evidence before editing,10
+doc-bbdf4cb6bb69,Dubliners,section,s006,repetition.local_content_token_ratio,0.1,repetition,0.0728,ratio,824,repetition may be rhetorical or thematic; review evidence before editing,0
+doc-bbdf4cb6bb69,Dubliners,section,s006,readability.flesch_reading_ease,0.1,readability,79.0115,score,1827,,0
+doc-bbdf4cb6bb69,Dubliners,section,s006,readability.flesch_kincaid_grade,0.1,readability,5.7572,grade,1827,,0
+doc-bbdf4cb6bb69,Dubliners,section,s006,readability.coleman_liau_index,0.1,readability,6.396,grade,1827,,0
+doc-bbdf4cb6bb69,Dubliners,section,s006,readability.automated_readability_index,0.1,readability,5.105,grade,1827,,0
+doc-bbdf4cb6bb69,Dubliners,section,s006,readability.smog_index,0.1,readability,8.7074,grade,129,,0
+doc-bbdf4cb6bb69,Dubliners,section,s006,syntax.clause_marker_rate,0.1,syntactic_variety,6.9513,markers/100 tokens,1827,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s006,syntax.subordinate_marker_rate,0.1,syntactic_variety,2.9009,markers/100 tokens,1827,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s006,syntax.passive_sentence_ratio,0.1,syntactic_variety,0.0677,ratio,133,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",5
+doc-bbdf4cb6bb69,Dubliners,section,s006,syntax.sentence_opener_diversity,0.1,syntactic_variety,0.4135,ratio,133,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s006,syntax.question_sentence_ratio,0.1,syntactic_variety,0.0376,ratio,133,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s006,syntax.exclamation_sentence_ratio,0.1,syntactic_variety,0.1053,ratio,133,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s006,syntax.comma_per_sentence,0.1,syntactic_variety,0.4737,commas/sentence,133,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s006,syntax.adverb_rate,0.1,syntactic_variety,1.0947,tokens/100 tokens,1827,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s007,sentence.count,0.1,text_length_and_rhythm,141,sentences,141,,0
+doc-bbdf4cb6bb69,Dubliners,section,s007,sentence.length.mean,0.1,text_length_and_rhythm,15.8652,tokens/sentence,141,,0
+doc-bbdf4cb6bb69,Dubliners,section,s007,sentence.length.median,0.1,text_length_and_rhythm,14.0,tokens/sentence,141,,0
+doc-bbdf4cb6bb69,Dubliners,section,s007,sentence.length.stdev,0.1,text_length_and_rhythm,10.9669,tokens,141,,0
+doc-bbdf4cb6bb69,Dubliners,section,s007,sentence.length.percentiles,0.1,text_length_and_rhythm,"{""p10"": 4.0, ""p25"": 8.0, ""p75"": 21.0, ""p90"": 30.0}",tokens,141,,0
+doc-bbdf4cb6bb69,Dubliners,section,s007,sentence.length.histogram,0.1,text_length_and_rhythm,"{""0-5"": 22, ""11-15"": 39, ""16-20"": 18, ""21-25"": 12, ""26-30"": 11, ""31-40"": 10, ""41+"": 4, ""6-10"": 25}",sentences,141,,0
+doc-bbdf4cb6bb69,Dubliners,section,s007,sentence.length.cv,0.1,text_length_and_rhythm,0.6913,ratio,141,,0
+doc-bbdf4cb6bb69,Dubliners,section,s007,paragraph.count,0.1,paragraph_structure,23,paragraphs,23,,0
+doc-bbdf4cb6bb69,Dubliners,section,s007,paragraph.sentence_count.mean,0.1,paragraph_structure,6.1304,sentences/paragraph,23,,0
+doc-bbdf4cb6bb69,Dubliners,section,s007,paragraph.word_count.mean,0.1,paragraph_structure,97.2609,tokens/paragraph,23,,0
+doc-bbdf4cb6bb69,Dubliners,section,s007,paragraph.dialogue_tagged_ratio,0.1,paragraph_structure,0.2174,ratio,23,,0
+doc-bbdf4cb6bb69,Dubliners,section,s007,dialogue.character_ratio,0.1,paragraph_structure,0.0112,ratio,23,,0
+doc-bbdf4cb6bb69,Dubliners,section,s007,lexical.token_count,0.1,lexical_variety,2237,tokens,2237,,0
+doc-bbdf4cb6bb69,Dubliners,section,s007,lexical.type_count,0.1,lexical_variety,857,types,857,,0
+doc-bbdf4cb6bb69,Dubliners,section,s007,lexical.type_token_ratio,0.1,lexical_variety,0.3831,ratio,2237,,0
+doc-bbdf4cb6bb69,Dubliners,section,s007,lexical.mattr,0.1,lexical_variety,0.7901,ratio,2237,,0
+doc-bbdf4cb6bb69,Dubliners,section,s007,lexical.mtld,0.1,lexical_variety,75.7895,tokens/factor,2237,,0
+doc-bbdf4cb6bb69,Dubliners,section,s007,lexical.hapax_ratio,0.1,lexical_variety,0.2763,ratio,2237,,0
+doc-bbdf4cb6bb69,Dubliners,section,s007,repetition.repeated_content_word_types,0.1,repetition,173,types,1152,repetition may be rhetorical or thematic; review evidence before editing,0
+doc-bbdf4cb6bb69,Dubliners,section,s007,repetition.top_content_words,0.1,repetition,"[{""count"": 24, ""word"": ""jimmy""}, {""count"": 13, ""word"": ""men""}, {""count"": 12, ""word"": ""ségouin""}, {""count"": 12, ""word"": ""villona""}, {""count"": 12, ""word"": ""young""}, {""count"": 11, ""word"": ""car""}, {""count"": 9, ""word"": ""money""}, {""count"": 8, ""word"": ""good""}, {""count"": 8, ""word"": ""one""}, {""count"": 7, ""word"": ""farley""}, {""count"": 7, ""word"": ""father""}, {""count"": 6, ""word"": ""cars""}, {""count"": 6, ""word"": ""great""}, {""count"": 6, ""word"": ""made""}, {""count"": 6, ""word"": ""man""}, {""count"": 6, ""word"": ""party""}, {""count"": 6, ""word"": ""rivière""}, {""count"": 5, ""word"": ""cards""}, {""count"": 5, ""word"": ""french""}, {""count"": 5, ""word"": ""game""}]",word-count list,1152,repetition may be rhetorical or thematic; review evidence before editing,10
+doc-bbdf4cb6bb69,Dubliners,section,s007,repetition.repeated_ngram_types,0.1,repetition,134,ngram types,2237,repetition may be rhetorical or thematic; review evidence before editing,0
+doc-bbdf4cb6bb69,Dubliners,section,s007,repetition.top_ngrams,0.1,repetition,"[{""count"": 8, ""n"": 2, ""ngram"": ""young men""}, {""count"": 7, ""n"": 2, ""ngram"": ""his father""}, {""count"": 6, ""n"": 2, ""ngram"": ""the car""}, {""count"": 5, ""n"": 2, ""ngram"": ""the french""}, {""count"": 4, ""n"": 3, ""ngram"": ""good humour because""}, {""count"": 4, ""n"": 3, ""ngram"": ""in good humour""}, {""count"": 4, ""n"": 2, ""ngram"": ""and rivière""}, {""count"": 4, ""n"": 2, ""ngram"": ""good humour""}, {""count"": 4, ""n"": 2, ""ngram"": ""humour because""}, {""count"": 4, ""n"": 2, ""ngram"": ""in good""}]",ngram-count list,2237,repetition may be rhetorical or thematic; review evidence before editing,10
+doc-bbdf4cb6bb69,Dubliners,section,s007,repetition.local_content_token_ratio,0.1,repetition,0.0642,ratio,1152,repetition may be rhetorical or thematic; review evidence before editing,0
+doc-bbdf4cb6bb69,Dubliners,section,s007,readability.flesch_reading_ease,0.1,readability,66.8136,score,2237,,0
+doc-bbdf4cb6bb69,Dubliners,section,s007,readability.flesch_kincaid_grade,0.1,readability,8.0264,grade,2237,,0
+doc-bbdf4cb6bb69,Dubliners,section,s007,readability.coleman_liau_index,0.1,readability,8.6935,grade,2237,,0
+doc-bbdf4cb6bb69,Dubliners,section,s007,readability.automated_readability_index,0.1,readability,7.8556,grade,2237,,0
+doc-bbdf4cb6bb69,Dubliners,section,s007,readability.smog_index,0.1,readability,10.8435,grade,136,,0
+doc-bbdf4cb6bb69,Dubliners,section,s007,syntax.clause_marker_rate,0.1,syntactic_variety,7.1971,markers/100 tokens,2237,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s007,syntax.subordinate_marker_rate,0.1,syntactic_variety,2.4586,markers/100 tokens,2237,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s007,syntax.passive_sentence_ratio,0.1,syntactic_variety,0.1206,ratio,141,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",5
+doc-bbdf4cb6bb69,Dubliners,section,s007,syntax.sentence_opener_diversity,0.1,syntactic_variety,0.305,ratio,141,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s007,syntax.question_sentence_ratio,0.1,syntactic_variety,0.0071,ratio,141,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s007,syntax.exclamation_sentence_ratio,0.1,syntactic_variety,0.1135,ratio,141,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s007,syntax.comma_per_sentence,0.1,syntactic_variety,0.6809,commas/sentence,141,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s007,syntax.adverb_rate,0.1,syntactic_variety,1.8328,tokens/100 tokens,2237,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s008,sentence.count,0.1,text_length_and_rhythm,298,sentences,298,,0
+doc-bbdf4cb6bb69,Dubliners,section,s008,sentence.length.mean,0.1,text_length_and_rhythm,13.0973,tokens/sentence,298,,0
+doc-bbdf4cb6bb69,Dubliners,section,s008,sentence.length.median,0.1,text_length_and_rhythm,11.0,tokens/sentence,298,,0
+doc-bbdf4cb6bb69,Dubliners,section,s008,sentence.length.stdev,0.1,text_length_and_rhythm,8.0885,tokens,298,,0
+doc-bbdf4cb6bb69,Dubliners,section,s008,sentence.length.percentiles,0.1,text_length_and_rhythm,"{""p10"": 4.0, ""p25"": 7.0, ""p75"": 18.0, ""p90"": 24.0}",tokens,298,,0
+doc-bbdf4cb6bb69,Dubliners,section,s008,sentence.length.histogram,0.1,text_length_and_rhythm,"{""0-5"": 53, ""11-15"": 64, ""16-20"": 42, ""21-25"": 30, ""26-30"": 6, ""31-40"": 17, ""41+"": 0, ""6-10"": 86}",sentences,298,,0
+doc-bbdf4cb6bb69,Dubliners,section,s008,sentence.length.cv,0.1,text_length_and_rhythm,0.6176,ratio,298,,0
+doc-bbdf4cb6bb69,Dubliners,section,s008,paragraph.count,0.1,paragraph_structure,92,paragraphs,92,,0
+doc-bbdf4cb6bb69,Dubliners,section,s008,paragraph.sentence_count.mean,0.1,paragraph_structure,3.2391,sentences/paragraph,92,,0
+doc-bbdf4cb6bb69,Dubliners,section,s008,paragraph.word_count.mean,0.1,paragraph_structure,42.4239,tokens/paragraph,92,,0
+doc-bbdf4cb6bb69,Dubliners,section,s008,paragraph.dialogue_tagged_ratio,0.1,paragraph_structure,0.5435,ratio,92,,0
+doc-bbdf4cb6bb69,Dubliners,section,s008,dialogue.character_ratio,0.1,paragraph_structure,0.1573,ratio,92,,0
+doc-bbdf4cb6bb69,Dubliners,section,s008,lexical.token_count,0.1,lexical_variety,3903,tokens,3903,,0
+doc-bbdf4cb6bb69,Dubliners,section,s008,lexical.type_count,0.1,lexical_variety,1142,types,1142,,0
+doc-bbdf4cb6bb69,Dubliners,section,s008,lexical.type_token_ratio,0.1,lexical_variety,0.2926,ratio,3903,,0
+doc-bbdf4cb6bb69,Dubliners,section,s008,lexical.mattr,0.1,lexical_variety,0.7917,ratio,3903,,0
+doc-bbdf4cb6bb69,Dubliners,section,s008,lexical.mtld,0.1,lexical_variety,83.6479,tokens/factor,3903,,0
+doc-bbdf4cb6bb69,Dubliners,section,s008,lexical.hapax_ratio,0.1,lexical_variety,0.1886,ratio,3903,,0
+doc-bbdf4cb6bb69,Dubliners,section,s008,repetition.repeated_content_word_types,0.1,repetition,312,types,1934,repetition may be rhetorical or thematic; review evidence before editing,0
+doc-bbdf4cb6bb69,Dubliners,section,s008,repetition.top_content_words,0.1,repetition,"[{""count"": 46, ""word"": ""corley""}, {""count"": 45, ""word"": ""said""}, {""count"": 29, ""word"": ""lenehan""}, {""count"": 26, ""word"": ""street""}, {""count"": 18, ""word"": ""one""}, {""count"": 14, ""word"": ""young""}, {""count"": 13, ""word"": ""face""}, {""count"": 12, ""word"": ""know""}, {""count"": 12, ""word"": ""walked""}, {""count"": 11, ""word"": ""along""}, {""count"": 11, ""word"": ""eyes""}, {""count"": 11, ""word"": ""turned""}, {""count"": 11, ""word"": ""two""}, {""count"": 11, ""word"": ""went""}, {""count"": 10, ""word"": ""head""}, {""count"": 10, ""word"": ""right""}, {""count"": 9, ""word"": ""corner""}, {""count"": 9, ""word"": ""little""}, {""count"": 9, ""word"": ""time""}, {""count"": 9, ""word"": ""towards""}]",word-count list,1934,repetition may be rhetorical or thematic; review evidence before editing,10
+doc-bbdf4cb6bb69,Dubliners,section,s008,repetition.repeated_ngram_types,0.1,repetition,365,ngram types,3903,repetition may be rhetorical or thematic; review evidence before editing,0
+doc-bbdf4cb6bb69,Dubliners,section,s008,repetition.top_ngrams,0.1,repetition,"[{""count"": 17, ""n"": 2, ""ngram"": ""he said""}, {""count"": 10, ""n"": 2, ""ngram"": ""said corley""}, {""count"": 9, ""n"": 2, ""ngram"": ""said lenehan""}, {""count"": 9, ""n"": 2, ""ngram"": ""the young""}, {""count"": 7, ""n"": 2, ""ngram"": ""all right""}, {""count"": 7, ""n"": 2, ""ngram"": ""corner of""}, {""count"": 7, ""n"": 2, ""ngram"": ""his head""}, {""count"": 7, ""n"": 2, ""ngram"": ""the road""}, {""count"": 7, ""n"": 2, ""ngram"": ""you know""}, {""count"": 6, ""n"": 2, ""ngram"": ""a bit""}]",ngram-count list,3903,repetition may be rhetorical or thematic; review evidence before editing,10
+doc-bbdf4cb6bb69,Dubliners,section,s008,repetition.local_content_token_ratio,0.1,repetition,0.0672,ratio,1934,repetition may be rhetorical or thematic; review evidence before editing,0
+doc-bbdf4cb6bb69,Dubliners,section,s008,readability.flesch_reading_ease,0.1,readability,77.9103,score,3903,,0
+doc-bbdf4cb6bb69,Dubliners,section,s008,readability.flesch_kincaid_grade,0.1,readability,5.713,grade,3903,,0
+doc-bbdf4cb6bb69,Dubliners,section,s008,readability.coleman_liau_index,0.1,readability,6.7077,grade,3903,,0
+doc-bbdf4cb6bb69,Dubliners,section,s008,readability.automated_readability_index,0.1,readability,5.0562,grade,3903,,0
+doc-bbdf4cb6bb69,Dubliners,section,s008,readability.smog_index,0.1,readability,8.9772,grade,292,,0
+doc-bbdf4cb6bb69,Dubliners,section,s008,syntax.clause_marker_rate,0.1,syntactic_variety,7.5327,markers/100 tokens,3903,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s008,syntax.subordinate_marker_rate,0.1,syntactic_variety,3.0489,markers/100 tokens,3903,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s008,syntax.passive_sentence_ratio,0.1,syntactic_variety,0.057,ratio,298,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",5
+doc-bbdf4cb6bb69,Dubliners,section,s008,syntax.sentence_opener_diversity,0.1,syntactic_variety,0.3121,ratio,298,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s008,syntax.question_sentence_ratio,0.1,syntactic_variety,0.0705,ratio,298,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s008,syntax.exclamation_sentence_ratio,0.1,syntactic_variety,0.0403,ratio,298,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s008,syntax.comma_per_sentence,0.1,syntactic_variety,0.5503,commas/sentence,298,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s008,syntax.adverb_rate,0.1,syntactic_variety,1.7166,tokens/100 tokens,3903,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s009,sentence.count,0.1,text_length_and_rhythm,166,sentences,166,,0
+doc-bbdf4cb6bb69,Dubliners,section,s009,sentence.length.mean,0.1,text_length_and_rhythm,16.7831,tokens/sentence,166,,0
+doc-bbdf4cb6bb69,Dubliners,section,s009,sentence.length.median,0.1,text_length_and_rhythm,16.0,tokens/sentence,166,,0
+doc-bbdf4cb6bb69,Dubliners,section,s009,sentence.length.stdev,0.1,text_length_and_rhythm,10.7429,tokens,166,,0
+doc-bbdf4cb6bb69,Dubliners,section,s009,sentence.length.percentiles,0.1,text_length_and_rhythm,"{""p10"": 5.5, ""p25"": 9.0, ""p75"": 22.0, ""p90"": 30.5}",tokens,166,,0
+doc-bbdf4cb6bb69,Dubliners,section,s009,sentence.length.histogram,0.1,text_length_and_rhythm,"{""0-5"": 17, ""11-15"": 26, ""16-20"": 34, ""21-25"": 23, ""26-30"": 11, ""31-40"": 12, ""41+"": 5, ""6-10"": 38}",sentences,166,,0
+doc-bbdf4cb6bb69,Dubliners,section,s009,sentence.length.cv,0.1,text_length_and_rhythm,0.6401,ratio,166,,0
+doc-bbdf4cb6bb69,Dubliners,section,s009,paragraph.count,0.1,paragraph_structure,31,paragraphs,31,,0
+doc-bbdf4cb6bb69,Dubliners,section,s009,paragraph.sentence_count.mean,0.1,paragraph_structure,5.3548,sentences/paragraph,31,,0
+doc-bbdf4cb6bb69,Dubliners,section,s009,paragraph.word_count.mean,0.1,paragraph_structure,89.871,tokens/paragraph,31,,0
+doc-bbdf4cb6bb69,Dubliners,section,s009,paragraph.dialogue_tagged_ratio,0.1,paragraph_structure,0.129,ratio,31,,0
+doc-bbdf4cb6bb69,Dubliners,section,s009,dialogue.character_ratio,0.1,paragraph_structure,0.0147,ratio,31,,0
+doc-bbdf4cb6bb69,Dubliners,section,s009,lexical.token_count,0.1,lexical_variety,2786,tokens,2786,,0
+doc-bbdf4cb6bb69,Dubliners,section,s009,lexical.type_count,0.1,lexical_variety,927,types,927,,0
+doc-bbdf4cb6bb69,Dubliners,section,s009,lexical.type_token_ratio,0.1,lexical_variety,0.3327,ratio,2786,,0
+doc-bbdf4cb6bb69,Dubliners,section,s009,lexical.mattr,0.1,lexical_variety,0.7827,ratio,2786,,0
+doc-bbdf4cb6bb69,Dubliners,section,s009,lexical.mtld,0.1,lexical_variety,72.6214,tokens/factor,2786,,0
+doc-bbdf4cb6bb69,Dubliners,section,s009,lexical.hapax_ratio,0.1,lexical_variety,0.2251,ratio,2786,,0
+doc-bbdf4cb6bb69,Dubliners,section,s009,repetition.repeated_content_word_types,0.1,repetition,221,types,1301,repetition may be rhetorical or thematic; review evidence before editing,0
+doc-bbdf4cb6bb69,Dubliners,section,s009,repetition.top_content_words,0.1,repetition,"[{""count"": 15, ""word"": ""polly""}, {""count"": 13, ""word"": ""made""}, {""count"": 13, ""word"": ""mooney""}, {""count"": 12, ""word"": ""little""}, {""count"": 11, ""word"": ""mrs""}, {""count"": 11, ""word"": ""young""}, {""count"": 10, ""word"": ""house""}, {""count"": 9, ""word"": ""man""}, {""count"": 9, ""word"": ""mr""}, {""count"": 9, ""word"": ""one""}, {""count"": 8, ""word"": ""night""}, {""count"": 7, ""word"": ""knew""}, {""count"": 7, ""word"": ""men""}, {""count"": 6, ""word"": ""affair""}, {""count"": 6, ""word"": ""bed""}, {""count"": 6, ""word"": ""daughter""}, {""count"": 6, ""word"": ""eyes""}, {""count"": 6, ""word"": ""sure""}, {""count"": 6, ""word"": ""went""}, {""count"": 5, ""word"": ""away""}]",word-count list,1301,repetition may be rhetorical or thematic; review evidence before editing,10
+doc-bbdf4cb6bb69,Dubliners,section,s009,repetition.repeated_ngram_types,0.1,repetition,215,ngram types,2786,repetition may be rhetorical or thematic; review evidence before editing,0
+doc-bbdf4cb6bb69,Dubliners,section,s009,repetition.top_ngrams,0.1,repetition,"[{""count"": 9, ""n"": 2, ""ngram"": ""mrs mooney""}, {""count"": 7, ""n"": 2, ""ngram"": ""a little""}, {""count"": 7, ""n"": 2, ""ngram"": ""young men""}, {""count"": 5, ""n"": 2, ""ngram"": ""began to""}, {""count"": 5, ""n"": 2, ""ngram"": ""the affair""}, {""count"": 5, ""n"": 2, ""ngram"": ""the bed""}, {""count"": 5, ""n"": 2, ""ngram"": ""the young""}, {""count"": 4, ""n"": 3, ""ngram"": ""of the affair""}, {""count"": 4, ""n"": 3, ""ngram"": ""the young men""}, {""count"": 4, ""n"": 2, ""ngram"": ""boarding house""}]",ngram-count list,2786,repetition may be rhetorical or thematic; review evidence before editing,10
+doc-bbdf4cb6bb69,Dubliners,section,s009,repetition.local_content_token_ratio,0.1,repetition,0.0546,ratio,1301,repetition may be rhetorical or thematic; review evidence before editing,0
+doc-bbdf4cb6bb69,Dubliners,section,s009,readability.flesch_reading_ease,0.1,readability,73.2595,score,2786,,0
+doc-bbdf4cb6bb69,Dubliners,section,s009,readability.flesch_kincaid_grade,0.1,readability,7.3134,grade,2786,,0
+doc-bbdf4cb6bb69,Dubliners,section,s009,readability.coleman_liau_index,0.1,readability,7.3538,grade,2786,,0
+doc-bbdf4cb6bb69,Dubliners,section,s009,readability.automated_readability_index,0.1,readability,7.0941,grade,2786,,0
+doc-bbdf4cb6bb69,Dubliners,section,s009,readability.smog_index,0.1,readability,9.8616,grade,162,,0
+doc-bbdf4cb6bb69,Dubliners,section,s009,syntax.clause_marker_rate,0.1,syntactic_variety,9.1529,markers/100 tokens,2786,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s009,syntax.subordinate_marker_rate,0.1,syntactic_variety,3.4099,markers/100 tokens,2786,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s009,syntax.passive_sentence_ratio,0.1,syntactic_variety,0.1024,ratio,166,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",5
+doc-bbdf4cb6bb69,Dubliners,section,s009,syntax.sentence_opener_diversity,0.1,syntactic_variety,0.3133,ratio,166,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s009,syntax.question_sentence_ratio,0.1,syntactic_variety,0.0422,ratio,166,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s009,syntax.exclamation_sentence_ratio,0.1,syntactic_variety,0.0542,ratio,166,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s009,syntax.comma_per_sentence,0.1,syntactic_variety,0.5301,commas/sentence,166,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s009,syntax.adverb_rate,0.1,syntactic_variety,1.5434,tokens/100 tokens,2786,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s010,sentence.count,0.1,text_length_and_rhythm,405,sentences,405,,0
+doc-bbdf4cb6bb69,Dubliners,section,s010,sentence.length.mean,0.1,text_length_and_rhythm,12.1556,tokens/sentence,405,,0
+doc-bbdf4cb6bb69,Dubliners,section,s010,sentence.length.median,0.1,text_length_and_rhythm,10.0,tokens/sentence,405,,0
+doc-bbdf4cb6bb69,Dubliners,section,s010,sentence.length.stdev,0.1,text_length_and_rhythm,9.1906,tokens,405,,0
+doc-bbdf4cb6bb69,Dubliners,section,s010,sentence.length.percentiles,0.1,text_length_and_rhythm,"{""p10"": 3.0, ""p25"": 6.0, ""p75"": 16.0, ""p90"": 23.0}",tokens,405,,0
+doc-bbdf4cb6bb69,Dubliners,section,s010,sentence.length.histogram,0.1,text_length_and_rhythm,"{""0-5"": 100, ""11-15"": 92, ""16-20"": 54, ""21-25"": 28, ""26-30"": 11, ""31-40"": 7, ""41+"": 9, ""6-10"": 104}",sentences,405,,0
+doc-bbdf4cb6bb69,Dubliners,section,s010,sentence.length.cv,0.1,text_length_and_rhythm,0.7561,ratio,405,,0
+doc-bbdf4cb6bb69,Dubliners,section,s010,paragraph.count,0.1,paragraph_structure,129,paragraphs,129,,0
+doc-bbdf4cb6bb69,Dubliners,section,s010,paragraph.sentence_count.mean,0.1,paragraph_structure,3.1395,sentences/paragraph,129,,0
+doc-bbdf4cb6bb69,Dubliners,section,s010,paragraph.word_count.mean,0.1,paragraph_structure,38.1628,tokens/paragraph,129,,0
+doc-bbdf4cb6bb69,Dubliners,section,s010,paragraph.dialogue_tagged_ratio,0.1,paragraph_structure,0.5581,ratio,129,,0
+doc-bbdf4cb6bb69,Dubliners,section,s010,dialogue.character_ratio,0.1,paragraph_structure,0.2653,ratio,129,,0
+doc-bbdf4cb6bb69,Dubliners,section,s010,lexical.token_count,0.1,lexical_variety,4923,tokens,4923,,0
+doc-bbdf4cb6bb69,Dubliners,section,s010,lexical.type_count,0.1,lexical_variety,1383,types,1383,,0
+doc-bbdf4cb6bb69,Dubliners,section,s010,lexical.type_token_ratio,0.1,lexical_variety,0.2809,ratio,4923,,0
+doc-bbdf4cb6bb69,Dubliners,section,s010,lexical.mattr,0.1,lexical_variety,0.81,ratio,4923,,0
+doc-bbdf4cb6bb69,Dubliners,section,s010,lexical.mtld,0.1,lexical_variety,87.1933,tokens/factor,4923,,0
+doc-bbdf4cb6bb69,Dubliners,section,s010,lexical.hapax_ratio,0.1,lexical_variety,0.1792,ratio,4923,,0
+doc-bbdf4cb6bb69,Dubliners,section,s010,repetition.repeated_content_word_types,0.1,repetition,385,types,2436,repetition may be rhetorical or thematic; review evidence before editing,0
+doc-bbdf4cb6bb69,Dubliners,section,s010,repetition.top_content_words,0.1,repetition,"[{""count"": 56, ""word"": ""little""}, {""count"": 54, ""word"": ""said""}, {""count"": 48, ""word"": ""gallaher""}, {""count"": 41, ""word"": ""chandler""}, {""count"": 38, ""word"": ""ignatius""}, {""count"": 18, ""word"": ""old""}, {""count"": 17, ""word"": ""one""}, {""count"": 16, ""word"": ""life""}, {""count"": 15, ""word"": ""like""}, {""count"": 14, ""word"": ""began""}, {""count"": 13, ""word"": ""child""}, {""count"": 13, ""word"": ""friend""}, {""count"": 12, ""word"": ""london""}, {""count"": 11, ""word"": ""know""}, {""count"": 11, ""word"": ""something""}, {""count"": 10, ""word"": ""back""}, {""count"": 10, ""word"": ""go""}, {""count"": 10, ""word"": ""head""}, {""count"": 10, ""word"": ""say""}, {""count"": 9, ""word"": ""eyes""}]",word-count list,2436,repetition may be rhetorical or thematic; review evidence before editing,10
+doc-bbdf4cb6bb69,Dubliners,section,s010,repetition.repeated_ngram_types,0.1,repetition,399,ngram types,4923,repetition may be rhetorical or thematic; review evidence before editing,0
+doc-bbdf4cb6bb69,Dubliners,section,s010,repetition.top_ngrams,0.1,repetition,"[{""count"": 38, ""n"": 2, ""ngram"": ""little chandler""}, {""count"": 36, ""n"": 2, ""ngram"": ""ignatius gallaher""}, {""count"": 16, ""n"": 3, ""ngram"": ""said ignatius gallaher""}, {""count"": 16, ""n"": 2, ""ngram"": ""said ignatius""}, {""count"": 15, ""n"": 2, ""ngram"": ""he said""}, {""count"": 14, ""n"": 2, ""ngram"": ""began to""}, {""count"": 12, ""n"": 3, ""ngram"": ""said little chandler""}, {""count"": 12, ""n"": 2, ""ngram"": ""said little""}, {""count"": 11, ""n"": 2, ""ngram"": ""a little""}, {""count"": 10, ""n"": 2, ""ngram"": ""the child""}]",ngram-count list,4923,repetition may be rhetorical or thematic; review evidence before editing,10
+doc-bbdf4cb6bb69,Dubliners,section,s010,repetition.local_content_token_ratio,0.1,repetition,0.0698,ratio,2436,repetition may be rhetorical or thematic; review evidence before editing,0
+doc-bbdf4cb6bb69,Dubliners,section,s010,readability.flesch_reading_ease,0.1,readability,76.3749,score,4923,,0
+doc-bbdf4cb6bb69,Dubliners,section,s010,readability.flesch_kincaid_grade,0.1,readability,5.7345,grade,4923,,0
+doc-bbdf4cb6bb69,Dubliners,section,s010,readability.coleman_liau_index,0.1,readability,6.9385,grade,4923,,0
+doc-bbdf4cb6bb69,Dubliners,section,s010,readability.automated_readability_index,0.1,readability,4.9625,grade,4923,,0
+doc-bbdf4cb6bb69,Dubliners,section,s010,readability.smog_index,0.1,readability,9.1755,grade,391,,0
+doc-bbdf4cb6bb69,Dubliners,section,s010,syntax.clause_marker_rate,0.1,syntactic_variety,8.6939,markers/100 tokens,4923,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s010,syntax.subordinate_marker_rate,0.1,syntactic_variety,3.0875,markers/100 tokens,4923,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s010,syntax.passive_sentence_ratio,0.1,syntactic_variety,0.037,ratio,405,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",5
+doc-bbdf4cb6bb69,Dubliners,section,s010,syntax.sentence_opener_diversity,0.1,syntactic_variety,0.3111,ratio,405,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s010,syntax.question_sentence_ratio,0.1,syntactic_variety,0.1309,ratio,405,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s010,syntax.exclamation_sentence_ratio,0.1,syntactic_variety,0.0617,ratio,405,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s010,syntax.comma_per_sentence,0.1,syntactic_variety,0.6247,commas/sentence,405,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s010,syntax.adverb_rate,0.1,syntactic_variety,1.4828,tokens/100 tokens,4923,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s011,sentence.count,0.1,text_length_and_rhythm,283,sentences,283,,0
+doc-bbdf4cb6bb69,Dubliners,section,s011,sentence.length.mean,0.1,text_length_and_rhythm,14.4594,tokens/sentence,283,,0
+doc-bbdf4cb6bb69,Dubliners,section,s011,sentence.length.median,0.1,text_length_and_rhythm,13.0,tokens/sentence,283,,0
+doc-bbdf4cb6bb69,Dubliners,section,s011,sentence.length.stdev,0.1,text_length_and_rhythm,9.5129,tokens,283,,0
+doc-bbdf4cb6bb69,Dubliners,section,s011,sentence.length.percentiles,0.1,text_length_and_rhythm,"{""p10"": 3.0, ""p25"": 7.0, ""p75"": 20.0, ""p90"": 26.0}",tokens,283,,0
+doc-bbdf4cb6bb69,Dubliners,section,s011,sentence.length.histogram,0.1,text_length_and_rhythm,"{""0-5"": 53, ""11-15"": 61, ""16-20"": 51, ""21-25"": 30, ""26-30"": 20, ""31-40"": 8, ""41+"": 5, ""6-10"": 55}",sentences,283,,0
+doc-bbdf4cb6bb69,Dubliners,section,s011,sentence.length.cv,0.1,text_length_and_rhythm,0.6579,ratio,283,,0
+doc-bbdf4cb6bb69,Dubliners,section,s011,paragraph.count,0.1,paragraph_structure,80,paragraphs,80,,0
+doc-bbdf4cb6bb69,Dubliners,section,s011,paragraph.sentence_count.mean,0.1,paragraph_structure,3.5375,sentences/paragraph,80,,0
+doc-bbdf4cb6bb69,Dubliners,section,s011,paragraph.word_count.mean,0.1,paragraph_structure,51.15,tokens/paragraph,80,,0
+doc-bbdf4cb6bb69,Dubliners,section,s011,paragraph.dialogue_tagged_ratio,0.1,paragraph_structure,0.5375,ratio,80,,0
+doc-bbdf4cb6bb69,Dubliners,section,s011,dialogue.character_ratio,0.1,paragraph_structure,0.1466,ratio,80,,0
+doc-bbdf4cb6bb69,Dubliners,section,s011,lexical.token_count,0.1,lexical_variety,4092,tokens,4092,,0
+doc-bbdf4cb6bb69,Dubliners,section,s011,lexical.type_count,0.1,lexical_variety,1104,types,1104,,0
+doc-bbdf4cb6bb69,Dubliners,section,s011,lexical.type_token_ratio,0.1,lexical_variety,0.2698,ratio,4092,,0
+doc-bbdf4cb6bb69,Dubliners,section,s011,lexical.mattr,0.1,lexical_variety,0.7856,ratio,4092,,0
+doc-bbdf4cb6bb69,Dubliners,section,s011,lexical.mtld,0.1,lexical_variety,76.4562,tokens/factor,4092,,0
+doc-bbdf4cb6bb69,Dubliners,section,s011,lexical.hapax_ratio,0.1,lexical_variety,0.1593,ratio,4092,,0
+doc-bbdf4cb6bb69,Dubliners,section,s011,repetition.repeated_content_word_types,0.1,repetition,357,types,1983,repetition may be rhetorical or thematic; review evidence before editing,0
+doc-bbdf4cb6bb69,Dubliners,section,s011,repetition.top_content_words,0.1,repetition,"[{""count"": 33, ""word"": ""man""}, {""count"": 33, ""word"": ""mr""}, {""count"": 26, ""word"": ""alleyne""}, {""count"": 26, ""word"": ""said""}, {""count"": 19, ""word"": ""farrington""}, {""count"": 19, ""word"": ""little""}, {""count"": 15, ""word"": ""office""}, {""count"": 14, ""word"": ""stood""}, {""count"": 12, ""word"": ""round""}, {""count"": 11, ""word"": ""head""}, {""count"": 11, ""word"": ""two""}, {""count"": 11, ""word"": ""weathers""}, {""count"": 10, ""word"": ""began""}, {""count"": 10, ""word"": ""time""}, {""count"": 9, ""word"": ""back""}, {""count"": 9, ""word"": ""came""}, {""count"": 9, ""word"": ""clerk""}, {""count"": 9, ""word"": ""face""}, {""count"": 9, ""word"": ""miss""}, {""count"": 9, ""word"": ""went""}]",word-count list,1983,repetition may be rhetorical or thematic; review evidence before editing,10
+doc-bbdf4cb6bb69,Dubliners,section,s011,repetition.repeated_ngram_types,0.1,repetition,437,ngram types,4092,repetition may be rhetorical or thematic; review evidence before editing,0
+doc-bbdf4cb6bb69,Dubliners,section,s011,repetition.top_ngrams,0.1,repetition,"[{""count"": 26, ""n"": 2, ""ngram"": ""the man""}, {""count"": 25, ""n"": 2, ""ngram"": ""mr alleyne""}, {""count"": 11, ""n"": 2, ""ngram"": ""the office""}, {""count"": 8, ""n"": 3, ""ngram"": ""the chief clerk""}, {""count"": 8, ""n"": 2, ""ngram"": ""chief clerk""}, {""count"": 8, ""n"": 2, ""ngram"": ""the chief""}, {""count"": 7, ""n"": 2, ""ngram"": ""a little""}, {""count"": 7, ""n"": 2, ""ngram"": ""the little""}, {""count"": 7, ""n"": 2, ""ngram"": ""the table""}, {""count"": 6, ""n"": 2, ""ngram"": ""began to""}]",ngram-count list,4092,repetition may be rhetorical or thematic; review evidence before editing,10
+doc-bbdf4cb6bb69,Dubliners,section,s011,repetition.local_content_token_ratio,0.1,repetition,0.0751,ratio,1983,repetition may be rhetorical or thematic; review evidence before editing,0
+doc-bbdf4cb6bb69,Dubliners,section,s011,readability.flesch_reading_ease,0.1,readability,75.6297,score,4092,,0
+doc-bbdf4cb6bb69,Dubliners,section,s011,readability.flesch_kincaid_grade,0.1,readability,6.5322,grade,4092,,0
+doc-bbdf4cb6bb69,Dubliners,section,s011,readability.coleman_liau_index,0.1,readability,7.0359,grade,4092,,0
+doc-bbdf4cb6bb69,Dubliners,section,s011,readability.automated_readability_index,0.1,readability,6.0951,grade,4092,,0
+doc-bbdf4cb6bb69,Dubliners,section,s011,readability.smog_index,0.1,readability,9.2563,grade,266,,0
+doc-bbdf4cb6bb69,Dubliners,section,s011,syntax.clause_marker_rate,0.1,syntactic_variety,8.6266,markers/100 tokens,4092,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s011,syntax.subordinate_marker_rate,0.1,syntactic_variety,3.5435,markers/100 tokens,4092,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s011,syntax.passive_sentence_ratio,0.1,syntactic_variety,0.0565,ratio,283,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",5
+doc-bbdf4cb6bb69,Dubliners,section,s011,syntax.sentence_opener_diversity,0.1,syntactic_variety,0.3463,ratio,283,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s011,syntax.question_sentence_ratio,0.1,syntactic_variety,0.0919,ratio,283,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s011,syntax.exclamation_sentence_ratio,0.1,syntactic_variety,0.1131,ratio,283,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s011,syntax.comma_per_sentence,0.1,syntactic_variety,0.5618,commas/sentence,283,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s011,syntax.adverb_rate,0.1,syntactic_variety,1.173,tokens/100 tokens,4092,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s012,sentence.count,0.1,text_length_and_rhythm,116,sentences,116,,0
+doc-bbdf4cb6bb69,Dubliners,section,s012,sentence.length.mean,0.1,text_length_and_rhythm,22.7155,tokens/sentence,116,,0
+doc-bbdf4cb6bb69,Dubliners,section,s012,sentence.length.median,0.1,text_length_and_rhythm,21.0,tokens/sentence,116,,0
+doc-bbdf4cb6bb69,Dubliners,section,s012,sentence.length.stdev,0.1,text_length_and_rhythm,12.9087,tokens,116,,0
+doc-bbdf4cb6bb69,Dubliners,section,s012,sentence.length.percentiles,0.1,text_length_and_rhythm,"{""p10"": 9.0, ""p25"": 14.0, ""p75"": 29.0, ""p90"": 34.0}",tokens,116,,0
+doc-bbdf4cb6bb69,Dubliners,section,s012,sentence.length.histogram,0.1,text_length_and_rhythm,"{""0-5"": 4, ""11-15"": 17, ""16-20"": 20, ""21-25"": 19, ""26-30"": 22, ""31-40"": 13, ""41+"": 8, ""6-10"": 13}",sentences,116,,0
+doc-bbdf4cb6bb69,Dubliners,section,s012,sentence.length.cv,0.1,text_length_and_rhythm,0.5683,ratio,116,,0
+doc-bbdf4cb6bb69,Dubliners,section,s012,paragraph.count,0.1,paragraph_structure,24,paragraphs,24,,0
+doc-bbdf4cb6bb69,Dubliners,section,s012,paragraph.sentence_count.mean,0.1,paragraph_structure,4.8333,sentences/paragraph,24,,0
+doc-bbdf4cb6bb69,Dubliners,section,s012,paragraph.word_count.mean,0.1,paragraph_structure,109.7917,tokens/paragraph,24,,0
+doc-bbdf4cb6bb69,Dubliners,section,s012,paragraph.dialogue_tagged_ratio,0.1,paragraph_structure,0.1667,ratio,24,,0
+doc-bbdf4cb6bb69,Dubliners,section,s012,dialogue.character_ratio,0.1,paragraph_structure,0.0166,ratio,24,,0
+doc-bbdf4cb6bb69,Dubliners,section,s012,lexical.token_count,0.1,lexical_variety,2635,tokens,2635,,0
+doc-bbdf4cb6bb69,Dubliners,section,s012,lexical.type_count,0.1,lexical_variety,720,types,720,,0
+doc-bbdf4cb6bb69,Dubliners,section,s012,lexical.type_token_ratio,0.1,lexical_variety,0.2732,ratio,2635,,0
+doc-bbdf4cb6bb69,Dubliners,section,s012,lexical.mattr,0.1,lexical_variety,0.7741,ratio,2635,,0
+doc-bbdf4cb6bb69,Dubliners,section,s012,lexical.mtld,0.1,lexical_variety,67.6904,tokens/factor,2635,,0
+doc-bbdf4cb6bb69,Dubliners,section,s012,lexical.hapax_ratio,0.1,lexical_variety,0.159,ratio,2635,,0
+doc-bbdf4cb6bb69,Dubliners,section,s012,repetition.repeated_content_word_types,0.1,repetition,221,types,1186,repetition may be rhetorical or thematic; review evidence before editing,0
+doc-bbdf4cb6bb69,Dubliners,section,s012,repetition.top_content_words,0.1,repetition,"[{""count"": 40, ""word"": ""maria""}, {""count"": 28, ""word"": ""said""}, {""count"": 20, ""word"": ""joe""}, {""count"": 12, ""word"": ""nice""}, {""count"": 11, ""word"": ""children""}, {""count"": 11, ""word"": ""donnelly""}, {""count"": 11, ""word"": ""mrs""}, {""count"": 10, ""word"": ""one""}, {""count"": 9, ""word"": ""got""}, {""count"": 9, ""word"": ""little""}, {""count"": 9, ""word"": ""thought""}, {""count"": 8, ""word"": ""made""}, {""count"": 7, ""word"": ""long""}, {""count"": 7, ""word"": ""much""}, {""count"": 7, ""word"": ""nearly""}, {""count"": 7, ""word"": ""two""}, {""count"": 7, ""word"": ""went""}, {""count"": 7, ""word"": ""young""}, {""count"": 6, ""word"": ""alphy""}, {""count"": 6, ""word"": ""always""}]",word-count list,1186,repetition may be rhetorical or thematic; review evidence before editing,10
+doc-bbdf4cb6bb69,Dubliners,section,s012,repetition.repeated_ngram_types,0.1,repetition,265,ngram types,2635,repetition may be rhetorical or thematic; review evidence before editing,0
+doc-bbdf4cb6bb69,Dubliners,section,s012,repetition.top_ngrams,0.1,repetition,"[{""count"": 11, ""n"": 2, ""ngram"": ""mrs donnelly""}, {""count"": 11, ""n"": 2, ""ngram"": ""the children""}, {""count"": 6, ""n"": 3, ""ngram"": ""mrs donnelly said""}, {""count"": 6, ""n"": 3, ""ngram"": ""the tip of""}, {""count"": 6, ""n"": 3, ""ngram"": ""tip of her""}, {""count"": 6, ""n"": 2, ""ngram"": ""and joe""}, {""count"": 6, ""n"": 2, ""ngram"": ""donnelly said""}, {""count"": 6, ""n"": 2, ""ngram"": ""the tip""}, {""count"": 6, ""n"": 2, ""ngram"": ""tip of""}, {""count"": 5, ""n"": 3, ""ngram"": ""one of the""}]",ngram-count list,2635,repetition may be rhetorical or thematic; review evidence before editing,10
+doc-bbdf4cb6bb69,Dubliners,section,s012,repetition.local_content_token_ratio,0.1,repetition,0.086,ratio,1186,repetition may be rhetorical or thematic; review evidence before editing,0
+doc-bbdf4cb6bb69,Dubliners,section,s012,readability.flesch_reading_ease,0.1,readability,72.3003,score,2635,,0
+doc-bbdf4cb6bb69,Dubliners,section,s012,readability.flesch_kincaid_grade,0.1,readability,9.1259,grade,2635,,0
+doc-bbdf4cb6bb69,Dubliners,section,s012,readability.coleman_liau_index,0.1,readability,6.8503,grade,2635,,0
+doc-bbdf4cb6bb69,Dubliners,section,s012,readability.automated_readability_index,0.1,readability,9.6804,grade,2635,,0
+doc-bbdf4cb6bb69,Dubliners,section,s012,readability.smog_index,0.1,readability,9.2674,grade,110,,0
+doc-bbdf4cb6bb69,Dubliners,section,s012,syntax.clause_marker_rate,0.1,syntactic_variety,11.537,markers/100 tokens,2635,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s012,syntax.subordinate_marker_rate,0.1,syntactic_variety,3.7192,markers/100 tokens,2635,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s012,syntax.passive_sentence_ratio,0.1,syntactic_variety,0.0345,ratio,116,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",4
+doc-bbdf4cb6bb69,Dubliners,section,s012,syntax.sentence_opener_diversity,0.1,syntactic_variety,0.3017,ratio,116,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s012,syntax.question_sentence_ratio,0.1,syntactic_variety,0.0,ratio,116,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s012,syntax.exclamation_sentence_ratio,0.1,syntactic_variety,0.0603,ratio,116,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s012,syntax.comma_per_sentence,0.1,syntactic_variety,0.5862,commas/sentence,116,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s012,syntax.adverb_rate,0.1,syntactic_variety,1.1006,tokens/100 tokens,2635,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s013,sentence.count,0.1,text_length_and_rhythm,114,sentences,114,,0
+doc-bbdf4cb6bb69,Dubliners,section,s013,sentence.length.mean,0.1,text_length_and_rhythm,18.5965,tokens/sentence,114,,0
+doc-bbdf4cb6bb69,Dubliners,section,s013,sentence.length.median,0.1,text_length_and_rhythm,16.0,tokens/sentence,114,,0
+doc-bbdf4cb6bb69,Dubliners,section,s013,sentence.length.stdev,0.1,text_length_and_rhythm,10.0749,tokens,114,,0
+doc-bbdf4cb6bb69,Dubliners,section,s013,sentence.length.percentiles,0.1,text_length_and_rhythm,"{""p10"": 8.0, ""p25"": 11.0, ""p75"": 24.0, ""p90"": 33.0}",tokens,114,,0
+doc-bbdf4cb6bb69,Dubliners,section,s013,sentence.length.histogram,0.1,text_length_and_rhythm,"{""0-5"": 5, ""11-15"": 28, ""16-20"": 15, ""21-25"": 16, ""26-30"": 8, ""31-40"": 16, ""41+"": 3, ""6-10"": 23}",sentences,114,,0
+doc-bbdf4cb6bb69,Dubliners,section,s013,sentence.length.cv,0.1,text_length_and_rhythm,0.5418,ratio,114,,0
+doc-bbdf4cb6bb69,Dubliners,section,s013,paragraph.count,0.1,paragraph_structure,16,paragraphs,16,,0
+doc-bbdf4cb6bb69,Dubliners,section,s013,paragraph.sentence_count.mean,0.1,paragraph_structure,7.125,sentences/paragraph,16,,0
+doc-bbdf4cb6bb69,Dubliners,section,s013,paragraph.word_count.mean,0.1,paragraph_structure,132.5,tokens/paragraph,16,,0
+doc-bbdf4cb6bb69,Dubliners,section,s013,paragraph.dialogue_tagged_ratio,0.1,paragraph_structure,0.0625,ratio,16,,0
+doc-bbdf4cb6bb69,Dubliners,section,s013,dialogue.character_ratio,0.1,paragraph_structure,0.0086,ratio,16,,0
+doc-bbdf4cb6bb69,Dubliners,section,s013,lexical.token_count,0.1,lexical_variety,2120,tokens,2120,,0
+doc-bbdf4cb6bb69,Dubliners,section,s013,lexical.type_count,0.1,lexical_variety,862,types,862,,0
+doc-bbdf4cb6bb69,Dubliners,section,s013,lexical.type_token_ratio,0.1,lexical_variety,0.4066,ratio,2120,,0
+doc-bbdf4cb6bb69,Dubliners,section,s013,lexical.mattr,0.1,lexical_variety,0.8,ratio,2120,,0
+doc-bbdf4cb6bb69,Dubliners,section,s013,lexical.mtld,0.1,lexical_variety,90.9167,tokens/factor,2120,,0
+doc-bbdf4cb6bb69,Dubliners,section,s013,lexical.hapax_ratio,0.1,lexical_variety,0.3024,ratio,2120,,0
+doc-bbdf4cb6bb69,Dubliners,section,s013,repetition.repeated_content_word_types,0.1,repetition,149,types,1045,repetition may be rhetorical or thematic; review evidence before editing,0
+doc-bbdf4cb6bb69,Dubliners,section,s013,repetition.top_content_words,0.1,repetition,"[{""count"": 10, ""word"": ""little""}, {""count"": 8, ""word"": ""life""}, {""count"": 8, ""word"": ""one""}, {""count"": 6, ""word"": ""dublin""}, {""count"": 6, ""word"": ""duffy""}, {""count"": 6, ""word"": ""evening""}, {""count"": 6, ""word"": ""every""}, {""count"": 6, ""word"": ""house""}, {""count"": 6, ""word"": ""mr""}, {""count"": 6, ""word"": ""read""}, {""count"": 6, ""word"": ""time""}, {""count"": 5, ""word"": ""desk""}, {""count"": 5, ""word"": ""gave""}, {""count"": 5, ""word"": ""music""}, {""count"": 5, ""word"": ""paragraph""}, {""count"": 5, ""word"": ""room""}, {""count"": 5, ""word"": ""said""}, {""count"": 5, ""word"": ""went""}, {""count"": 4, ""word"": ""came""}, {""count"": 4, ""word"": ""city""}]",word-count list,1045,repetition may be rhetorical or thematic; review evidence before editing,10
+doc-bbdf4cb6bb69,Dubliners,section,s013,repetition.repeated_ngram_types,0.1,repetition,107,ngram types,2120,repetition may be rhetorical or thematic; review evidence before editing,0
+doc-bbdf4cb6bb69,Dubliners,section,s013,repetition.top_ngrams,0.1,repetition,"[{""count"": 5, ""n"": 2, ""ngram"": ""mr duffy""}, {""count"": 4, ""n"": 2, ""ngram"": ""a little""}, {""count"": 4, ""n"": 2, ""ngram"": ""he went""}, {""count"": 4, ""n"": 2, ""ngram"": ""read the""}, {""count"": 4, ""n"": 2, ""ngram"": ""the city""}, {""count"": 4, ""n"": 2, ""ngram"": ""the paragraph""}, {""count"": 3, ""n"": 3, ""ngram"": ""and read the""}, {""count"": 3, ""n"": 3, ""ngram"": ""read the paragraph""}, {""count"": 3, ""n"": 2, ""ngram"": ""and read""}, {""count"": 3, ""n"": 2, ""ngram"": ""end of""}]",ngram-count list,2120,repetition may be rhetorical or thematic; review evidence before editing,10
+doc-bbdf4cb6bb69,Dubliners,section,s013,repetition.local_content_token_ratio,0.1,repetition,0.0507,ratio,1045,repetition may be rhetorical or thematic; review evidence before editing,0
+doc-bbdf4cb6bb69,Dubliners,section,s013,readability.flesch_reading_ease,0.1,readability,61.531,score,2120,,0
+doc-bbdf4cb6bb69,Dubliners,section,s013,readability.flesch_kincaid_grade,0.1,readability,9.3378,grade,2120,,0
+doc-bbdf4cb6bb69,Dubliners,section,s013,readability.coleman_liau_index,0.1,readability,9.2209,grade,2120,,0
+doc-bbdf4cb6bb69,Dubliners,section,s013,readability.automated_readability_index,0.1,readability,9.2566,grade,2120,,0
+doc-bbdf4cb6bb69,Dubliners,section,s013,readability.smog_index,0.1,readability,11.6263,grade,113,,0
+doc-bbdf4cb6bb69,Dubliners,section,s013,syntax.clause_marker_rate,0.1,syntactic_variety,7.6887,markers/100 tokens,2120,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s013,syntax.subordinate_marker_rate,0.1,syntactic_variety,3.1132,markers/100 tokens,2120,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s013,syntax.passive_sentence_ratio,0.1,syntactic_variety,0.0877,ratio,114,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",5
+doc-bbdf4cb6bb69,Dubliners,section,s013,syntax.sentence_opener_diversity,0.1,syntactic_variety,0.3246,ratio,114,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s013,syntax.question_sentence_ratio,0.1,syntactic_variety,0.0175,ratio,114,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s013,syntax.exclamation_sentence_ratio,0.1,syntactic_variety,0.0088,ratio,114,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s013,syntax.comma_per_sentence,0.1,syntactic_variety,0.6667,commas/sentence,114,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s013,syntax.adverb_rate,0.1,syntactic_variety,1.0377,tokens/100 tokens,2120,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s014,sentence.count,0.1,text_length_and_rhythm,0,sentences,0,,0
+doc-bbdf4cb6bb69,Dubliners,section,s014,sentence.length.mean,0.1,text_length_and_rhythm,,tokens/sentence,0,no sentences detected; sentence statistics are undefined,0
+doc-bbdf4cb6bb69,Dubliners,section,s014,sentence.length.median,0.1,text_length_and_rhythm,,tokens/sentence,0,no sentences detected; sentence statistics are undefined,0
+doc-bbdf4cb6bb69,Dubliners,section,s014,sentence.length.stdev,0.1,text_length_and_rhythm,,tokens,0,no sentences detected; sentence statistics are undefined,0
+doc-bbdf4cb6bb69,Dubliners,section,s014,sentence.length.percentiles,0.1,text_length_and_rhythm,{},tokens,0,no sentences detected; sentence statistics are undefined,0
+doc-bbdf4cb6bb69,Dubliners,section,s014,sentence.length.histogram,0.1,text_length_and_rhythm,{},sentences,0,no sentences detected; sentence statistics are undefined,0
+doc-bbdf4cb6bb69,Dubliners,section,s014,sentence.length.cv,0.1,text_length_and_rhythm,,ratio,0,no sentences detected; sentence statistics are undefined,0
+doc-bbdf4cb6bb69,Dubliners,section,s014,paragraph.count,0.1,paragraph_structure,0,paragraphs,0,,0
+doc-bbdf4cb6bb69,Dubliners,section,s014,paragraph.sentence_count.mean,0.1,paragraph_structure,,sentences/paragraph,0,no paragraphs detected; paragraph statistics are undefined,0
+doc-bbdf4cb6bb69,Dubliners,section,s014,paragraph.word_count.mean,0.1,paragraph_structure,,tokens/paragraph,0,no paragraphs detected; paragraph statistics are undefined,0
+doc-bbdf4cb6bb69,Dubliners,section,s014,paragraph.dialogue_tagged_ratio,0.1,paragraph_structure,,ratio,0,no paragraphs detected; paragraph statistics are undefined,0
+doc-bbdf4cb6bb69,Dubliners,section,s014,dialogue.character_ratio,0.1,paragraph_structure,,ratio,0,no paragraphs detected; paragraph statistics are undefined,0
+doc-bbdf4cb6bb69,Dubliners,section,s014,lexical.token_count,0.1,lexical_variety,0,tokens,0,,0
+doc-bbdf4cb6bb69,Dubliners,section,s014,lexical.type_count,0.1,lexical_variety,0,types,0,,0
+doc-bbdf4cb6bb69,Dubliners,section,s014,lexical.type_token_ratio,0.1,lexical_variety,,ratio,0,no tokens; lexical diversity is undefined,0
+doc-bbdf4cb6bb69,Dubliners,section,s014,lexical.mattr,0.1,lexical_variety,,ratio,0,no tokens; lexical diversity is undefined,0
+doc-bbdf4cb6bb69,Dubliners,section,s014,lexical.mtld,0.1,lexical_variety,,tokens/factor,0,no tokens; lexical diversity is undefined,0
+doc-bbdf4cb6bb69,Dubliners,section,s014,lexical.hapax_ratio,0.1,lexical_variety,,ratio,0,no tokens; lexical diversity is undefined,0
+doc-bbdf4cb6bb69,Dubliners,section,s014,repetition.repeated_content_word_types,0.1,repetition,0,types,0,repetition may be rhetorical or thematic; review evidence before editing; very short text; repetition diagnostics are unstable,0
+doc-bbdf4cb6bb69,Dubliners,section,s014,repetition.top_content_words,0.1,repetition,[],word-count list,0,repetition may be rhetorical or thematic; review evidence before editing; very short text; repetition diagnostics are unstable,0
+doc-bbdf4cb6bb69,Dubliners,section,s014,repetition.repeated_ngram_types,0.1,repetition,0,ngram types,0,repetition may be rhetorical or thematic; review evidence before editing; very short text; repetition diagnostics are unstable,0
+doc-bbdf4cb6bb69,Dubliners,section,s014,repetition.top_ngrams,0.1,repetition,[],ngram-count list,0,repetition may be rhetorical or thematic; review evidence before editing; very short text; repetition diagnostics are unstable,0
+doc-bbdf4cb6bb69,Dubliners,section,s014,repetition.local_content_token_ratio,0.1,repetition,,ratio,0,repetition may be rhetorical or thematic; review evidence before editing; very short text; repetition diagnostics are unstable,0
+doc-bbdf4cb6bb69,Dubliners,section,s014,readability.flesch_reading_ease,0.1,readability,,score,0,no words; readability measures are undefined,0
+doc-bbdf4cb6bb69,Dubliners,section,s014,readability.flesch_kincaid_grade,0.1,readability,,grade,0,no words; readability measures are undefined,0
+doc-bbdf4cb6bb69,Dubliners,section,s014,readability.coleman_liau_index,0.1,readability,,grade,0,no words; readability measures are undefined,0
+doc-bbdf4cb6bb69,Dubliners,section,s014,readability.automated_readability_index,0.1,readability,,grade,0,no words; readability measures are undefined,0
+doc-bbdf4cb6bb69,Dubliners,section,s014,readability.smog_index,0.1,readability,,grade,0,no words; readability measures are undefined,0
+doc-bbdf4cb6bb69,Dubliners,section,s014,syntax.clause_marker_rate,0.1,syntactic_variety,,markers/100 tokens,0,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s014,syntax.subordinate_marker_rate,0.1,syntactic_variety,,markers/100 tokens,0,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s014,syntax.passive_sentence_ratio,0.1,syntactic_variety,,ratio,0,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt; no sentences; ratio is undefined",0
+doc-bbdf4cb6bb69,Dubliners,section,s014,syntax.sentence_opener_diversity,0.1,syntactic_variety,,ratio,0,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt; no sentences; ratio is undefined",0
+doc-bbdf4cb6bb69,Dubliners,section,s014,syntax.question_sentence_ratio,0.1,syntactic_variety,,ratio,0,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt; no sentences; ratio is undefined",0
+doc-bbdf4cb6bb69,Dubliners,section,s014,syntax.exclamation_sentence_ratio,0.1,syntactic_variety,,ratio,0,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt; no sentences; ratio is undefined",0
+doc-bbdf4cb6bb69,Dubliners,section,s014,syntax.comma_per_sentence,0.1,syntactic_variety,,commas/sentence,0,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt; no sentences; ratio is undefined",0
+doc-bbdf4cb6bb69,Dubliners,section,s014,syntax.adverb_rate,0.1,syntactic_variety,,tokens/100 tokens,0,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s015,sentence.count,0.1,text_length_and_rhythm,97,sentences,97,,0
+doc-bbdf4cb6bb69,Dubliners,section,s015,sentence.length.mean,0.1,text_length_and_rhythm,15.3814,tokens/sentence,97,,0
+doc-bbdf4cb6bb69,Dubliners,section,s015,sentence.length.median,0.1,text_length_and_rhythm,13.0,tokens/sentence,97,,0
+doc-bbdf4cb6bb69,Dubliners,section,s015,sentence.length.stdev,0.1,text_length_and_rhythm,9.0673,tokens,97,,0
+doc-bbdf4cb6bb69,Dubliners,section,s015,sentence.length.percentiles,0.1,text_length_and_rhythm,"{""p10"": 5.0, ""p25"": 8.0, ""p75"": 20.0, ""p90"": 27.0}",tokens,97,,0
+doc-bbdf4cb6bb69,Dubliners,section,s015,sentence.length.histogram,0.1,text_length_and_rhythm,"{""0-5"": 14, ""11-15"": 21, ""16-20"": 21, ""21-25"": 7, ""26-30"": 11, ""31-40"": 4, ""41+"": 1, ""6-10"": 18}",sentences,97,,0
+doc-bbdf4cb6bb69,Dubliners,section,s015,sentence.length.cv,0.1,text_length_and_rhythm,0.5895,ratio,97,,0
+doc-bbdf4cb6bb69,Dubliners,section,s015,paragraph.count,0.1,paragraph_structure,19,paragraphs,19,,0
+doc-bbdf4cb6bb69,Dubliners,section,s015,paragraph.sentence_count.mean,0.1,paragraph_structure,5.1053,sentences/paragraph,19,,0
+doc-bbdf4cb6bb69,Dubliners,section,s015,paragraph.word_count.mean,0.1,paragraph_structure,78.5263,tokens/paragraph,19,,0
+doc-bbdf4cb6bb69,Dubliners,section,s015,paragraph.dialogue_tagged_ratio,0.1,paragraph_structure,0.0,ratio,19,,0
+doc-bbdf4cb6bb69,Dubliners,section,s015,dialogue.character_ratio,0.1,paragraph_structure,0.0039,ratio,19,,0
+doc-bbdf4cb6bb69,Dubliners,section,s015,lexical.token_count,0.1,lexical_variety,1492,tokens,1492,,0
+doc-bbdf4cb6bb69,Dubliners,section,s015,lexical.type_count,0.1,lexical_variety,588,types,588,,0
+doc-bbdf4cb6bb69,Dubliners,section,s015,lexical.type_token_ratio,0.1,lexical_variety,0.3941,ratio,1492,,0
+doc-bbdf4cb6bb69,Dubliners,section,s015,lexical.mattr,0.1,lexical_variety,0.7738,ratio,1492,,0
+doc-bbdf4cb6bb69,Dubliners,section,s015,lexical.mtld,0.1,lexical_variety,73.3996,tokens/factor,1492,,0
+doc-bbdf4cb6bb69,Dubliners,section,s015,lexical.hapax_ratio,0.1,lexical_variety,0.2681,ratio,1492,,0
+doc-bbdf4cb6bb69,Dubliners,section,s015,repetition.repeated_content_word_types,0.1,repetition,131,types,727,repetition may be rhetorical or thematic; review evidence before editing,0
+doc-bbdf4cb6bb69,Dubliners,section,s015,repetition.top_content_words,0.1,repetition,"[{""count"": 8, ""word"": ""night""}, {""count"": 7, ""word"": ""death""}, {""count"": 6, ""word"": ""deceased""}, {""count"": 6, ""word"": ""life""}, {""count"": 5, ""word"": ""dublin""}, {""count"": 5, ""word"": ""engine""}, {""count"": 5, ""word"": ""now""}, {""count"": 5, ""word"": ""railway""}, {""count"": 5, ""word"": ""train""}, {""count"": 5, ""word"": ""years""}, {""count"": 4, ""word"": ""along""}, {""count"": 4, ""word"": ""began""}, {""count"": 4, ""word"": ""blame""}, {""count"": 4, ""word"": ""company""}, {""count"": 4, ""word"": ""memory""}, {""count"": 4, ""word"": ""mr""}, {""count"": 4, ""word"": ""river""}, {""count"": 4, ""word"": ""saw""}, {""count"": 4, ""word"": ""seemed""}, {""count"": 4, ""word"": ""sinico""}]",word-count list,727,repetition may be rhetorical or thematic; review evidence before editing,10
+doc-bbdf4cb6bb69,Dubliners,section,s015,repetition.repeated_ngram_types,0.1,repetition,125,ngram types,1492,repetition may be rhetorical or thematic; review evidence before editing,0
+doc-bbdf4cb6bb69,Dubliners,section,s015,repetition.top_ngrams,0.1,repetition,"[{""count"": 6, ""n"": 2, ""ngram"": ""the deceased""}, {""count"": 5, ""n"": 2, ""ngram"": ""the engine""}, {""count"": 4, ""n"": 3, ""ngram"": ""of the engine""}, {""count"": 4, ""n"": 2, ""ngram"": ""began to""}, {""count"": 4, ""n"": 2, ""ngram"": ""seemed to""}, {""count"": 4, ""n"": 2, ""ngram"": ""stated that""}, {""count"": 4, ""n"": 2, ""ngram"": ""the railway""}, {""count"": 3, ""n"": 3, ""ngram"": ""that the deceased""}, {""count"": 3, ""n"": 3, ""ngram"": ""the railway company""}, {""count"": 3, ""n"": 2, ""ngram"": ""he felt""}]",ngram-count list,1492,repetition may be rhetorical or thematic; review evidence before editing,10
+doc-bbdf4cb6bb69,Dubliners,section,s015,repetition.local_content_token_ratio,0.1,repetition,0.0481,ratio,727,repetition may be rhetorical or thematic; review evidence before editing,0
+doc-bbdf4cb6bb69,Dubliners,section,s015,readability.flesch_reading_ease,0.1,readability,68.4736,score,1492,,0
+doc-bbdf4cb6bb69,Dubliners,section,s015,readability.flesch_kincaid_grade,0.1,readability,7.6103,grade,1492,,0
+doc-bbdf4cb6bb69,Dubliners,section,s015,readability.coleman_liau_index,0.1,readability,7.8925,grade,1492,,0
+doc-bbdf4cb6bb69,Dubliners,section,s015,readability.automated_readability_index,0.1,readability,6.9105,grade,1492,,0
+doc-bbdf4cb6bb69,Dubliners,section,s015,readability.smog_index,0.1,readability,10.5891,grade,95,,0
+doc-bbdf4cb6bb69,Dubliners,section,s015,syntax.clause_marker_rate,0.1,syntactic_variety,6.9035,markers/100 tokens,1492,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s015,syntax.subordinate_marker_rate,0.1,syntactic_variety,3.2172,markers/100 tokens,1492,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s015,syntax.passive_sentence_ratio,0.1,syntactic_variety,0.0619,ratio,97,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",5
+doc-bbdf4cb6bb69,Dubliners,section,s015,syntax.sentence_opener_diversity,0.1,syntactic_variety,0.4021,ratio,97,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s015,syntax.question_sentence_ratio,0.1,syntactic_variety,0.0515,ratio,97,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s015,syntax.exclamation_sentence_ratio,0.1,syntactic_variety,0.0412,ratio,97,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s015,syntax.comma_per_sentence,0.1,syntactic_variety,0.5773,commas/sentence,97,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s015,syntax.adverb_rate,0.1,syntactic_variety,1.3405,tokens/100 tokens,1492,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s016,sentence.count,0.1,text_length_and_rhythm,15,sentences,15,,0
+doc-bbdf4cb6bb69,Dubliners,section,s016,sentence.length.mean,0.1,text_length_and_rhythm,15.7333,tokens/sentence,15,,0
+doc-bbdf4cb6bb69,Dubliners,section,s016,sentence.length.median,0.1,text_length_and_rhythm,14.0,tokens/sentence,15,,0
+doc-bbdf4cb6bb69,Dubliners,section,s016,sentence.length.stdev,0.1,text_length_and_rhythm,9.5949,tokens,15,,0
+doc-bbdf4cb6bb69,Dubliners,section,s016,sentence.length.percentiles,0.1,text_length_and_rhythm,"{""p10"": 5.8, ""p25"": 9.0, ""p75"": 20.0, ""p90"": 30.6}",tokens,15,,0
+doc-bbdf4cb6bb69,Dubliners,section,s016,sentence.length.histogram,0.1,text_length_and_rhythm,"{""0-5"": 2, ""11-15"": 3, ""16-20"": 2, ""21-25"": 2, ""26-30"": 0, ""31-40"": 2, ""41+"": 0, ""6-10"": 4}",sentences,15,,0
+doc-bbdf4cb6bb69,Dubliners,section,s016,sentence.length.cv,0.1,text_length_and_rhythm,0.6098,ratio,15,,0
+doc-bbdf4cb6bb69,Dubliners,section,s016,paragraph.count,0.1,paragraph_structure,9,paragraphs,9,,0
+doc-bbdf4cb6bb69,Dubliners,section,s016,paragraph.sentence_count.mean,0.1,paragraph_structure,1.6667,sentences/paragraph,9,,0
+doc-bbdf4cb6bb69,Dubliners,section,s016,paragraph.word_count.mean,0.1,paragraph_structure,26.2222,tokens/paragraph,9,,0
+doc-bbdf4cb6bb69,Dubliners,section,s016,paragraph.dialogue_tagged_ratio,0.1,paragraph_structure,0.5556,ratio,9,,0
+doc-bbdf4cb6bb69,Dubliners,section,s016,dialogue.character_ratio,0.1,paragraph_structure,0.1073,ratio,9,,0
+doc-bbdf4cb6bb69,Dubliners,section,s016,lexical.token_count,0.1,lexical_variety,236,tokens,236,,0
+doc-bbdf4cb6bb69,Dubliners,section,s016,lexical.type_count,0.1,lexical_variety,140,types,140,,0
+doc-bbdf4cb6bb69,Dubliners,section,s016,lexical.type_token_ratio,0.1,lexical_variety,0.5932,ratio,236,,0
+doc-bbdf4cb6bb69,Dubliners,section,s016,lexical.mattr,0.1,lexical_variety,0.8018,ratio,236,,0
+doc-bbdf4cb6bb69,Dubliners,section,s016,lexical.mtld,0.1,lexical_variety,93.7015,tokens/factor,236,,0
+doc-bbdf4cb6bb69,Dubliners,section,s016,lexical.hapax_ratio,0.1,lexical_variety,0.4449,ratio,236,,0
+doc-bbdf4cb6bb69,Dubliners,section,s016,repetition.repeated_content_word_types,0.1,repetition,20,types,128,repetition may be rhetorical or thematic; review evidence before editing,0
+doc-bbdf4cb6bb69,Dubliners,section,s016,repetition.top_content_words,0.1,repetition,"[{""count"": 5, ""word"": ""mr""}, {""count"": 4, ""word"": ""face""}, {""count"": 4, ""word"": ""o'connor""}, {""count"": 3, ""word"": ""old""}, {""count"": 3, ""word"": ""said""}, {""count"": 2, ""word"": ""began""}, {""count"": 2, ""word"": ""cardboard""}, {""count"": 2, ""word"": ""cards""}, {""count"": 2, ""word"": ""cigarette""}, {""count"": 2, ""word"": ""cinders""}, {""count"": 2, ""word"": ""dome""}, {""count"": 2, ""word"": ""fire""}, {""count"": 2, ""word"": ""man""}, {""count"": 2, ""word"": ""meditatively""}, {""count"": 2, ""word"": ""moist""}, {""count"": 2, ""word"": ""mouth""}, {""count"": 2, ""word"": ""piece""}, {""count"": 2, ""word"": ""say""}, {""count"": 2, ""word"": ""tobacco""}, {""count"": 2, ""word"": ""wall""}]",word-count list,128,repetition may be rhetorical or thematic; review evidence before editing,10
+doc-bbdf4cb6bb69,Dubliners,section,s016,repetition.repeated_ngram_types,0.1,repetition,11,ngram types,236,repetition may be rhetorical or thematic; review evidence before editing,0
+doc-bbdf4cb6bb69,Dubliners,section,s016,repetition.top_ngrams,0.1,repetition,"[{""count"": 4, ""n"": 2, ""ngram"": ""mr o'connor""}, {""count"": 2, ""n"": 3, ""ngram"": ""piece of cardboard""}, {""count"": 2, ""n"": 2, ""ngram"": ""began to""}, {""count"": 2, ""n"": 2, ""ngram"": ""cigarette into""}, {""count"": 2, ""n"": 2, ""ngram"": ""his face""}, {""count"": 2, ""n"": 2, ""ngram"": ""of cardboard""}, {""count"": 2, ""n"": 2, ""ngram"": ""piece of""}, {""count"": 2, ""n"": 2, ""ngram"": ""the cinders""}, {""count"": 2, ""n"": 2, ""ngram"": ""the fire""}, {""count"": 2, ""n"": 2, ""ngram"": ""the moist""}]",ngram-count list,236,repetition may be rhetorical or thematic; review evidence before editing,10
+doc-bbdf4cb6bb69,Dubliners,section,s016,repetition.local_content_token_ratio,0.1,repetition,0.0938,ratio,128,repetition may be rhetorical or thematic; review evidence before editing,0
+doc-bbdf4cb6bb69,Dubliners,section,s016,readability.flesch_reading_ease,0.1,readability,65.6928,score,236,,0
+doc-bbdf4cb6bb69,Dubliners,section,s016,readability.flesch_kincaid_grade,0.1,readability,8.2843,grade,236,,0
+doc-bbdf4cb6bb69,Dubliners,section,s016,readability.coleman_liau_index,0.1,readability,8.1068,grade,236,,0
+doc-bbdf4cb6bb69,Dubliners,section,s016,readability.automated_readability_index,0.1,readability,7.5549,grade,236,,0
+doc-bbdf4cb6bb69,Dubliners,section,s016,readability.smog_index,0.1,readability,11.0626,grade,14,SMOG is unreliable with fewer than 30 sentences (found 14),0
+doc-bbdf4cb6bb69,Dubliners,section,s016,syntax.clause_marker_rate,0.1,syntactic_variety,8.8983,markers/100 tokens,236,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s016,syntax.subordinate_marker_rate,0.1,syntactic_variety,3.3898,markers/100 tokens,236,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s016,syntax.passive_sentence_ratio,0.1,syntactic_variety,0.2,ratio,15,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",3
+doc-bbdf4cb6bb69,Dubliners,section,s016,syntax.sentence_opener_diversity,0.1,syntactic_variety,0.7333,ratio,15,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s016,syntax.question_sentence_ratio,0.1,syntactic_variety,0.0667,ratio,15,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s016,syntax.exclamation_sentence_ratio,0.1,syntactic_variety,0.0,ratio,15,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s016,syntax.comma_per_sentence,0.1,syntactic_variety,0.8,commas/sentence,15,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s016,syntax.adverb_rate,0.1,syntactic_variety,2.9661,tokens/100 tokens,236,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s017,sentence.count,0.1,text_length_and_rhythm,0,sentences,0,,0
+doc-bbdf4cb6bb69,Dubliners,section,s017,sentence.length.mean,0.1,text_length_and_rhythm,,tokens/sentence,0,no sentences detected; sentence statistics are undefined,0
+doc-bbdf4cb6bb69,Dubliners,section,s017,sentence.length.median,0.1,text_length_and_rhythm,,tokens/sentence,0,no sentences detected; sentence statistics are undefined,0
+doc-bbdf4cb6bb69,Dubliners,section,s017,sentence.length.stdev,0.1,text_length_and_rhythm,,tokens,0,no sentences detected; sentence statistics are undefined,0
+doc-bbdf4cb6bb69,Dubliners,section,s017,sentence.length.percentiles,0.1,text_length_and_rhythm,{},tokens,0,no sentences detected; sentence statistics are undefined,0
+doc-bbdf4cb6bb69,Dubliners,section,s017,sentence.length.histogram,0.1,text_length_and_rhythm,{},sentences,0,no sentences detected; sentence statistics are undefined,0
+doc-bbdf4cb6bb69,Dubliners,section,s017,sentence.length.cv,0.1,text_length_and_rhythm,,ratio,0,no sentences detected; sentence statistics are undefined,0
+doc-bbdf4cb6bb69,Dubliners,section,s017,paragraph.count,0.1,paragraph_structure,0,paragraphs,0,,0
+doc-bbdf4cb6bb69,Dubliners,section,s017,paragraph.sentence_count.mean,0.1,paragraph_structure,,sentences/paragraph,0,no paragraphs detected; paragraph statistics are undefined,0
+doc-bbdf4cb6bb69,Dubliners,section,s017,paragraph.word_count.mean,0.1,paragraph_structure,,tokens/paragraph,0,no paragraphs detected; paragraph statistics are undefined,0
+doc-bbdf4cb6bb69,Dubliners,section,s017,paragraph.dialogue_tagged_ratio,0.1,paragraph_structure,,ratio,0,no paragraphs detected; paragraph statistics are undefined,0
+doc-bbdf4cb6bb69,Dubliners,section,s017,dialogue.character_ratio,0.1,paragraph_structure,,ratio,0,no paragraphs detected; paragraph statistics are undefined,0
+doc-bbdf4cb6bb69,Dubliners,section,s017,lexical.token_count,0.1,lexical_variety,0,tokens,0,,0
+doc-bbdf4cb6bb69,Dubliners,section,s017,lexical.type_count,0.1,lexical_variety,0,types,0,,0
+doc-bbdf4cb6bb69,Dubliners,section,s017,lexical.type_token_ratio,0.1,lexical_variety,,ratio,0,no tokens; lexical diversity is undefined,0
+doc-bbdf4cb6bb69,Dubliners,section,s017,lexical.mattr,0.1,lexical_variety,,ratio,0,no tokens; lexical diversity is undefined,0
+doc-bbdf4cb6bb69,Dubliners,section,s017,lexical.mtld,0.1,lexical_variety,,tokens/factor,0,no tokens; lexical diversity is undefined,0
+doc-bbdf4cb6bb69,Dubliners,section,s017,lexical.hapax_ratio,0.1,lexical_variety,,ratio,0,no tokens; lexical diversity is undefined,0
+doc-bbdf4cb6bb69,Dubliners,section,s017,repetition.repeated_content_word_types,0.1,repetition,0,types,0,repetition may be rhetorical or thematic; review evidence before editing; very short text; repetition diagnostics are unstable,0
+doc-bbdf4cb6bb69,Dubliners,section,s017,repetition.top_content_words,0.1,repetition,[],word-count list,0,repetition may be rhetorical or thematic; review evidence before editing; very short text; repetition diagnostics are unstable,0
+doc-bbdf4cb6bb69,Dubliners,section,s017,repetition.repeated_ngram_types,0.1,repetition,0,ngram types,0,repetition may be rhetorical or thematic; review evidence before editing; very short text; repetition diagnostics are unstable,0
+doc-bbdf4cb6bb69,Dubliners,section,s017,repetition.top_ngrams,0.1,repetition,[],ngram-count list,0,repetition may be rhetorical or thematic; review evidence before editing; very short text; repetition diagnostics are unstable,0
+doc-bbdf4cb6bb69,Dubliners,section,s017,repetition.local_content_token_ratio,0.1,repetition,,ratio,0,repetition may be rhetorical or thematic; review evidence before editing; very short text; repetition diagnostics are unstable,0
+doc-bbdf4cb6bb69,Dubliners,section,s017,readability.flesch_reading_ease,0.1,readability,,score,0,no words; readability measures are undefined,0
+doc-bbdf4cb6bb69,Dubliners,section,s017,readability.flesch_kincaid_grade,0.1,readability,,grade,0,no words; readability measures are undefined,0
+doc-bbdf4cb6bb69,Dubliners,section,s017,readability.coleman_liau_index,0.1,readability,,grade,0,no words; readability measures are undefined,0
+doc-bbdf4cb6bb69,Dubliners,section,s017,readability.automated_readability_index,0.1,readability,,grade,0,no words; readability measures are undefined,0
+doc-bbdf4cb6bb69,Dubliners,section,s017,readability.smog_index,0.1,readability,,grade,0,no words; readability measures are undefined,0
+doc-bbdf4cb6bb69,Dubliners,section,s017,syntax.clause_marker_rate,0.1,syntactic_variety,,markers/100 tokens,0,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s017,syntax.subordinate_marker_rate,0.1,syntactic_variety,,markers/100 tokens,0,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s017,syntax.passive_sentence_ratio,0.1,syntactic_variety,,ratio,0,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt; no sentences; ratio is undefined",0
+doc-bbdf4cb6bb69,Dubliners,section,s017,syntax.sentence_opener_diversity,0.1,syntactic_variety,,ratio,0,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt; no sentences; ratio is undefined",0
+doc-bbdf4cb6bb69,Dubliners,section,s017,syntax.question_sentence_ratio,0.1,syntactic_variety,,ratio,0,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt; no sentences; ratio is undefined",0
+doc-bbdf4cb6bb69,Dubliners,section,s017,syntax.exclamation_sentence_ratio,0.1,syntactic_variety,,ratio,0,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt; no sentences; ratio is undefined",0
+doc-bbdf4cb6bb69,Dubliners,section,s017,syntax.comma_per_sentence,0.1,syntactic_variety,,commas/sentence,0,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt; no sentences; ratio is undefined",0
+doc-bbdf4cb6bb69,Dubliners,section,s017,syntax.adverb_rate,0.1,syntactic_variety,,tokens/100 tokens,0,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s018,sentence.count,0.1,text_length_and_rhythm,455,sentences,455,,0
+doc-bbdf4cb6bb69,Dubliners,section,s018,sentence.length.mean,0.1,text_length_and_rhythm,10.9516,tokens/sentence,455,,0
+doc-bbdf4cb6bb69,Dubliners,section,s018,sentence.length.median,0.1,text_length_and_rhythm,9.0,tokens/sentence,455,,0
+doc-bbdf4cb6bb69,Dubliners,section,s018,sentence.length.stdev,0.1,text_length_and_rhythm,7.0892,tokens,455,,0
+doc-bbdf4cb6bb69,Dubliners,section,s018,sentence.length.percentiles,0.1,text_length_and_rhythm,"{""p10"": 4.0, ""p25"": 6.0, ""p75"": 14.0, ""p90"": 20.0}",tokens,455,,0
+doc-bbdf4cb6bb69,Dubliners,section,s018,sentence.length.histogram,0.1,text_length_and_rhythm,"{""0-5"": 99, ""11-15"": 94, ""16-20"": 56, ""21-25"": 30, ""26-30"": 7, ""31-40"": 4, ""41+"": 2, ""6-10"": 163}",sentences,455,,0
+doc-bbdf4cb6bb69,Dubliners,section,s018,sentence.length.cv,0.1,text_length_and_rhythm,0.6473,ratio,455,,0
+doc-bbdf4cb6bb69,Dubliners,section,s018,paragraph.count,0.1,paragraph_structure,222,paragraphs,222,,0
+doc-bbdf4cb6bb69,Dubliners,section,s018,paragraph.sentence_count.mean,0.1,paragraph_structure,2.0495,sentences/paragraph,222,,0
+doc-bbdf4cb6bb69,Dubliners,section,s018,paragraph.word_count.mean,0.1,paragraph_structure,22.4459,tokens/paragraph,222,,0
+doc-bbdf4cb6bb69,Dubliners,section,s018,paragraph.dialogue_tagged_ratio,0.1,paragraph_structure,0.7297,ratio,222,,0
+doc-bbdf4cb6bb69,Dubliners,section,s018,dialogue.character_ratio,0.1,paragraph_structure,0.5463,ratio,222,,0
+doc-bbdf4cb6bb69,Dubliners,section,s018,lexical.token_count,0.1,lexical_variety,4983,tokens,4983,,0
+doc-bbdf4cb6bb69,Dubliners,section,s018,lexical.type_count,0.1,lexical_variety,1191,types,1191,,0
+doc-bbdf4cb6bb69,Dubliners,section,s018,lexical.type_token_ratio,0.1,lexical_variety,0.239,ratio,4983,,0
+doc-bbdf4cb6bb69,Dubliners,section,s018,lexical.mattr,0.1,lexical_variety,0.801,ratio,4983,,0
+doc-bbdf4cb6bb69,Dubliners,section,s018,lexical.mtld,0.1,lexical_variety,82.4363,tokens/factor,4983,,0
+doc-bbdf4cb6bb69,Dubliners,section,s018,lexical.hapax_ratio,0.1,lexical_variety,0.1425,ratio,4983,,0
+doc-bbdf4cb6bb69,Dubliners,section,s018,repetition.repeated_content_word_types,0.1,repetition,361,types,2572,repetition may be rhetorical or thematic; review evidence before editing,0
+doc-bbdf4cb6bb69,Dubliners,section,s018,repetition.top_content_words,0.1,repetition,"[{""count"": 136, ""word"": ""mr""}, {""count"": 125, ""word"": ""said""}, {""count"": 63, ""word"": ""man""}, {""count"": 53, ""word"": ""henchy""}, {""count"": 48, ""word"": ""old""}, {""count"": 41, ""word"": ""o'connor""}, {""count"": 26, ""word"": ""now""}, {""count"": 24, ""word"": ""hynes""}, {""count"": 21, ""word"": ""fire""}, {""count"": 20, ""word"": ""little""}, {""count"": 16, ""word"": ""asked""}, {""count"": 16, ""word"": ""o""}, {""count"": 15, ""word"": ""bottle""}, {""count"": 15, ""word"": ""think""}, {""count"": 14, ""word"": ""crofton""}, {""count"": 14, ""word"": ""one""}, {""count"": 13, ""word"": ""boy""}, {""count"": 13, ""word"": ""know""}, {""count"": 13, ""word"": ""table""}, {""count"": 12, ""word"": ""god""}]",word-count list,2572,repetition may be rhetorical or thematic; review evidence before editing,10
+doc-bbdf4cb6bb69,Dubliners,section,s018,repetition.repeated_ngram_types,0.1,repetition,479,ngram types,4983,repetition may be rhetorical or thematic; review evidence before editing,0
+doc-bbdf4cb6bb69,Dubliners,section,s018,repetition.top_ngrams,0.1,repetition,"[{""count"": 75, ""n"": 2, ""ngram"": ""said mr""}, {""count"": 53, ""n"": 2, ""ngram"": ""mr henchy""}, {""count"": 41, ""n"": 2, ""ngram"": ""mr o'connor""}, {""count"": 37, ""n"": 3, ""ngram"": ""said mr henchy""}, {""count"": 37, ""n"": 2, ""ngram"": ""the old""}, {""count"": 35, ""n"": 2, ""ngram"": ""old man""}, {""count"": 34, ""n"": 3, ""ngram"": ""the old man""}, {""count"": 26, ""n"": 3, ""ngram"": ""said mr o'connor""}, {""count"": 21, ""n"": 2, ""ngram"": ""said the""}, {""count"": 20, ""n"": 2, ""ngram"": ""mr hynes""}]",ngram-count list,4983,repetition may be rhetorical or thematic; review evidence before editing,10
+doc-bbdf4cb6bb69,Dubliners,section,s018,repetition.local_content_token_ratio,0.1,repetition,0.1376,ratio,2572,repetition may be rhetorical or thematic; review evidence before editing,0
+doc-bbdf4cb6bb69,Dubliners,section,s018,readability.flesch_reading_ease,0.1,readability,84.7074,score,4981,,0
+doc-bbdf4cb6bb69,Dubliners,section,s018,readability.flesch_kincaid_grade,0.1,readability,4.2567,grade,4981,,0
+doc-bbdf4cb6bb69,Dubliners,section,s018,readability.coleman_liau_index,0.1,readability,4.8881,grade,4981,,0
+doc-bbdf4cb6bb69,Dubliners,section,s018,readability.automated_readability_index,0.1,readability,2.8962,grade,4981,,0
+doc-bbdf4cb6bb69,Dubliners,section,s018,readability.smog_index,0.1,readability,7.8541,grade,440,,0
+doc-bbdf4cb6bb69,Dubliners,section,s018,syntax.clause_marker_rate,0.1,syntactic_variety,7.064,markers/100 tokens,4983,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s018,syntax.subordinate_marker_rate,0.1,syntactic_variety,2.8296,markers/100 tokens,4983,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s018,syntax.passive_sentence_ratio,0.1,syntactic_variety,0.0176,ratio,455,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",5
+doc-bbdf4cb6bb69,Dubliners,section,s018,syntax.sentence_opener_diversity,0.1,syntactic_variety,0.3033,ratio,455,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s018,syntax.question_sentence_ratio,0.1,syntactic_variety,0.2022,ratio,455,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s018,syntax.exclamation_sentence_ratio,0.1,syntactic_variety,0.1077,ratio,455,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s018,syntax.comma_per_sentence,0.1,syntactic_variety,0.8308,commas/sentence,455,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s018,syntax.adverb_rate,0.1,syntactic_variety,0.7626,tokens/100 tokens,4983,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s019,sentence.count,0.1,text_length_and_rhythm,297,sentences,297,,0
+doc-bbdf4cb6bb69,Dubliners,section,s019,sentence.length.mean,0.1,text_length_and_rhythm,15.1886,tokens/sentence,297,,0
+doc-bbdf4cb6bb69,Dubliners,section,s019,sentence.length.median,0.1,text_length_and_rhythm,13.0,tokens/sentence,297,,0
+doc-bbdf4cb6bb69,Dubliners,section,s019,sentence.length.stdev,0.1,text_length_and_rhythm,9.531,tokens,297,,0
+doc-bbdf4cb6bb69,Dubliners,section,s019,sentence.length.percentiles,0.1,text_length_and_rhythm,"{""p10"": 5.0, ""p25"": 8.0, ""p75"": 20.0, ""p90"": 27.4}",tokens,297,,0
+doc-bbdf4cb6bb69,Dubliners,section,s019,sentence.length.histogram,0.1,text_length_and_rhythm,"{""0-5"": 36, ""11-15"": 61, ""16-20"": 54, ""21-25"": 27, ""26-30"": 17, ""31-40"": 17, ""41+"": 7, ""6-10"": 78}",sentences,297,,0
+doc-bbdf4cb6bb69,Dubliners,section,s019,sentence.length.cv,0.1,text_length_and_rhythm,0.6275,ratio,297,,0
+doc-bbdf4cb6bb69,Dubliners,section,s019,paragraph.count,0.1,paragraph_structure,84,paragraphs,84,,0
+doc-bbdf4cb6bb69,Dubliners,section,s019,paragraph.sentence_count.mean,0.1,paragraph_structure,3.5357,sentences/paragraph,84,,0
+doc-bbdf4cb6bb69,Dubliners,section,s019,paragraph.word_count.mean,0.1,paragraph_structure,53.7024,tokens/paragraph,84,,0
+doc-bbdf4cb6bb69,Dubliners,section,s019,paragraph.dialogue_tagged_ratio,0.1,paragraph_structure,0.4643,ratio,84,,0
+doc-bbdf4cb6bb69,Dubliners,section,s019,dialogue.character_ratio,0.1,paragraph_structure,0.0833,ratio,84,,0
+doc-bbdf4cb6bb69,Dubliners,section,s019,lexical.token_count,0.1,lexical_variety,4511,tokens,4511,,0
+doc-bbdf4cb6bb69,Dubliners,section,s019,lexical.type_count,0.1,lexical_variety,1185,types,1185,,0
+doc-bbdf4cb6bb69,Dubliners,section,s019,lexical.type_token_ratio,0.1,lexical_variety,0.2627,ratio,4511,,0
+doc-bbdf4cb6bb69,Dubliners,section,s019,lexical.mattr,0.1,lexical_variety,0.7988,ratio,4511,,0
+doc-bbdf4cb6bb69,Dubliners,section,s019,lexical.mtld,0.1,lexical_variety,85.3219,tokens/factor,4511,,0
+doc-bbdf4cb6bb69,Dubliners,section,s019,lexical.hapax_ratio,0.1,lexical_variety,0.1698,ratio,4511,,0
+doc-bbdf4cb6bb69,Dubliners,section,s019,repetition.repeated_content_word_types,0.1,repetition,329,types,2265,repetition may be rhetorical or thematic; review evidence before editing,0
+doc-bbdf4cb6bb69,Dubliners,section,s019,repetition.top_content_words,0.1,repetition,"[{""count"": 76, ""word"": ""mr""}, {""count"": 50, ""word"": ""kearney""}, {""count"": 49, ""word"": ""mrs""}, {""count"": 49, ""word"": ""said""}, {""count"": 37, ""word"": ""holohan""}, {""count"": 18, ""word"": ""miss""}, {""count"": 18, ""word"": ""went""}, {""count"": 16, ""word"": ""daughter""}, {""count"": 15, ""word"": ""first""}, {""count"": 15, ""word"": ""fitzpatrick""}, {""count"": 14, ""word"": ""concert""}, {""count"": 14, ""word"": ""one""}, {""count"": 13, ""word"": ""hall""}, {""count"": 12, ""word"": ""came""}, {""count"": 12, ""word"": ""kathleen""}, {""count"": 12, ""word"": ""little""}, {""count"": 11, ""word"": ""four""}, {""count"": 11, ""word"": ""friends""}, {""count"": 11, ""word"": ""healy""}, {""count"": 11, ""word"": ""man""}]",word-count list,2265,repetition may be rhetorical or thematic; review evidence before editing,10
+doc-bbdf4cb6bb69,Dubliners,section,s019,repetition.repeated_ngram_types,0.1,repetition,480,ngram types,4511,repetition may be rhetorical or thematic; review evidence before editing,0
+doc-bbdf4cb6bb69,Dubliners,section,s019,repetition.top_ngrams,0.1,repetition,"[{""count"": 44, ""n"": 2, ""ngram"": ""mrs kearney""}, {""count"": 35, ""n"": 2, ""ngram"": ""mr holohan""}, {""count"": 15, ""n"": 2, ""ngram"": ""mr fitzpatrick""}, {""count"": 13, ""n"": 2, ""ngram"": ""the first""}, {""count"": 11, ""n"": 2, ""ngram"": ""her daughter""}, {""count"": 11, ""n"": 2, ""ngram"": ""miss healy""}, {""count"": 11, ""n"": 2, ""ngram"": ""said that""}, {""count"": 10, ""n"": 2, ""ngram"": ""said mr""}, {""count"": 10, ""n"": 2, ""ngram"": ""the hall""}, {""count"": 10, ""n"": 2, ""ngram"": ""the room""}]",ngram-count list,4511,repetition may be rhetorical or thematic; review evidence before editing,10
+doc-bbdf4cb6bb69,Dubliners,section,s019,repetition.local_content_token_ratio,0.1,repetition,0.0812,ratio,2265,repetition may be rhetorical or thematic; review evidence before editing,0
+doc-bbdf4cb6bb69,Dubliners,section,s019,readability.flesch_reading_ease,0.1,readability,69.1452,score,4511,,0
+doc-bbdf4cb6bb69,Dubliners,section,s019,readability.flesch_kincaid_grade,0.1,readability,7.6031,grade,4511,,0
+doc-bbdf4cb6bb69,Dubliners,section,s019,readability.coleman_liau_index,0.1,readability,8.2589,grade,4511,,0
+doc-bbdf4cb6bb69,Dubliners,section,s019,readability.automated_readability_index,0.1,readability,7.3453,grade,4511,,0
+doc-bbdf4cb6bb69,Dubliners,section,s019,readability.smog_index,0.1,readability,10.6343,grade,281,,0
+doc-bbdf4cb6bb69,Dubliners,section,s019,syntax.clause_marker_rate,0.1,syntactic_variety,9.0889,markers/100 tokens,4511,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s019,syntax.subordinate_marker_rate,0.1,syntactic_variety,3.8129,markers/100 tokens,4511,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s019,syntax.passive_sentence_ratio,0.1,syntactic_variety,0.0909,ratio,297,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",5
+doc-bbdf4cb6bb69,Dubliners,section,s019,syntax.sentence_opener_diversity,0.1,syntactic_variety,0.2424,ratio,297,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s019,syntax.question_sentence_ratio,0.1,syntactic_variety,0.0337,ratio,297,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s019,syntax.exclamation_sentence_ratio,0.1,syntactic_variety,0.0337,ratio,297,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s019,syntax.comma_per_sentence,0.1,syntactic_variety,0.6498,commas/sentence,297,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s019,syntax.adverb_rate,0.1,syntactic_variety,1.6626,tokens/100 tokens,4511,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s020,sentence.count,0.1,text_length_and_rhythm,636,sentences,636,,0
+doc-bbdf4cb6bb69,Dubliners,section,s020,sentence.length.mean,0.1,text_length_and_rhythm,11.8066,tokens/sentence,636,,0
+doc-bbdf4cb6bb69,Dubliners,section,s020,sentence.length.median,0.1,text_length_and_rhythm,9.0,tokens/sentence,636,,0
+doc-bbdf4cb6bb69,Dubliners,section,s020,sentence.length.stdev,0.1,text_length_and_rhythm,9.5538,tokens,636,,0
+doc-bbdf4cb6bb69,Dubliners,section,s020,sentence.length.percentiles,0.1,text_length_and_rhythm,"{""p10"": 4.0, ""p25"": 6.0, ""p75"": 15.0, ""p90"": 23.0}",tokens,636,,0
+doc-bbdf4cb6bb69,Dubliners,section,s020,sentence.length.histogram,0.1,text_length_and_rhythm,"{""0-5"": 157, ""11-15"": 121, ""16-20"": 67, ""21-25"": 40, ""26-30"": 22, ""31-40"": 14, ""41+"": 11, ""6-10"": 204}",sentences,636,,0
+doc-bbdf4cb6bb69,Dubliners,section,s020,sentence.length.cv,0.1,text_length_and_rhythm,0.8092,ratio,636,,0
+doc-bbdf4cb6bb69,Dubliners,section,s020,paragraph.count,0.1,paragraph_structure,306,paragraphs,306,,0
+doc-bbdf4cb6bb69,Dubliners,section,s020,paragraph.sentence_count.mean,0.1,paragraph_structure,2.0784,sentences/paragraph,306,,0
+doc-bbdf4cb6bb69,Dubliners,section,s020,paragraph.word_count.mean,0.1,paragraph_structure,24.5392,tokens/paragraph,306,,0
+doc-bbdf4cb6bb69,Dubliners,section,s020,paragraph.dialogue_tagged_ratio,0.1,paragraph_structure,0.6797,ratio,306,,0
+doc-bbdf4cb6bb69,Dubliners,section,s020,dialogue.character_ratio,0.1,paragraph_structure,0.3261,ratio,306,,0
+doc-bbdf4cb6bb69,Dubliners,section,s020,lexical.token_count,0.1,lexical_variety,7509,tokens,7509,,0
+doc-bbdf4cb6bb69,Dubliners,section,s020,lexical.type_count,0.1,lexical_variety,1796,types,1796,,0
+doc-bbdf4cb6bb69,Dubliners,section,s020,lexical.type_token_ratio,0.1,lexical_variety,0.2392,ratio,7509,,0
+doc-bbdf4cb6bb69,Dubliners,section,s020,lexical.mattr,0.1,lexical_variety,0.7826,ratio,7509,,0
+doc-bbdf4cb6bb69,Dubliners,section,s020,lexical.mtld,0.1,lexical_variety,71.6904,tokens/factor,7509,,0
+doc-bbdf4cb6bb69,Dubliners,section,s020,lexical.hapax_ratio,0.1,lexical_variety,0.1496,ratio,7509,,0
+doc-bbdf4cb6bb69,Dubliners,section,s020,repetition.repeated_content_word_types,0.1,repetition,551,types,3876,repetition may be rhetorical or thematic; review evidence before editing,0
+doc-bbdf4cb6bb69,Dubliners,section,s020,repetition.top_content_words,0.1,repetition,"[{""count"": 221, ""word"": ""mr""}, {""count"": 152, ""word"": ""said""}, {""count"": 66, ""word"": ""kernan""}, {""count"": 57, ""word"": ""cunningham""}, {""count"": 49, ""word"": ""power""}, {""count"": 42, ""word"": ""man""}, {""count"": 32, ""word"": ""m'coy""}, {""count"": 29, ""word"": ""one""}, {""count"": 26, ""word"": ""well""}, {""count"": 23, ""word"": ""know""}, {""count"": 21, ""word"": ""o""}, {""count"": 19, ""word"": ""asked""}, {""count"": 19, ""word"": ""little""}, {""count"": 18, ""word"": ""yes""}, {""count"": 16, ""word"": ""mrs""}, {""count"": 16, ""word"": ""tom""}, {""count"": 15, ""word"": ""fogarty""}, {""count"": 15, ""word"": ""two""}, {""count"": 14, ""word"": ""now""}, {""count"": 13, ""word"": ""face""}]",word-count list,3876,repetition may be rhetorical or thematic; review evidence before editing,10
+doc-bbdf4cb6bb69,Dubliners,section,s020,repetition.repeated_ngram_types,0.1,repetition,740,ngram types,7509,repetition may be rhetorical or thematic; review evidence before editing,0
+doc-bbdf4cb6bb69,Dubliners,section,s020,repetition.top_ngrams,0.1,repetition,"[{""count"": 97, ""n"": 2, ""ngram"": ""said mr""}, {""count"": 56, ""n"": 2, ""ngram"": ""mr cunningham""}, {""count"": 50, ""n"": 2, ""ngram"": ""mr kernan""}, {""count"": 49, ""n"": 2, ""ngram"": ""mr power""}, {""count"": 32, ""n"": 3, ""ngram"": ""said mr cunningham""}, {""count"": 30, ""n"": 2, ""ngram"": ""mr m'coy""}, {""count"": 22, ""n"": 3, ""ngram"": ""said mr power""}, {""count"": 20, ""n"": 3, ""ngram"": ""said mr kernan""}, {""count"": 19, ""n"": 2, ""ngram"": ""he said""}, {""count"": 17, ""n"": 3, ""ngram"": ""said mr m'coy""}]",ngram-count list,7509,repetition may be rhetorical or thematic; review evidence before editing,10
+doc-bbdf4cb6bb69,Dubliners,section,s020,repetition.local_content_token_ratio,0.1,repetition,0.136,ratio,3876,repetition may be rhetorical or thematic; review evidence before editing,0
+doc-bbdf4cb6bb69,Dubliners,section,s020,readability.flesch_reading_ease,0.1,readability,74.3723,score,7507,,0
+doc-bbdf4cb6bb69,Dubliners,section,s020,readability.flesch_kincaid_grade,0.1,readability,6.0361,grade,7507,,0
+doc-bbdf4cb6bb69,Dubliners,section,s020,readability.coleman_liau_index,0.1,readability,6.9868,grade,7507,,0
+doc-bbdf4cb6bb69,Dubliners,section,s020,readability.automated_readability_index,0.1,readability,5.0328,grade,7507,,0
+doc-bbdf4cb6bb69,Dubliners,section,s020,readability.smog_index,0.1,readability,9.7326,grade,592,,0
+doc-bbdf4cb6bb69,Dubliners,section,s020,syntax.clause_marker_rate,0.1,syntactic_variety,6.9117,markers/100 tokens,7509,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s020,syntax.subordinate_marker_rate,0.1,syntactic_variety,2.8233,markers/100 tokens,7509,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s020,syntax.passive_sentence_ratio,0.1,syntactic_variety,0.0723,ratio,636,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",5
+doc-bbdf4cb6bb69,Dubliners,section,s020,syntax.sentence_opener_diversity,0.1,syntactic_variety,0.2248,ratio,636,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s020,syntax.question_sentence_ratio,0.1,syntactic_variety,0.0755,ratio,636,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s020,syntax.exclamation_sentence_ratio,0.1,syntactic_variety,0.0582,ratio,636,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s020,syntax.comma_per_sentence,0.1,syntactic_variety,0.8097,commas/sentence,636,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s020,syntax.adverb_rate,0.1,syntactic_variety,1.1053,tokens/100 tokens,7509,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s021,sentence.count,0.1,text_length_and_rhythm,1024,sentences,1024,,0
+doc-bbdf4cb6bb69,Dubliners,section,s021,sentence.length.mean,0.1,text_length_and_rhythm,15.2471,tokens/sentence,1024,,0
+doc-bbdf4cb6bb69,Dubliners,section,s021,sentence.length.median,0.1,text_length_and_rhythm,13.0,tokens/sentence,1024,,0
+doc-bbdf4cb6bb69,Dubliners,section,s021,sentence.length.stdev,0.1,text_length_and_rhythm,11.2952,tokens,1024,,0
+doc-bbdf4cb6bb69,Dubliners,section,s021,sentence.length.percentiles,0.1,text_length_and_rhythm,"{""p10"": 4.0, ""p25"": 7.0, ""p75"": 20.0, ""p90"": 29.0}",tokens,1024,,0
+doc-bbdf4cb6bb69,Dubliners,section,s021,sentence.length.histogram,0.1,text_length_and_rhythm,"{""0-5"": 156, ""11-15"": 209, ""16-20"": 160, ""21-25"": 97, ""26-30"": 53, ""31-40"": 51, ""41+"": 36, ""6-10"": 262}",sentences,1024,,0
+doc-bbdf4cb6bb69,Dubliners,section,s021,sentence.length.cv,0.1,text_length_and_rhythm,0.7408,ratio,1024,,0
+doc-bbdf4cb6bb69,Dubliners,section,s021,paragraph.count,0.1,paragraph_structure,455,paragraphs,455,,0
+doc-bbdf4cb6bb69,Dubliners,section,s021,paragraph.sentence_count.mean,0.1,paragraph_structure,2.2505,sentences/paragraph,455,,0
+doc-bbdf4cb6bb69,Dubliners,section,s021,paragraph.word_count.mean,0.1,paragraph_structure,34.3143,tokens/paragraph,455,,0
+doc-bbdf4cb6bb69,Dubliners,section,s021,paragraph.dialogue_tagged_ratio,0.1,paragraph_structure,0.622,ratio,455,,0
+doc-bbdf4cb6bb69,Dubliners,section,s021,dialogue.character_ratio,0.1,paragraph_structure,0.284,ratio,455,,0
+doc-bbdf4cb6bb69,Dubliners,section,s021,lexical.token_count,0.1,lexical_variety,15613,tokens,15613,,0
+doc-bbdf4cb6bb69,Dubliners,section,s021,lexical.type_count,0.1,lexical_variety,2761,types,2761,,0
+doc-bbdf4cb6bb69,Dubliners,section,s021,lexical.type_token_ratio,0.1,lexical_variety,0.1768,ratio,15613,,0
+doc-bbdf4cb6bb69,Dubliners,section,s021,lexical.mattr,0.1,lexical_variety,0.8004,ratio,15613,,0
+doc-bbdf4cb6bb69,Dubliners,section,s021,lexical.mtld,0.1,lexical_variety,82.7377,tokens/factor,15613,,0
+doc-bbdf4cb6bb69,Dubliners,section,s021,lexical.hapax_ratio,0.1,lexical_variety,0.1012,ratio,15613,,0
+doc-bbdf4cb6bb69,Dubliners,section,s021,repetition.repeated_content_word_types,0.1,repetition,1043,types,7775,repetition may be rhetorical or thematic; review evidence before editing,0
+doc-bbdf4cb6bb69,Dubliners,section,s021,repetition.top_content_words,0.1,repetition,"[{""count"": 187, ""word"": ""said""}, {""count"": 142, ""word"": ""gabriel""}, {""count"": 101, ""word"": ""aunt""}, {""count"": 79, ""word"": ""mr""}, {""count"": 73, ""word"": ""kate""}, {""count"": 64, ""word"": ""miss""}, {""count"": 54, ""word"": ""mary""}, {""count"": 49, ""word"": ""jane""}, {""count"": 49, ""word"": ""julia""}, {""count"": 48, ""word"": ""browne""}, {""count"": 43, ""word"": ""asked""}, {""count"": 40, ""word"": ""one""}, {""count"": 39, ""word"": ""malins""}, {""count"": 39, ""word"": ""o""}, {""count"": 37, ""word"": ""like""}, {""count"": 36, ""word"": ""now""}, {""count"": 34, ""word"": ""freddy""}, {""count"": 34, ""word"": ""well""}, {""count"": 32, ""word"": ""face""}, {""count"": 30, ""word"": ""voice""}]",word-count list,7775,repetition may be rhetorical or thematic; review evidence before editing,10
+doc-bbdf4cb6bb69,Dubliners,section,s021,repetition.repeated_ngram_types,0.1,repetition,1804,ngram types,15613,repetition may be rhetorical or thematic; review evidence before editing,0
+doc-bbdf4cb6bb69,Dubliners,section,s021,repetition.top_ngrams,0.1,repetition,"[{""count"": 65, ""n"": 2, ""ngram"": ""aunt kate""}, {""count"": 49, ""n"": 2, ""ngram"": ""mary jane""}, {""count"": 44, ""n"": 2, ""ngram"": ""mr browne""}, {""count"": 29, ""n"": 2, ""ngram"": ""aunt julia""}, {""count"": 29, ""n"": 2, ""ngram"": ""said aunt""}, {""count"": 28, ""n"": 2, ""ngram"": ""freddy malins""}, {""count"": 25, ""n"": 3, ""ngram"": ""said aunt kate""}, {""count"": 24, ""n"": 2, ""ngram"": ""miss ivors""}, {""count"": 24, ""n"": 2, ""ngram"": ""said gabriel""}, {""count"": 22, ""n"": 2, ""ngram"": ""she said""}]",ngram-count list,15613,repetition may be rhetorical or thematic; review evidence before editing,10
+doc-bbdf4cb6bb69,Dubliners,section,s021,repetition.local_content_token_ratio,0.1,repetition,0.0948,ratio,7775,repetition may be rhetorical or thematic; review evidence before editing,0
+doc-bbdf4cb6bb69,Dubliners,section,s021,readability.flesch_reading_ease,0.1,readability,74.5103,score,15613,,0
+doc-bbdf4cb6bb69,Dubliners,section,s021,readability.flesch_kincaid_grade,0.1,readability,6.9324,grade,15613,,0
+doc-bbdf4cb6bb69,Dubliners,section,s021,readability.coleman_liau_index,0.1,readability,7.3421,grade,15613,,0
+doc-bbdf4cb6bb69,Dubliners,section,s021,readability.automated_readability_index,0.1,readability,6.739,grade,15613,,0
+doc-bbdf4cb6bb69,Dubliners,section,s021,readability.smog_index,0.1,readability,9.1707,grade,954,,0
+doc-bbdf4cb6bb69,Dubliners,section,s021,syntax.clause_marker_rate,0.1,syntactic_variety,9.1206,markers/100 tokens,15613,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s021,syntax.subordinate_marker_rate,0.1,syntactic_variety,3.5739,markers/100 tokens,15613,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s021,syntax.passive_sentence_ratio,0.1,syntactic_variety,0.0527,ratio,1024,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",5
+doc-bbdf4cb6bb69,Dubliners,section,s021,syntax.sentence_opener_diversity,0.1,syntactic_variety,0.1748,ratio,1024,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s021,syntax.question_sentence_ratio,0.1,syntactic_variety,0.0986,ratio,1024,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s021,syntax.exclamation_sentence_ratio,0.1,syntactic_variety,0.0449,ratio,1024,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s021,syntax.comma_per_sentence,0.1,syntactic_variety,1.0098,commas/sentence,1024,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-bbdf4cb6bb69,Dubliners,section,s021,syntax.adverb_rate,0.1,syntactic_variety,1.5756,tokens/100 tokens,15613,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0

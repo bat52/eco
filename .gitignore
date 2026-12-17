@@ -6,7 +6,6 @@ __pycache__/
 venv/
 dist/
 build/
-reports/*
 # Calibration reports shared for review; other generated reports stay local.
 !reports/irene-iddesleigh/
 !reports/metamorphosis/

@@ -1,0 +1,1749 @@
+{
+  "documents": [
+    {
+      "document": {
+        "author": "Charlotte Perkins Gilman",
+        "edition": null,
+        "id": "doc-5154473bd161",
+        "language": "en",
+        "license": "Public-domain text via Project Gutenberg; verify local jurisdiction and terms before redistribution.",
+        "metadata": {
+          "author": "Charlotte Perkins Gilman",
+          "credits": "An Anonymous Volunteer and David Widger",
+          "encoding": "utf-8",
+          "gutenberg_id": "1952",
+          "gutenberg_language": "English",
+          "license": "Public-domain text via Project Gutenberg; verify local jurisdiction and terms before redistribution.",
+          "provenance": "Project Gutenberg eBook #1952",
+          "release_date": "November 1, 1999 [eBook #1952]",
+          "source_format": "gutenberg",
+          "title": "The Yellow Wallpaper"
+        },
+        "paragraph_count": 269,
+        "provenance": "Project Gutenberg eBook #1952",
+        "section_count": 1,
+        "source": "1952.txt",
+        "title": "The Yellow Wallpaper",
+        "token_count": 6147
+      },
+      "metrics": [
+        {
+          "construct": "text_length_and_rhythm",
+          "evidence": [],
+          "metric_id": "sentence.count",
+          "sample_size": 390,
+          "scope": "document",
+          "scope_id": "doc-5154473bd161",
+          "unit": "sentences",
+          "value": 390,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "text_length_and_rhythm",
+          "evidence": [],
+          "metric_id": "sentence.length.mean",
+          "sample_size": 390,
+          "scope": "document",
+          "scope_id": "doc-5154473bd161",
+          "unit": "tokens/sentence",
+          "value": 15.7615,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "text_length_and_rhythm",
+          "evidence": [],
+          "metric_id": "sentence.length.median",
+          "sample_size": 390,
+          "scope": "document",
+          "scope_id": "doc-5154473bd161",
+          "unit": "tokens/sentence",
+          "value": 14.0,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "text_length_and_rhythm",
+          "evidence": [],
+          "metric_id": "sentence.length.stdev",
+          "sample_size": 390,
+          "scope": "document",
+          "scope_id": "doc-5154473bd161",
+          "unit": "tokens",
+          "value": 9.4126,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "text_length_and_rhythm",
+          "evidence": [],
+          "metric_id": "sentence.length.percentiles",
+          "sample_size": 390,
+          "scope": "document",
+          "scope_id": "doc-5154473bd161",
+          "unit": "tokens",
+          "value": {
+            "p10": 6.0,
+            "p25": 8.0,
+            "p75": 21.75,
+            "p90": 29.0
+          },
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "text_length_and_rhythm",
+          "evidence": [],
+          "metric_id": "sentence.length.histogram",
+          "sample_size": 390,
+          "scope": "document",
+          "scope_id": "doc-5154473bd161",
+          "unit": "sentences",
+          "value": {
+            "0-5": 34,
+            "11-15": 94,
+            "16-20": 54,
+            "21-25": 43,
+            "26-30": 31,
+            "31-40": 27,
+            "41+": 6,
+            "6-10": 101
+          },
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "text_length_and_rhythm",
+          "evidence": [],
+          "metric_id": "sentence.length.cv",
+          "sample_size": 390,
+          "scope": "document",
+          "scope_id": "doc-5154473bd161",
+          "unit": "ratio",
+          "value": 0.5972,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "paragraph_structure",
+          "evidence": [],
+          "metric_id": "paragraph.count",
+          "sample_size": 269,
+          "scope": "document",
+          "scope_id": "doc-5154473bd161",
+          "unit": "paragraphs",
+          "value": 269,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "paragraph_structure",
+          "evidence": [],
+          "metric_id": "paragraph.sentence_count.mean",
+          "sample_size": 269,
+          "scope": "document",
+          "scope_id": "doc-5154473bd161",
+          "unit": "sentences/paragraph",
+          "value": 1.4498,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "paragraph_structure",
+          "evidence": [],
+          "metric_id": "paragraph.word_count.mean",
+          "sample_size": 269,
+          "scope": "document",
+          "scope_id": "doc-5154473bd161",
+          "unit": "tokens/paragraph",
+          "value": 22.8513,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "paragraph_structure",
+          "evidence": [],
+          "metric_id": "paragraph.dialogue_tagged_ratio",
+          "sample_size": 269,
+          "scope": "document",
+          "scope_id": "doc-5154473bd161",
+          "unit": "ratio",
+          "value": 0.0558,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "paragraph_structure",
+          "evidence": [],
+          "metric_id": "dialogue.character_ratio",
+          "sample_size": 269,
+          "scope": "document",
+          "scope_id": "doc-5154473bd161",
+          "unit": "ratio",
+          "value": 0.0641,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "lexical_variety",
+          "evidence": [],
+          "metric_id": "lexical.token_count",
+          "sample_size": 6147,
+          "scope": "document",
+          "scope_id": "doc-5154473bd161",
+          "unit": "tokens",
+          "value": 6147,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "lexical_variety",
+          "evidence": [],
+          "metric_id": "lexical.type_count",
+          "sample_size": 1228,
+          "scope": "document",
+          "scope_id": "doc-5154473bd161",
+          "unit": "types",
+          "value": 1228,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "lexical_variety",
+          "evidence": [],
+          "metric_id": "lexical.type_token_ratio",
+          "sample_size": 6147,
+          "scope": "document",
+          "scope_id": "doc-5154473bd161",
+          "unit": "ratio",
+          "value": 0.1998,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "lexical_variety",
+          "evidence": [],
+          "metric_id": "lexical.mattr",
+          "sample_size": 6147,
+          "scope": "document",
+          "scope_id": "doc-5154473bd161",
+          "unit": "ratio",
+          "value": 0.7935,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "lexical_variety",
+          "evidence": [],
+          "metric_id": "lexical.mtld",
+          "sample_size": 6147,
+          "scope": "document",
+          "scope_id": "doc-5154473bd161",
+          "unit": "tokens/factor",
+          "value": 76.8041,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "lexical_variety",
+          "evidence": [],
+          "metric_id": "lexical.hapax_ratio",
+          "sample_size": 6147,
+          "scope": "document",
+          "scope_id": "doc-5154473bd161",
+          "unit": "ratio",
+          "value": 0.1136,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "repetition",
+          "evidence": [],
+          "metric_id": "repetition.repeated_content_word_types",
+          "sample_size": 2638,
+          "scope": "document",
+          "scope_id": "doc-5154473bd161",
+          "unit": "types",
+          "value": 418,
+          "version": "0.1",
+          "warnings": [
+            "repetition may be rhetorical or thematic; review evidence before editing"
+          ]
+        },
+        {
+          "construct": "repetition",
+          "evidence": [
+            {
+              "end": 53,
+              "excerpt": "y seldom that mere ordinary people like John and myself secure ancestral halls for t",
+              "paragraph_id": "p0003",
+              "scope": "paragraph",
+              "scope_id": "p0003",
+              "start": 49
+            },
+            {
+              "end": 37,
+              "excerpt": "John laughs at me, of course, but one expects that in marriage.",
+              "paragraph_id": "p0007",
+              "scope": "paragraph",
+              "scope_id": "p0007",
+              "start": 34
+            },
+            {
+              "end": 11,
+              "excerpt": "I even said so to John one moonlight evening, but h",
+              "paragraph_id": "p0026",
+              "scope": "paragraph",
+              "scope_id": "p0026",
+              "start": 7
+            },
+            {
+              "end": 175,
+              "excerpt": "nd)—perhaps that is one reason I do not get well faster.",
+              "paragraph_id": "p0009",
+              "scope": "paragraph",
+              "scope_id": "p0009",
+              "start": 172
+            },
+            {
+              "end": 7,
+              "excerpt": "You see, he does not believe I am sick!",
+              "paragraph_id": "p0010",
+              "scope": "paragraph",
+              "scope_id": "p0010",
+              "start": 4
+            },
+            {
+              "end": 104,
+              "excerpt": "iving soul, of course, but this is dead paper and a great relief to my mind)—perhaps ",
+              "paragraph_id": "p0009",
+              "scope": "paragraph",
+              "scope_id": "p0009",
+              "start": 99
+            },
+            {
+              "end": 21,
+              "excerpt": "I don’t like our room a bit. I wanted one downstairs that ope",
+              "paragraph_id": "p0029",
+              "scope": "paragraph",
+              "scope_id": "p0029",
+              "start": 17
+            },
+            {
+              "end": 43,
+              "excerpt": "There is a recurrent spot where the pattern lolls like a broken neck and two bulbou",
+              "paragraph_id": "p0069",
+              "scope": "paragraph",
+              "scope_id": "p0069",
+              "start": 36
+            },
+            {
+              "end": 48,
+              "excerpt": "s very seldom that mere ordinary people like John and myself secure ancestral halls ",
+              "paragraph_id": "p0003",
+              "scope": "paragraph",
+              "scope_id": "p0003",
+              "start": 44
+            },
+            {
+              "end": 56,
+              "excerpt": "eenhouses, too, but they are all broken now.",
+              "paragraph_id": "p0023",
+              "scope": "paragraph",
+              "scope_id": "p0023",
+              "start": 53
+            }
+          ],
+          "metric_id": "repetition.top_content_words",
+          "sample_size": 2638,
+          "scope": "document",
+          "scope_id": "doc-5154473bd161",
+          "unit": "word-count list",
+          "value": [
+            {
+              "count": 43,
+              "word": "john"
+            },
+            {
+              "count": 32,
+              "word": "one"
+            },
+            {
+              "count": 30,
+              "word": "said"
+            },
+            {
+              "count": 24,
+              "word": "get"
+            },
+            {
+              "count": 24,
+              "word": "see"
+            },
+            {
+              "count": 23,
+              "word": "paper"
+            },
+            {
+              "count": 23,
+              "word": "room"
+            },
+            {
+              "count": 22,
+              "word": "pattern"
+            },
+            {
+              "count": 21,
+              "word": "like"
+            },
+            {
+              "count": 21,
+              "word": "now"
+            },
+            {
+              "count": 20,
+              "word": "little"
+            },
+            {
+              "count": 19,
+              "word": "just"
+            },
+            {
+              "count": 16,
+              "word": "good"
+            },
+            {
+              "count": 16,
+              "word": "much"
+            },
+            {
+              "count": 16,
+              "word": "think"
+            },
+            {
+              "count": 15,
+              "word": "go"
+            },
+            {
+              "count": 15,
+              "word": "know"
+            },
+            {
+              "count": 14,
+              "word": "really"
+            },
+            {
+              "count": 14,
+              "word": "thing"
+            },
+            {
+              "count": 14,
+              "word": "well"
+            }
+          ],
+          "version": "0.1",
+          "warnings": [
+            "repetition may be rhetorical or thematic; review evidence before editing"
+          ]
+        },
+        {
+          "construct": "repetition",
+          "evidence": [],
+          "metric_id": "repetition.repeated_ngram_types",
+          "sample_size": 6147,
+          "scope": "document",
+          "scope_id": "doc-5154473bd161",
+          "unit": "ngram types",
+          "value": 622,
+          "version": "0.1",
+          "warnings": [
+            "repetition may be rhetorical or thematic; review evidence before editing"
+          ]
+        },
+        {
+          "construct": "repetition",
+          "evidence": [
+            {
+              "end": 28,
+              "excerpt": "John laughs at me, of course, but one expects that in marriage.",
+              "paragraph_id": "p0007",
+              "scope": "paragraph",
+              "scope_id": "p0007",
+              "start": 19
+            },
+            {
+              "end": 215,
+              "excerpt": "d in a great place on the other side of the room low down. I never saw a worse paper in ",
+              "paragraph_id": "p0035",
+              "scope": "paragraph",
+              "scope_id": "p0035",
+              "start": 207
+            },
+            {
+              "end": 171,
+              "excerpt": "u follow the lame, uncertain curves for a little distance they suddenly commit suicide—p",
+              "paragraph_id": "p0037",
+              "scope": "paragraph",
+              "scope_id": "p0037",
+              "start": 163
+            },
+            {
+              "end": 57,
+              "excerpt": "d so to John one moonlight evening, but he said what I felt was a draught, and shut the",
+              "paragraph_id": "p0026",
+              "scope": "paragraph",
+              "scope_id": "p0026",
+              "start": 50
+            },
+            {
+              "end": 87,
+              "excerpt": " school had used it. It is stripped off—the paper—in great patches all around the head of",
+              "paragraph_id": "p0035",
+              "scope": "paragraph",
+              "scope_id": "p0035",
+              "start": 78
+            },
+            {
+              "end": 7,
+              "excerpt": "John is practical in the extreme. He has no pat",
+              "paragraph_id": "p0008",
+              "scope": "paragraph",
+              "scope_id": "p0008",
+              "start": 0
+            },
+            {
+              "end": 19,
+              "excerpt": "But I don’t want to go there at all. I had a friend who was",
+              "paragraph_id": "p0089",
+              "scope": "paragraph",
+              "scope_id": "p0089",
+              "start": 12
+            },
+            {
+              "end": 16,
+              "excerpt": "But I don’t want to go there at all. I had a friend who ",
+              "paragraph_id": "p0089",
+              "scope": "paragraph",
+              "scope_id": "p0089",
+              "start": 4
+            },
+            {
+              "end": 16,
+              "excerpt": "But I don’t want to go there at all. I had a friend who ",
+              "paragraph_id": "p0089",
+              "scope": "paragraph",
+              "scope_id": "p0089",
+              "start": 6
+            },
+            {
+              "end": 6,
+              "excerpt": "I know a little of the principle of design, an",
+              "paragraph_id": "p0099",
+              "scope": "paragraph",
+              "scope_id": "p0099",
+              "start": 0
+            }
+          ],
+          "metric_id": "repetition.top_ngrams",
+          "sample_size": 6147,
+          "scope": "document",
+          "scope_id": "doc-5154473bd161",
+          "unit": "ngram-count list",
+          "value": [
+            {
+              "count": 12,
+              "n": 2,
+              "ngram": "of course"
+            },
+            {
+              "count": 12,
+              "n": 2,
+              "ngram": "the room"
+            },
+            {
+              "count": 10,
+              "n": 2,
+              "ngram": "a little"
+            },
+            {
+              "count": 10,
+              "n": 2,
+              "ngram": "he said"
+            },
+            {
+              "count": 10,
+              "n": 2,
+              "ngram": "the paper"
+            },
+            {
+              "count": 9,
+              "n": 2,
+              "ngram": "john is"
+            },
+            {
+              "count": 9,
+              "n": 2,
+              "ngram": "want to"
+            },
+            {
+              "count": 8,
+              "n": 3,
+              "ngram": "i don't want"
+            },
+            {
+              "count": 8,
+              "n": 2,
+              "ngram": "don't want"
+            },
+            {
+              "count": 8,
+              "n": 2,
+              "ngram": "i know"
+            }
+          ],
+          "version": "0.1",
+          "warnings": [
+            "repetition may be rhetorical or thematic; review evidence before editing"
+          ]
+        },
+        {
+          "construct": "repetition",
+          "evidence": [],
+          "metric_id": "repetition.local_content_token_ratio",
+          "sample_size": 2638,
+          "scope": "document",
+          "scope_id": "doc-5154473bd161",
+          "unit": "ratio",
+          "value": 0.0656,
+          "version": "0.1",
+          "warnings": [
+            "repetition may be rhetorical or thematic; review evidence before editing"
+          ]
+        },
+        {
+          "construct": "readability",
+          "evidence": [],
+          "metric_id": "readability.flesch_reading_ease",
+          "sample_size": 6147,
+          "scope": "document",
+          "scope_id": "doc-5154473bd161",
+          "unit": "score",
+          "value": 80.4594,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "readability",
+          "evidence": [],
+          "metric_id": "readability.flesch_kincaid_grade",
+          "sample_size": 6147,
+          "scope": "document",
+          "scope_id": "doc-5154473bd161",
+          "unit": "grade",
+          "value": 5.9726,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "readability",
+          "evidence": [],
+          "metric_id": "readability.coleman_liau_index",
+          "sample_size": 6147,
+          "scope": "document",
+          "scope_id": "doc-5154473bd161",
+          "unit": "grade",
+          "value": 5.3791,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "readability",
+          "evidence": [],
+          "metric_id": "readability.automated_readability_index",
+          "sample_size": 6147,
+          "scope": "document",
+          "scope_id": "doc-5154473bd161",
+          "unit": "grade",
+          "value": 4.9529,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "readability",
+          "evidence": [],
+          "metric_id": "readability.smog_index",
+          "sample_size": 388,
+          "scope": "document",
+          "scope_id": "doc-5154473bd161",
+          "unit": "grade",
+          "value": 8.6089,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "syntactic_variety",
+          "evidence": [],
+          "metric_id": "syntax.clause_marker_rate",
+          "sample_size": 6147,
+          "scope": "document",
+          "scope_id": "doc-5154473bd161",
+          "unit": "markers/100 tokens",
+          "value": 12.2173,
+          "version": "0.1",
+          "warnings": [
+            "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+          ]
+        },
+        {
+          "construct": "syntactic_variety",
+          "evidence": [],
+          "metric_id": "syntax.subordinate_marker_rate",
+          "sample_size": 6147,
+          "scope": "document",
+          "scope_id": "doc-5154473bd161",
+          "unit": "markers/100 tokens",
+          "value": 4.0833,
+          "version": "0.1",
+          "warnings": [
+            "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+          ]
+        },
+        {
+          "construct": "syntactic_variety",
+          "evidence": [
+            {
+              "end": 161,
+              "excerpt": "So I take phosphates or phosphites—whichever it is, and tonics, and journeys, and air, and exercise, and am absolutely forbidden to “work” until I am well again.",
+              "paragraph_id": "p0014",
+              "scope": "paragraph",
+              "scope_id": "p0014",
+              "start": 0
+            },
+            {
+              "end": 274,
+              "excerpt": "It was nursery first and then playground and gymnasium, I should judge; for the windows are barred for little children, and there are rings and things in the walls.",
+              "paragraph_id": "p0034",
+              "scope": "paragraph",
+              "scope_id": "p0034",
+              "start": 110
+            },
+            {
+              "end": 225,
+              "excerpt": "It is stripped off—the paper—in great patches all around the head of my bed, about as far as I can reach, and in a great place on the other side of the room low down.",
+              "paragraph_id": "p0035",
+              "scope": "paragraph",
+              "scope_id": "p0035",
+              "start": 59
+            },
+            {
+              "end": 162,
+              "excerpt": "He said that after the wallpaper was changed it would be the heavy bedstead, and then the barred windows, and then that gate at the head of the stairs, and so on.",
+              "paragraph_id": "p0055",
+              "scope": "paragraph",
+              "scope_id": "p0055",
+              "start": 0
+            },
+            {
+              "end": 209,
+              "excerpt": "I suppose when this was used as a playroom they had to take the nursery things out, and no wonder!",
+              "paragraph_id": "p0074",
+              "scope": "paragraph",
+              "scope_id": "p0074",
+              "start": 111
+            }
+          ],
+          "metric_id": "syntax.passive_sentence_ratio",
+          "sample_size": 390,
+          "scope": "document",
+          "scope_id": "doc-5154473bd161",
+          "unit": "ratio",
+          "value": 0.0615,
+          "version": "0.1",
+          "warnings": [
+            "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+          ]
+        },
+        {
+          "construct": "syntactic_variety",
+          "evidence": [],
+          "metric_id": "syntax.sentence_opener_diversity",
+          "sample_size": 390,
+          "scope": "document",
+          "scope_id": "doc-5154473bd161",
+          "unit": "ratio",
+          "value": 0.1744,
+          "version": "0.1",
+          "warnings": [
+            "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+          ]
+        },
+        {
+          "construct": "syntactic_variety",
+          "evidence": [],
+          "metric_id": "syntax.question_sentence_ratio",
+          "sample_size": 390,
+          "scope": "document",
+          "scope_id": "doc-5154473bd161",
+          "unit": "ratio",
+          "value": 0.0333,
+          "version": "0.1",
+          "warnings": [
+            "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+          ]
+        },
+        {
+          "construct": "syntactic_variety",
+          "evidence": [],
+          "metric_id": "syntax.exclamation_sentence_ratio",
+          "sample_size": 390,
+          "scope": "document",
+          "scope_id": "doc-5154473bd161",
+          "unit": "ratio",
+          "value": 0.2231,
+          "version": "0.1",
+          "warnings": [
+            "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+          ]
+        },
+        {
+          "construct": "syntactic_variety",
+          "evidence": [],
+          "metric_id": "syntax.comma_per_sentence",
+          "sample_size": 390,
+          "scope": "document",
+          "scope_id": "doc-5154473bd161",
+          "unit": "commas/sentence",
+          "value": 1.0462,
+          "version": "0.1",
+          "warnings": [
+            "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+          ]
+        },
+        {
+          "construct": "syntactic_variety",
+          "evidence": [],
+          "metric_id": "syntax.adverb_rate",
+          "sample_size": 6147,
+          "scope": "document",
+          "scope_id": "doc-5154473bd161",
+          "unit": "tokens/100 tokens",
+          "value": 1.1388,
+          "version": "0.1",
+          "warnings": [
+            "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "heading": "",
+          "id": "s001",
+          "metrics": [
+            {
+              "construct": "text_length_and_rhythm",
+              "evidence": [],
+              "metric_id": "sentence.count",
+              "sample_size": 390,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "sentences",
+              "value": 390,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "text_length_and_rhythm",
+              "evidence": [],
+              "metric_id": "sentence.length.mean",
+              "sample_size": 390,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "tokens/sentence",
+              "value": 15.7615,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "text_length_and_rhythm",
+              "evidence": [],
+              "metric_id": "sentence.length.median",
+              "sample_size": 390,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "tokens/sentence",
+              "value": 14.0,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "text_length_and_rhythm",
+              "evidence": [],
+              "metric_id": "sentence.length.stdev",
+              "sample_size": 390,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "tokens",
+              "value": 9.4126,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "text_length_and_rhythm",
+              "evidence": [],
+              "metric_id": "sentence.length.percentiles",
+              "sample_size": 390,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "tokens",
+              "value": {
+                "p10": 6.0,
+                "p25": 8.0,
+                "p75": 21.75,
+                "p90": 29.0
+              },
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "text_length_and_rhythm",
+              "evidence": [],
+              "metric_id": "sentence.length.histogram",
+              "sample_size": 390,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "sentences",
+              "value": {
+                "0-5": 34,
+                "11-15": 94,
+                "16-20": 54,
+                "21-25": 43,
+                "26-30": 31,
+                "31-40": 27,
+                "41+": 6,
+                "6-10": 101
+              },
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "text_length_and_rhythm",
+              "evidence": [],
+              "metric_id": "sentence.length.cv",
+              "sample_size": 390,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "ratio",
+              "value": 0.5972,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "paragraph_structure",
+              "evidence": [],
+              "metric_id": "paragraph.count",
+              "sample_size": 269,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "paragraphs",
+              "value": 269,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "paragraph_structure",
+              "evidence": [],
+              "metric_id": "paragraph.sentence_count.mean",
+              "sample_size": 269,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "sentences/paragraph",
+              "value": 1.4498,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "paragraph_structure",
+              "evidence": [],
+              "metric_id": "paragraph.word_count.mean",
+              "sample_size": 269,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "tokens/paragraph",
+              "value": 22.8513,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "paragraph_structure",
+              "evidence": [],
+              "metric_id": "paragraph.dialogue_tagged_ratio",
+              "sample_size": 269,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "ratio",
+              "value": 0.0558,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "paragraph_structure",
+              "evidence": [],
+              "metric_id": "dialogue.character_ratio",
+              "sample_size": 269,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "ratio",
+              "value": 0.0641,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "lexical_variety",
+              "evidence": [],
+              "metric_id": "lexical.token_count",
+              "sample_size": 6147,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "tokens",
+              "value": 6147,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "lexical_variety",
+              "evidence": [],
+              "metric_id": "lexical.type_count",
+              "sample_size": 1228,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "types",
+              "value": 1228,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "lexical_variety",
+              "evidence": [],
+              "metric_id": "lexical.type_token_ratio",
+              "sample_size": 6147,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "ratio",
+              "value": 0.1998,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "lexical_variety",
+              "evidence": [],
+              "metric_id": "lexical.mattr",
+              "sample_size": 6147,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "ratio",
+              "value": 0.7935,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "lexical_variety",
+              "evidence": [],
+              "metric_id": "lexical.mtld",
+              "sample_size": 6147,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "tokens/factor",
+              "value": 76.8041,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "lexical_variety",
+              "evidence": [],
+              "metric_id": "lexical.hapax_ratio",
+              "sample_size": 6147,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "ratio",
+              "value": 0.1136,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "repetition",
+              "evidence": [],
+              "metric_id": "repetition.repeated_content_word_types",
+              "sample_size": 2638,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "types",
+              "value": 418,
+              "version": "0.1",
+              "warnings": [
+                "repetition may be rhetorical or thematic; review evidence before editing"
+              ]
+            },
+            {
+              "construct": "repetition",
+              "evidence": [
+                {
+                  "end": 53,
+                  "excerpt": "y seldom that mere ordinary people like John and myself secure ancestral halls for t",
+                  "paragraph_id": "p0003",
+                  "scope": "paragraph",
+                  "scope_id": "p0003",
+                  "start": 49
+                },
+                {
+                  "end": 37,
+                  "excerpt": "John laughs at me, of course, but one expects that in marriage.",
+                  "paragraph_id": "p0007",
+                  "scope": "paragraph",
+                  "scope_id": "p0007",
+                  "start": 34
+                },
+                {
+                  "end": 11,
+                  "excerpt": "I even said so to John one moonlight evening, but h",
+                  "paragraph_id": "p0026",
+                  "scope": "paragraph",
+                  "scope_id": "p0026",
+                  "start": 7
+                },
+                {
+                  "end": 175,
+                  "excerpt": "nd)—perhaps that is one reason I do not get well faster.",
+                  "paragraph_id": "p0009",
+                  "scope": "paragraph",
+                  "scope_id": "p0009",
+                  "start": 172
+                },
+                {
+                  "end": 7,
+                  "excerpt": "You see, he does not believe I am sick!",
+                  "paragraph_id": "p0010",
+                  "scope": "paragraph",
+                  "scope_id": "p0010",
+                  "start": 4
+                },
+                {
+                  "end": 104,
+                  "excerpt": "iving soul, of course, but this is dead paper and a great relief to my mind)—perhaps ",
+                  "paragraph_id": "p0009",
+                  "scope": "paragraph",
+                  "scope_id": "p0009",
+                  "start": 99
+                },
+                {
+                  "end": 21,
+                  "excerpt": "I don’t like our room a bit. I wanted one downstairs that ope",
+                  "paragraph_id": "p0029",
+                  "scope": "paragraph",
+                  "scope_id": "p0029",
+                  "start": 17
+                },
+                {
+                  "end": 43,
+                  "excerpt": "There is a recurrent spot where the pattern lolls like a broken neck and two bulbou",
+                  "paragraph_id": "p0069",
+                  "scope": "paragraph",
+                  "scope_id": "p0069",
+                  "start": 36
+                },
+                {
+                  "end": 48,
+                  "excerpt": "s very seldom that mere ordinary people like John and myself secure ancestral halls ",
+                  "paragraph_id": "p0003",
+                  "scope": "paragraph",
+                  "scope_id": "p0003",
+                  "start": 44
+                },
+                {
+                  "end": 56,
+                  "excerpt": "eenhouses, too, but they are all broken now.",
+                  "paragraph_id": "p0023",
+                  "scope": "paragraph",
+                  "scope_id": "p0023",
+                  "start": 53
+                }
+              ],
+              "metric_id": "repetition.top_content_words",
+              "sample_size": 2638,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "word-count list",
+              "value": [
+                {
+                  "count": 43,
+                  "word": "john"
+                },
+                {
+                  "count": 32,
+                  "word": "one"
+                },
+                {
+                  "count": 30,
+                  "word": "said"
+                },
+                {
+                  "count": 24,
+                  "word": "get"
+                },
+                {
+                  "count": 24,
+                  "word": "see"
+                },
+                {
+                  "count": 23,
+                  "word": "paper"
+                },
+                {
+                  "count": 23,
+                  "word": "room"
+                },
+                {
+                  "count": 22,
+                  "word": "pattern"
+                },
+                {
+                  "count": 21,
+                  "word": "like"
+                },
+                {
+                  "count": 21,
+                  "word": "now"
+                },
+                {
+                  "count": 20,
+                  "word": "little"
+                },
+                {
+                  "count": 19,
+                  "word": "just"
+                },
+                {
+                  "count": 16,
+                  "word": "good"
+                },
+                {
+                  "count": 16,
+                  "word": "much"
+                },
+                {
+                  "count": 16,
+                  "word": "think"
+                },
+                {
+                  "count": 15,
+                  "word": "go"
+                },
+                {
+                  "count": 15,
+                  "word": "know"
+                },
+                {
+                  "count": 14,
+                  "word": "really"
+                },
+                {
+                  "count": 14,
+                  "word": "thing"
+                },
+                {
+                  "count": 14,
+                  "word": "well"
+                }
+              ],
+              "version": "0.1",
+              "warnings": [
+                "repetition may be rhetorical or thematic; review evidence before editing"
+              ]
+            },
+            {
+              "construct": "repetition",
+              "evidence": [],
+              "metric_id": "repetition.repeated_ngram_types",
+              "sample_size": 6147,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "ngram types",
+              "value": 622,
+              "version": "0.1",
+              "warnings": [
+                "repetition may be rhetorical or thematic; review evidence before editing"
+              ]
+            },
+            {
+              "construct": "repetition",
+              "evidence": [
+                {
+                  "end": 28,
+                  "excerpt": "John laughs at me, of course, but one expects that in marriage.",
+                  "paragraph_id": "p0007",
+                  "scope": "paragraph",
+                  "scope_id": "p0007",
+                  "start": 19
+                },
+                {
+                  "end": 215,
+                  "excerpt": "d in a great place on the other side of the room low down. I never saw a worse paper in ",
+                  "paragraph_id": "p0035",
+                  "scope": "paragraph",
+                  "scope_id": "p0035",
+                  "start": 207
+                },
+                {
+                  "end": 171,
+                  "excerpt": "u follow the lame, uncertain curves for a little distance they suddenly commit suicide—p",
+                  "paragraph_id": "p0037",
+                  "scope": "paragraph",
+                  "scope_id": "p0037",
+                  "start": 163
+                },
+                {
+                  "end": 57,
+                  "excerpt": "d so to John one moonlight evening, but he said what I felt was a draught, and shut the",
+                  "paragraph_id": "p0026",
+                  "scope": "paragraph",
+                  "scope_id": "p0026",
+                  "start": 50
+                },
+                {
+                  "end": 87,
+                  "excerpt": " school had used it. It is stripped off—the paper—in great patches all around the head of",
+                  "paragraph_id": "p0035",
+                  "scope": "paragraph",
+                  "scope_id": "p0035",
+                  "start": 78
+                },
+                {
+                  "end": 7,
+                  "excerpt": "John is practical in the extreme. He has no pat",
+                  "paragraph_id": "p0008",
+                  "scope": "paragraph",
+                  "scope_id": "p0008",
+                  "start": 0
+                },
+                {
+                  "end": 19,
+                  "excerpt": "But I don’t want to go there at all. I had a friend who was",
+                  "paragraph_id": "p0089",
+                  "scope": "paragraph",
+                  "scope_id": "p0089",
+                  "start": 12
+                },
+                {
+                  "end": 16,
+                  "excerpt": "But I don’t want to go there at all. I had a friend who ",
+                  "paragraph_id": "p0089",
+                  "scope": "paragraph",
+                  "scope_id": "p0089",
+                  "start": 4
+                },
+                {
+                  "end": 16,
+                  "excerpt": "But I don’t want to go there at all. I had a friend who ",
+                  "paragraph_id": "p0089",
+                  "scope": "paragraph",
+                  "scope_id": "p0089",
+                  "start": 6
+                },
+                {
+                  "end": 6,
+                  "excerpt": "I know a little of the principle of design, an",
+                  "paragraph_id": "p0099",
+                  "scope": "paragraph",
+                  "scope_id": "p0099",
+                  "start": 0
+                }
+              ],
+              "metric_id": "repetition.top_ngrams",
+              "sample_size": 6147,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "ngram-count list",
+              "value": [
+                {
+                  "count": 12,
+                  "n": 2,
+                  "ngram": "of course"
+                },
+                {
+                  "count": 12,
+                  "n": 2,
+                  "ngram": "the room"
+                },
+                {
+                  "count": 10,
+                  "n": 2,
+                  "ngram": "a little"
+                },
+                {
+                  "count": 10,
+                  "n": 2,
+                  "ngram": "he said"
+                },
+                {
+                  "count": 10,
+                  "n": 2,
+                  "ngram": "the paper"
+                },
+                {
+                  "count": 9,
+                  "n": 2,
+                  "ngram": "john is"
+                },
+                {
+                  "count": 9,
+                  "n": 2,
+                  "ngram": "want to"
+                },
+                {
+                  "count": 8,
+                  "n": 3,
+                  "ngram": "i don't want"
+                },
+                {
+                  "count": 8,
+                  "n": 2,
+                  "ngram": "don't want"
+                },
+                {
+                  "count": 8,
+                  "n": 2,
+                  "ngram": "i know"
+                }
+              ],
+              "version": "0.1",
+              "warnings": [
+                "repetition may be rhetorical or thematic; review evidence before editing"
+              ]
+            },
+            {
+              "construct": "repetition",
+              "evidence": [],
+              "metric_id": "repetition.local_content_token_ratio",
+              "sample_size": 2638,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "ratio",
+              "value": 0.0656,
+              "version": "0.1",
+              "warnings": [
+                "repetition may be rhetorical or thematic; review evidence before editing"
+              ]
+            },
+            {
+              "construct": "readability",
+              "evidence": [],
+              "metric_id": "readability.flesch_reading_ease",
+              "sample_size": 6147,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "score",
+              "value": 80.4594,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "readability",
+              "evidence": [],
+              "metric_id": "readability.flesch_kincaid_grade",
+              "sample_size": 6147,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "grade",
+              "value": 5.9726,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "readability",
+              "evidence": [],
+              "metric_id": "readability.coleman_liau_index",
+              "sample_size": 6147,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "grade",
+              "value": 5.3791,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "readability",
+              "evidence": [],
+              "metric_id": "readability.automated_readability_index",
+              "sample_size": 6147,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "grade",
+              "value": 4.9529,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "readability",
+              "evidence": [],
+              "metric_id": "readability.smog_index",
+              "sample_size": 388,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "grade",
+              "value": 8.6089,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "syntactic_variety",
+              "evidence": [],
+              "metric_id": "syntax.clause_marker_rate",
+              "sample_size": 6147,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "markers/100 tokens",
+              "value": 12.2173,
+              "version": "0.1",
+              "warnings": [
+                "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+              ]
+            },
+            {
+              "construct": "syntactic_variety",
+              "evidence": [],
+              "metric_id": "syntax.subordinate_marker_rate",
+              "sample_size": 6147,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "markers/100 tokens",
+              "value": 4.0833,
+              "version": "0.1",
+              "warnings": [
+                "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+              ]
+            },
+            {
+              "construct": "syntactic_variety",
+              "evidence": [
+                {
+                  "end": 161,
+                  "excerpt": "So I take phosphates or phosphites—whichever it is, and tonics, and journeys, and air, and exercise, and am absolutely forbidden to “work” until I am well again.",
+                  "paragraph_id": "p0014",
+                  "scope": "paragraph",
+                  "scope_id": "p0014",
+                  "start": 0
+                },
+                {
+                  "end": 274,
+                  "excerpt": "It was nursery first and then playground and gymnasium, I should judge; for the windows are barred for little children, and there are rings and things in the walls.",
+                  "paragraph_id": "p0034",
+                  "scope": "paragraph",
+                  "scope_id": "p0034",
+                  "start": 110
+                },
+                {
+                  "end": 225,
+                  "excerpt": "It is stripped off—the paper—in great patches all around the head of my bed, about as far as I can reach, and in a great place on the other side of the room low down.",
+                  "paragraph_id": "p0035",
+                  "scope": "paragraph",
+                  "scope_id": "p0035",
+                  "start": 59
+                },
+                {
+                  "end": 162,
+                  "excerpt": "He said that after the wallpaper was changed it would be the heavy bedstead, and then the barred windows, and then that gate at the head of the stairs, and so on.",
+                  "paragraph_id": "p0055",
+                  "scope": "paragraph",
+                  "scope_id": "p0055",
+                  "start": 0
+                },
+                {
+                  "end": 209,
+                  "excerpt": "I suppose when this was used as a playroom they had to take the nursery things out, and no wonder!",
+                  "paragraph_id": "p0074",
+                  "scope": "paragraph",
+                  "scope_id": "p0074",
+                  "start": 111
+                }
+              ],
+              "metric_id": "syntax.passive_sentence_ratio",
+              "sample_size": 390,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "ratio",
+              "value": 0.0615,
+              "version": "0.1",
+              "warnings": [
+                "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+              ]
+            },
+            {
+              "construct": "syntactic_variety",
+              "evidence": [],
+              "metric_id": "syntax.sentence_opener_diversity",
+              "sample_size": 390,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "ratio",
+              "value": 0.1744,
+              "version": "0.1",
+              "warnings": [
+                "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+              ]
+            },
+            {
+              "construct": "syntactic_variety",
+              "evidence": [],
+              "metric_id": "syntax.question_sentence_ratio",
+              "sample_size": 390,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "ratio",
+              "value": 0.0333,
+              "version": "0.1",
+              "warnings": [
+                "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+              ]
+            },
+            {
+              "construct": "syntactic_variety",
+              "evidence": [],
+              "metric_id": "syntax.exclamation_sentence_ratio",
+              "sample_size": 390,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "ratio",
+              "value": 0.2231,
+              "version": "0.1",
+              "warnings": [
+                "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+              ]
+            },
+            {
+              "construct": "syntactic_variety",
+              "evidence": [],
+              "metric_id": "syntax.comma_per_sentence",
+              "sample_size": 390,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "commas/sentence",
+              "value": 1.0462,
+              "version": "0.1",
+              "warnings": [
+                "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+              ]
+            },
+            {
+              "construct": "syntactic_variety",
+              "evidence": [],
+              "metric_id": "syntax.adverb_rate",
+              "sample_size": 6147,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "tokens/100 tokens",
+              "value": 1.1388,
+              "version": "0.1",
+              "warnings": [
+                "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+              ]
+            }
+          ],
+          "order": 1,
+          "paragraph_count": 269,
+          "paragraphs": []
+        }
+      ]
+    }
+  ],
+  "manifest": {
+    "config": {
+      "analysis": {
+        "enabled_analyzers": [
+          "sentence",
+          "paragraph",
+          "lexical",
+          "repetition",
+          "readability",
+          "syntax"
+        ],
+        "excluded_metrics": []
+      },
+      "compare": {
+        "absolute_tolerance": 0.0,
+        "protected_metrics": [],
+        "relative_tolerance": 0.05
+      },
+      "lexical": {
+        "mattr_window": 50,
+        "mtld_threshold": 0.72,
+        "top_content_words": 20
+      },
+      "project": {
+        "language": "en",
+        "name": "eco-example",
+        "title": "The Lantern"
+      },
+      "readability": {
+        "formulas": [
+          "flesch_reading_ease",
+          "flesch_kincaid_grade",
+          "coleman_liau_index",
+          "automated_readability_index",
+          "smog_index"
+        ],
+        "min_words": 30
+      },
+      "repetition": {
+        "max_examples": 10,
+        "ngram_max": 3,
+        "ngram_min": 2,
+        "ngram_min_count": 2,
+        "window_tokens": 30
+      },
+      "report": {
+        "include_paragraph_results": false,
+        "include_section_results": true
+      },
+      "segmentation": {
+        "sentence_splitter": "rule_based",
+        "split_chapters": true
+      }
+    },
+    "config_hash": "1c4699c93b308905727effbfdc11648acb5b26b5285ab26fa3ecc3bdb9f0d67e",
+    "dependency_versions": {
+      "eco": "0.1.0",
+      "implementation": "CPython",
+      "python": "3.14.10",
+      "runtime_dependencies": "standard library only"
+    },
+    "eco_version": "0.1.0",
+    "enabled_analyzers": [
+      "sentence",
+      "paragraph",
+      "lexical",
+      "repetition",
+      "readability",
+      "syntax"
+    ],
+    "excluded_metrics": [],
+    "input_hash": "790e2f4d168a550cf934c8f4c3841f7cdbf770809ad83b72a2f370f0bf757862",
+    "inputs": [
+      {
+        "bytes": 52571,
+        "document_id": null,
+        "path": "1952.txt",
+        "sha256": "20c7788eeae2fe3a0efd51a1f08b6723366a4be0778d65db219149a3522651d4"
+      }
+    ],
+    "language": "en",
+    "resources": {
+      "pos_tagger": "not enabled (conservative syntax heuristics in v0.1)",
+      "readability_syllables": "heuristic English counter",
+      "sentence_splitter": "rule_based"
+    },
+    "schema_version": "0.1",
+    "timestamp": "2026-12-17T21:21:24Z"
+  },
+  "schema_version": "0.1",
+  "warnings": []
+}

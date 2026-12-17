@@ -1,0 +1,1749 @@
+{
+  "documents": [
+    {
+      "document": {
+        "author": "Herman Melville",
+        "edition": null,
+        "id": "doc-5454617e38fe",
+        "language": "en",
+        "license": "Public-domain text via Project Gutenberg; verify local jurisdiction and terms before redistribution.",
+        "metadata": {
+          "author": "Herman Melville",
+          "credits": "Stephan J. Macaluso",
+          "encoding": "utf-8",
+          "gutenberg_id": "2694",
+          "gutenberg_language": "English",
+          "license": "Public-domain text via Project Gutenberg; verify local jurisdiction and terms before redistribution.",
+          "provenance": "Project Gutenberg eBook #2694",
+          "release_date": "July 1, 2001 [eBook #2694]",
+          "source_format": "gutenberg",
+          "title": "I and My Chimney"
+        },
+        "paragraph_count": 167,
+        "provenance": "Project Gutenberg eBook #2694",
+        "section_count": 1,
+        "source": "2694.txt",
+        "title": "I and My Chimney",
+        "token_count": 11425
+      },
+      "metrics": [
+        {
+          "construct": "text_length_and_rhythm",
+          "evidence": [],
+          "metric_id": "sentence.count",
+          "sample_size": 498,
+          "scope": "document",
+          "scope_id": "doc-5454617e38fe",
+          "unit": "sentences",
+          "value": 498,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "text_length_and_rhythm",
+          "evidence": [],
+          "metric_id": "sentence.length.mean",
+          "sample_size": 498,
+          "scope": "document",
+          "scope_id": "doc-5454617e38fe",
+          "unit": "tokens/sentence",
+          "value": 22.9418,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "text_length_and_rhythm",
+          "evidence": [],
+          "metric_id": "sentence.length.median",
+          "sample_size": 498,
+          "scope": "document",
+          "scope_id": "doc-5454617e38fe",
+          "unit": "tokens/sentence",
+          "value": 17.0,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "text_length_and_rhythm",
+          "evidence": [],
+          "metric_id": "sentence.length.stdev",
+          "sample_size": 498,
+          "scope": "document",
+          "scope_id": "doc-5454617e38fe",
+          "unit": "tokens",
+          "value": 21.592,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "text_length_and_rhythm",
+          "evidence": [],
+          "metric_id": "sentence.length.percentiles",
+          "sample_size": 498,
+          "scope": "document",
+          "scope_id": "doc-5454617e38fe",
+          "unit": "tokens",
+          "value": {
+            "p10": 6.0,
+            "p25": 10.0,
+            "p75": 29.0,
+            "p90": 45.3
+          },
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "text_length_and_rhythm",
+          "evidence": [],
+          "metric_id": "sentence.length.histogram",
+          "sample_size": 498,
+          "scope": "document",
+          "scope_id": "doc-5454617e38fe",
+          "unit": "sentences",
+          "value": {
+            "0-5": 42,
+            "11-15": 87,
+            "16-20": 73,
+            "21-25": 54,
+            "26-30": 30,
+            "31-40": 56,
+            "41+": 65,
+            "6-10": 91
+          },
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "text_length_and_rhythm",
+          "evidence": [],
+          "metric_id": "sentence.length.cv",
+          "sample_size": 498,
+          "scope": "document",
+          "scope_id": "doc-5454617e38fe",
+          "unit": "ratio",
+          "value": 0.9412,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "paragraph_structure",
+          "evidence": [],
+          "metric_id": "paragraph.count",
+          "sample_size": 167,
+          "scope": "document",
+          "scope_id": "doc-5454617e38fe",
+          "unit": "paragraphs",
+          "value": 167,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "paragraph_structure",
+          "evidence": [],
+          "metric_id": "paragraph.sentence_count.mean",
+          "sample_size": 167,
+          "scope": "document",
+          "scope_id": "doc-5454617e38fe",
+          "unit": "sentences/paragraph",
+          "value": 2.982,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "paragraph_structure",
+          "evidence": [],
+          "metric_id": "paragraph.word_count.mean",
+          "sample_size": 167,
+          "scope": "document",
+          "scope_id": "doc-5454617e38fe",
+          "unit": "tokens/paragraph",
+          "value": 68.4132,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "paragraph_structure",
+          "evidence": [],
+          "metric_id": "paragraph.dialogue_tagged_ratio",
+          "sample_size": 167,
+          "scope": "document",
+          "scope_id": "doc-5454617e38fe",
+          "unit": "ratio",
+          "value": 0.4072,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "paragraph_structure",
+          "evidence": [],
+          "metric_id": "dialogue.character_ratio",
+          "sample_size": 167,
+          "scope": "document",
+          "scope_id": "doc-5454617e38fe",
+          "unit": "ratio",
+          "value": 0.1417,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "lexical_variety",
+          "evidence": [],
+          "metric_id": "lexical.token_count",
+          "sample_size": 11425,
+          "scope": "document",
+          "scope_id": "doc-5454617e38fe",
+          "unit": "tokens",
+          "value": 11425,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "lexical_variety",
+          "evidence": [],
+          "metric_id": "lexical.type_count",
+          "sample_size": 2718,
+          "scope": "document",
+          "scope_id": "doc-5454617e38fe",
+          "unit": "types",
+          "value": 2718,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "lexical_variety",
+          "evidence": [],
+          "metric_id": "lexical.type_token_ratio",
+          "sample_size": 11425,
+          "scope": "document",
+          "scope_id": "doc-5454617e38fe",
+          "unit": "ratio",
+          "value": 0.2379,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "lexical_variety",
+          "evidence": [],
+          "metric_id": "lexical.mattr",
+          "sample_size": 11425,
+          "scope": "document",
+          "scope_id": "doc-5454617e38fe",
+          "unit": "ratio",
+          "value": 0.8137,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "lexical_variety",
+          "evidence": [],
+          "metric_id": "lexical.mtld",
+          "sample_size": 11425,
+          "scope": "document",
+          "scope_id": "doc-5454617e38fe",
+          "unit": "tokens/factor",
+          "value": 93.7783,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "lexical_variety",
+          "evidence": [],
+          "metric_id": "lexical.hapax_ratio",
+          "sample_size": 11425,
+          "scope": "document",
+          "scope_id": "doc-5454617e38fe",
+          "unit": "ratio",
+          "value": 0.1551,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "repetition",
+          "evidence": [],
+          "metric_id": "repetition.repeated_content_word_types",
+          "sample_size": 5510,
+          "scope": "document",
+          "scope_id": "doc-5454617e38fe",
+          "unit": "types",
+          "value": 825,
+          "version": "0.1",
+          "warnings": [
+            "repetition may be rhetorical or thematic; review evidence before editing"
+          ]
+        },
+        {
+          "construct": "repetition",
+          "evidence": [
+            {
+              "end": 16,
+              "excerpt": "I and My Chimney",
+              "paragraph_id": "p0001",
+              "scope": "paragraph",
+              "scope_id": "p0001",
+              "start": 9
+            },
+            {
+              "end": 37,
+              "excerpt": "I and my chimney, two grey-headed old smokers, reside in the country. We are,",
+              "paragraph_id": "p0003",
+              "scope": "paragraph",
+              "scope_id": "p0003",
+              "start": 34
+            },
+            {
+              "end": 15,
+              "excerpt": "In vain my wife—with what probable ulterior intent will",
+              "paragraph_id": "p0021",
+              "scope": "paragraph",
+              "scope_id": "p0021",
+              "start": 11
+            },
+            {
+              "end": 392,
+              "excerpt": " my farming neighbors call a forehanded one. Indeed, those rumors about my behindha",
+              "paragraph_id": "p0007",
+              "scope": "paragraph",
+              "scope_id": "p0007",
+              "start": 389
+            },
+            {
+              "end": 319,
+              "excerpt": "ter-mason—a rough sort of architect—one Mr. Scribe, was summoned to a conference. ",
+              "paragraph_id": "p0054",
+              "scope": "paragraph",
+              "scope_id": "p0054",
+              "start": 317
+            },
+            {
+              "end": 330,
+              "excerpt": " then the former, not to be looked down upon that way, immediately sends for his arc",
+              "paragraph_id": "p0012",
+              "scope": "paragraph",
+              "scope_id": "p0012",
+              "start": 326
+            },
+            {
+              "end": 112,
+              "excerpt": " not more of the landscape, than of the house; all the rest of which house, in each a",
+              "paragraph_id": "p0008",
+              "scope": "paragraph",
+              "scope_id": "p0008",
+              "start": 107
+            },
+            {
+              "end": 288,
+              "excerpt": "re the chimney joined the roof. “Wife,” said I, “far better that my house should bur",
+              "paragraph_id": "p0021",
+              "scope": "paragraph",
+              "scope_id": "p0021",
+              "start": 284
+            },
+            {
+              "end": 327,
+              "excerpt": "mason—a rough sort of architect—one Mr. Scribe, was summoned to a conference. I formal",
+              "paragraph_id": "p0054",
+              "scope": "paragraph",
+              "scope_id": "p0054",
+              "start": 321
+            },
+            {
+              "end": 256,
+              "excerpt": "her, the way in which I and my pipe, in secret, conspired together, as it were, agains",
+              "paragraph_id": "p0084",
+              "scope": "paragraph",
+              "scope_id": "p0084",
+              "start": 250
+            }
+          ],
+          "metric_id": "repetition.top_content_words",
+          "sample_size": 5510,
+          "scope": "document",
+          "scope_id": "doc-5454617e38fe",
+          "unit": "word-count list",
+          "value": [
+            {
+              "count": 153,
+              "word": "chimney"
+            },
+            {
+              "count": 68,
+              "word": "old"
+            },
+            {
+              "count": 64,
+              "word": "wife"
+            },
+            {
+              "count": 51,
+              "word": "one"
+            },
+            {
+              "count": 35,
+              "word": "mr"
+            },
+            {
+              "count": 35,
+              "word": "upon"
+            },
+            {
+              "count": 34,
+              "word": "house"
+            },
+            {
+              "count": 33,
+              "word": "said"
+            },
+            {
+              "count": 33,
+              "word": "scribe"
+            },
+            {
+              "count": 33,
+              "word": "secret"
+            },
+            {
+              "count": 30,
+              "word": "will"
+            },
+            {
+              "count": 29,
+              "word": "like"
+            },
+            {
+              "count": 26,
+              "word": "sir"
+            },
+            {
+              "count": 25,
+              "word": "closet"
+            },
+            {
+              "count": 24,
+              "word": "now"
+            },
+            {
+              "count": 24,
+              "word": "say"
+            },
+            {
+              "count": 24,
+              "word": "way"
+            },
+            {
+              "count": 23,
+              "word": "feet"
+            },
+            {
+              "count": 23,
+              "word": "little"
+            },
+            {
+              "count": 19,
+              "word": "must"
+            }
+          ],
+          "version": "0.1",
+          "warnings": [
+            "repetition may be rhetorical or thematic; review evidence before editing"
+          ]
+        },
+        {
+          "construct": "repetition",
+          "evidence": [],
+          "metric_id": "repetition.repeated_ngram_types",
+          "sample_size": 11425,
+          "scope": "document",
+          "scope_id": "doc-5454617e38fe",
+          "unit": "ngram types",
+          "value": 846,
+          "version": "0.1",
+          "warnings": [
+            "repetition may be rhetorical or thematic; review evidence before editing"
+          ]
+        },
+        {
+          "construct": "repetition",
+          "evidence": [
+            {
+              "end": 16,
+              "excerpt": "I and My Chimney",
+              "paragraph_id": "p0001",
+              "scope": "paragraph",
+              "scope_id": "p0001",
+              "start": 6
+            },
+            {
+              "end": 95,
+              "excerpt": "but the more sets forth the solidity of the chimney, which is of brick. And as the great wr",
+              "paragraph_id": "p0017",
+              "scope": "paragraph",
+              "scope_id": "p0017",
+              "start": 84
+            },
+            {
+              "end": 15,
+              "excerpt": "In vain my wife—with what probable ulterior intent will",
+              "paragraph_id": "p0021",
+              "scope": "paragraph",
+              "scope_id": "p0021",
+              "start": 8
+            },
+            {
+              "end": 327,
+              "excerpt": "ter-mason—a rough sort of architect—one Mr. Scribe, was summoned to a conference. I formal",
+              "paragraph_id": "p0054",
+              "scope": "paragraph",
+              "scope_id": "p0054",
+              "start": 317
+            },
+            {
+              "end": 355,
+              "excerpt": "ith itself, in darkness. But probably a secret closet would not have been contrived except fo",
+              "paragraph_id": "p0097",
+              "scope": "paragraph",
+              "scope_id": "p0097",
+              "start": 342
+            },
+            {
+              "end": 16,
+              "excerpt": "I and My Chimney",
+              "paragraph_id": "p0001",
+              "scope": "paragraph",
+              "scope_id": "p0001",
+              "start": 2
+            },
+            {
+              "end": 290,
+              "excerpt": "re the chimney joined the roof. “Wife,” said I, “far better that my house should burn ",
+              "paragraph_id": "p0021",
+              "scope": "paragraph",
+              "scope_id": "p0021",
+              "start": 284
+            },
+            {
+              "end": 112,
+              "excerpt": "ect, not more of the landscape, than of the house; all the rest of which house, in each a",
+              "paragraph_id": "p0008",
+              "scope": "paragraph",
+              "scope_id": "p0008",
+              "start": 103
+            },
+            {
+              "end": 505,
+              "excerpt": " proper fraternal feeling. Has it not a sort of sulky appearance? But very probably thi",
+              "paragraph_id": "p0010",
+              "scope": "paragraph",
+              "scope_id": "p0010",
+              "start": 498
+            },
+            {
+              "end": 171,
+              "excerpt": "eaking, wherein I take precedence of my chimney, is hardly borne out by the facts; in every",
+              "paragraph_id": "p0004",
+              "scope": "paragraph",
+              "scope_id": "p0004",
+              "start": 160
+            }
+          ],
+          "metric_id": "repetition.top_ngrams",
+          "sample_size": 11425,
+          "scope": "document",
+          "scope_id": "doc-5454617e38fe",
+          "unit": "ngram-count list",
+          "value": [
+            {
+              "count": 59,
+              "n": 2,
+              "ngram": "my chimney"
+            },
+            {
+              "count": 52,
+              "n": 2,
+              "ngram": "the chimney"
+            },
+            {
+              "count": 36,
+              "n": 2,
+              "ngram": "my wife"
+            },
+            {
+              "count": 32,
+              "n": 2,
+              "ngram": "mr scribe"
+            },
+            {
+              "count": 22,
+              "n": 2,
+              "ngram": "secret closet"
+            },
+            {
+              "count": 21,
+              "n": 3,
+              "ngram": "and my chimney"
+            },
+            {
+              "count": 20,
+              "n": 2,
+              "ngram": "said i"
+            },
+            {
+              "count": 18,
+              "n": 2,
+              "ngram": "the house"
+            },
+            {
+              "count": 16,
+              "n": 2,
+              "ngram": "sort of"
+            },
+            {
+              "count": 14,
+              "n": 2,
+              "ngram": "chimney is"
+            }
+          ],
+          "version": "0.1",
+          "warnings": [
+            "repetition may be rhetorical or thematic; review evidence before editing"
+          ]
+        },
+        {
+          "construct": "repetition",
+          "evidence": [],
+          "metric_id": "repetition.local_content_token_ratio",
+          "sample_size": 5510,
+          "scope": "document",
+          "scope_id": "doc-5454617e38fe",
+          "unit": "ratio",
+          "value": 0.0726,
+          "version": "0.1",
+          "warnings": [
+            "repetition may be rhetorical or thematic; review evidence before editing"
+          ]
+        },
+        {
+          "construct": "readability",
+          "evidence": [],
+          "metric_id": "readability.flesch_reading_ease",
+          "sample_size": 11424,
+          "scope": "document",
+          "scope_id": "doc-5454617e38fe",
+          "unit": "score",
+          "value": 59.8975,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "readability",
+          "evidence": [],
+          "metric_id": "readability.flesch_kincaid_grade",
+          "sample_size": 11424,
+          "scope": "document",
+          "scope_id": "doc-5454617e38fe",
+          "unit": "grade",
+          "value": 10.7444,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "readability",
+          "evidence": [],
+          "metric_id": "readability.coleman_liau_index",
+          "sample_size": 11424,
+          "scope": "document",
+          "scope_id": "doc-5454617e38fe",
+          "unit": "grade",
+          "value": 8.8207,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "readability",
+          "evidence": [],
+          "metric_id": "readability.automated_readability_index",
+          "sample_size": 11424,
+          "scope": "document",
+          "scope_id": "doc-5454617e38fe",
+          "unit": "grade",
+          "value": 11.0534,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "readability",
+          "evidence": [],
+          "metric_id": "readability.smog_index",
+          "sample_size": 486,
+          "scope": "document",
+          "scope_id": "doc-5454617e38fe",
+          "unit": "grade",
+          "value": 12.3494,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "syntactic_variety",
+          "evidence": [],
+          "metric_id": "syntax.clause_marker_rate",
+          "sample_size": 11425,
+          "scope": "document",
+          "scope_id": "doc-5454617e38fe",
+          "unit": "markers/100 tokens",
+          "value": 9.6543,
+          "version": "0.1",
+          "warnings": [
+            "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+          ]
+        },
+        {
+          "construct": "syntactic_variety",
+          "evidence": [],
+          "metric_id": "syntax.subordinate_marker_rate",
+          "sample_size": 11425,
+          "scope": "document",
+          "scope_id": "doc-5454617e38fe",
+          "unit": "markers/100 tokens",
+          "value": 4.105,
+          "version": "0.1",
+          "warnings": [
+            "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+          ]
+        },
+        {
+          "construct": "syntactic_variety",
+          "evidence": [
+            {
+              "end": 162,
+              "excerpt": "At least such an arrangement is deemed desirable.",
+              "paragraph_id": "p0011",
+              "scope": "paragraph",
+              "scope_id": "p0011",
+              "start": 113
+            },
+            {
+              "end": 607,
+              "excerpt": "But still more, all these separate flues, instead of having independent masonry establishments of their own, or instead of being grouped together in one federal stock in the middl…",
+              "paragraph_id": "p0011",
+              "scope": "paragraph",
+              "scope_id": "p0011",
+              "start": 204
+            },
+            {
+              "end": 108,
+              "excerpt": "But nowadays it is different; and furthermore, what originated in a necessity has been mounted into a vaunt.",
+              "paragraph_id": "p0012",
+              "scope": "paragraph",
+              "scope_id": "p0012",
+              "start": 0
+            },
+            {
+              "end": 441,
+              "excerpt": "If one gentleman builds his house four stories high, and another gentleman comes next door and builds five stories high, then the former, not to be looked down upon that way, imme…",
+              "paragraph_id": "p0012",
+              "scope": "paragraph",
+              "scope_id": "p0012",
+              "start": 166
+            },
+            {
+              "end": 2158,
+              "excerpt": "The stranger who is buried here, what liberal-hearted landed proprietor among us grudges him his six feet of rocky pasture?",
+              "paragraph_id": "p0014",
+              "scope": "paragraph",
+              "scope_id": "p0014",
+              "start": 2035
+            }
+          ],
+          "metric_id": "syntax.passive_sentence_ratio",
+          "sample_size": 498,
+          "scope": "document",
+          "scope_id": "doc-5454617e38fe",
+          "unit": "ratio",
+          "value": 0.1104,
+          "version": "0.1",
+          "warnings": [
+            "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+          ]
+        },
+        {
+          "construct": "syntactic_variety",
+          "evidence": [],
+          "metric_id": "syntax.sentence_opener_diversity",
+          "sample_size": 498,
+          "scope": "document",
+          "scope_id": "doc-5454617e38fe",
+          "unit": "ratio",
+          "value": 0.3193,
+          "version": "0.1",
+          "warnings": [
+            "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+          ]
+        },
+        {
+          "construct": "syntactic_variety",
+          "evidence": [],
+          "metric_id": "syntax.question_sentence_ratio",
+          "sample_size": 498,
+          "scope": "document",
+          "scope_id": "doc-5454617e38fe",
+          "unit": "ratio",
+          "value": 0.1104,
+          "version": "0.1",
+          "warnings": [
+            "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+          ]
+        },
+        {
+          "construct": "syntactic_variety",
+          "evidence": [],
+          "metric_id": "syntax.exclamation_sentence_ratio",
+          "sample_size": 498,
+          "scope": "document",
+          "scope_id": "doc-5454617e38fe",
+          "unit": "ratio",
+          "value": 0.0361,
+          "version": "0.1",
+          "warnings": [
+            "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+          ]
+        },
+        {
+          "construct": "syntactic_variety",
+          "evidence": [],
+          "metric_id": "syntax.comma_per_sentence",
+          "sample_size": 498,
+          "scope": "document",
+          "scope_id": "doc-5454617e38fe",
+          "unit": "commas/sentence",
+          "value": 2.7048,
+          "version": "0.1",
+          "warnings": [
+            "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+          ]
+        },
+        {
+          "construct": "syntactic_variety",
+          "evidence": [],
+          "metric_id": "syntax.adverb_rate",
+          "sample_size": 11425,
+          "scope": "document",
+          "scope_id": "doc-5454617e38fe",
+          "unit": "tokens/100 tokens",
+          "value": 1.3829,
+          "version": "0.1",
+          "warnings": [
+            "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "heading": "",
+          "id": "s001",
+          "metrics": [
+            {
+              "construct": "text_length_and_rhythm",
+              "evidence": [],
+              "metric_id": "sentence.count",
+              "sample_size": 498,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "sentences",
+              "value": 498,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "text_length_and_rhythm",
+              "evidence": [],
+              "metric_id": "sentence.length.mean",
+              "sample_size": 498,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "tokens/sentence",
+              "value": 22.9418,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "text_length_and_rhythm",
+              "evidence": [],
+              "metric_id": "sentence.length.median",
+              "sample_size": 498,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "tokens/sentence",
+              "value": 17.0,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "text_length_and_rhythm",
+              "evidence": [],
+              "metric_id": "sentence.length.stdev",
+              "sample_size": 498,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "tokens",
+              "value": 21.592,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "text_length_and_rhythm",
+              "evidence": [],
+              "metric_id": "sentence.length.percentiles",
+              "sample_size": 498,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "tokens",
+              "value": {
+                "p10": 6.0,
+                "p25": 10.0,
+                "p75": 29.0,
+                "p90": 45.3
+              },
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "text_length_and_rhythm",
+              "evidence": [],
+              "metric_id": "sentence.length.histogram",
+              "sample_size": 498,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "sentences",
+              "value": {
+                "0-5": 42,
+                "11-15": 87,
+                "16-20": 73,
+                "21-25": 54,
+                "26-30": 30,
+                "31-40": 56,
+                "41+": 65,
+                "6-10": 91
+              },
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "text_length_and_rhythm",
+              "evidence": [],
+              "metric_id": "sentence.length.cv",
+              "sample_size": 498,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "ratio",
+              "value": 0.9412,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "paragraph_structure",
+              "evidence": [],
+              "metric_id": "paragraph.count",
+              "sample_size": 167,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "paragraphs",
+              "value": 167,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "paragraph_structure",
+              "evidence": [],
+              "metric_id": "paragraph.sentence_count.mean",
+              "sample_size": 167,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "sentences/paragraph",
+              "value": 2.982,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "paragraph_structure",
+              "evidence": [],
+              "metric_id": "paragraph.word_count.mean",
+              "sample_size": 167,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "tokens/paragraph",
+              "value": 68.4132,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "paragraph_structure",
+              "evidence": [],
+              "metric_id": "paragraph.dialogue_tagged_ratio",
+              "sample_size": 167,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "ratio",
+              "value": 0.4072,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "paragraph_structure",
+              "evidence": [],
+              "metric_id": "dialogue.character_ratio",
+              "sample_size": 167,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "ratio",
+              "value": 0.1417,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "lexical_variety",
+              "evidence": [],
+              "metric_id": "lexical.token_count",
+              "sample_size": 11425,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "tokens",
+              "value": 11425,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "lexical_variety",
+              "evidence": [],
+              "metric_id": "lexical.type_count",
+              "sample_size": 2718,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "types",
+              "value": 2718,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "lexical_variety",
+              "evidence": [],
+              "metric_id": "lexical.type_token_ratio",
+              "sample_size": 11425,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "ratio",
+              "value": 0.2379,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "lexical_variety",
+              "evidence": [],
+              "metric_id": "lexical.mattr",
+              "sample_size": 11425,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "ratio",
+              "value": 0.8137,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "lexical_variety",
+              "evidence": [],
+              "metric_id": "lexical.mtld",
+              "sample_size": 11425,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "tokens/factor",
+              "value": 93.7783,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "lexical_variety",
+              "evidence": [],
+              "metric_id": "lexical.hapax_ratio",
+              "sample_size": 11425,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "ratio",
+              "value": 0.1551,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "repetition",
+              "evidence": [],
+              "metric_id": "repetition.repeated_content_word_types",
+              "sample_size": 5510,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "types",
+              "value": 825,
+              "version": "0.1",
+              "warnings": [
+                "repetition may be rhetorical or thematic; review evidence before editing"
+              ]
+            },
+            {
+              "construct": "repetition",
+              "evidence": [
+                {
+                  "end": 16,
+                  "excerpt": "I and My Chimney",
+                  "paragraph_id": "p0001",
+                  "scope": "paragraph",
+                  "scope_id": "p0001",
+                  "start": 9
+                },
+                {
+                  "end": 37,
+                  "excerpt": "I and my chimney, two grey-headed old smokers, reside in the country. We are,",
+                  "paragraph_id": "p0003",
+                  "scope": "paragraph",
+                  "scope_id": "p0003",
+                  "start": 34
+                },
+                {
+                  "end": 15,
+                  "excerpt": "In vain my wife—with what probable ulterior intent will",
+                  "paragraph_id": "p0021",
+                  "scope": "paragraph",
+                  "scope_id": "p0021",
+                  "start": 11
+                },
+                {
+                  "end": 392,
+                  "excerpt": " my farming neighbors call a forehanded one. Indeed, those rumors about my behindha",
+                  "paragraph_id": "p0007",
+                  "scope": "paragraph",
+                  "scope_id": "p0007",
+                  "start": 389
+                },
+                {
+                  "end": 319,
+                  "excerpt": "ter-mason—a rough sort of architect—one Mr. Scribe, was summoned to a conference. ",
+                  "paragraph_id": "p0054",
+                  "scope": "paragraph",
+                  "scope_id": "p0054",
+                  "start": 317
+                },
+                {
+                  "end": 330,
+                  "excerpt": " then the former, not to be looked down upon that way, immediately sends for his arc",
+                  "paragraph_id": "p0012",
+                  "scope": "paragraph",
+                  "scope_id": "p0012",
+                  "start": 326
+                },
+                {
+                  "end": 112,
+                  "excerpt": " not more of the landscape, than of the house; all the rest of which house, in each a",
+                  "paragraph_id": "p0008",
+                  "scope": "paragraph",
+                  "scope_id": "p0008",
+                  "start": 107
+                },
+                {
+                  "end": 288,
+                  "excerpt": "re the chimney joined the roof. “Wife,” said I, “far better that my house should bur",
+                  "paragraph_id": "p0021",
+                  "scope": "paragraph",
+                  "scope_id": "p0021",
+                  "start": 284
+                },
+                {
+                  "end": 327,
+                  "excerpt": "mason—a rough sort of architect—one Mr. Scribe, was summoned to a conference. I formal",
+                  "paragraph_id": "p0054",
+                  "scope": "paragraph",
+                  "scope_id": "p0054",
+                  "start": 321
+                },
+                {
+                  "end": 256,
+                  "excerpt": "her, the way in which I and my pipe, in secret, conspired together, as it were, agains",
+                  "paragraph_id": "p0084",
+                  "scope": "paragraph",
+                  "scope_id": "p0084",
+                  "start": 250
+                }
+              ],
+              "metric_id": "repetition.top_content_words",
+              "sample_size": 5510,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "word-count list",
+              "value": [
+                {
+                  "count": 153,
+                  "word": "chimney"
+                },
+                {
+                  "count": 68,
+                  "word": "old"
+                },
+                {
+                  "count": 64,
+                  "word": "wife"
+                },
+                {
+                  "count": 51,
+                  "word": "one"
+                },
+                {
+                  "count": 35,
+                  "word": "mr"
+                },
+                {
+                  "count": 35,
+                  "word": "upon"
+                },
+                {
+                  "count": 34,
+                  "word": "house"
+                },
+                {
+                  "count": 33,
+                  "word": "said"
+                },
+                {
+                  "count": 33,
+                  "word": "scribe"
+                },
+                {
+                  "count": 33,
+                  "word": "secret"
+                },
+                {
+                  "count": 30,
+                  "word": "will"
+                },
+                {
+                  "count": 29,
+                  "word": "like"
+                },
+                {
+                  "count": 26,
+                  "word": "sir"
+                },
+                {
+                  "count": 25,
+                  "word": "closet"
+                },
+                {
+                  "count": 24,
+                  "word": "now"
+                },
+                {
+                  "count": 24,
+                  "word": "say"
+                },
+                {
+                  "count": 24,
+                  "word": "way"
+                },
+                {
+                  "count": 23,
+                  "word": "feet"
+                },
+                {
+                  "count": 23,
+                  "word": "little"
+                },
+                {
+                  "count": 19,
+                  "word": "must"
+                }
+              ],
+              "version": "0.1",
+              "warnings": [
+                "repetition may be rhetorical or thematic; review evidence before editing"
+              ]
+            },
+            {
+              "construct": "repetition",
+              "evidence": [],
+              "metric_id": "repetition.repeated_ngram_types",
+              "sample_size": 11425,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "ngram types",
+              "value": 846,
+              "version": "0.1",
+              "warnings": [
+                "repetition may be rhetorical or thematic; review evidence before editing"
+              ]
+            },
+            {
+              "construct": "repetition",
+              "evidence": [
+                {
+                  "end": 16,
+                  "excerpt": "I and My Chimney",
+                  "paragraph_id": "p0001",
+                  "scope": "paragraph",
+                  "scope_id": "p0001",
+                  "start": 6
+                },
+                {
+                  "end": 95,
+                  "excerpt": "but the more sets forth the solidity of the chimney, which is of brick. And as the great wr",
+                  "paragraph_id": "p0017",
+                  "scope": "paragraph",
+                  "scope_id": "p0017",
+                  "start": 84
+                },
+                {
+                  "end": 15,
+                  "excerpt": "In vain my wife—with what probable ulterior intent will",
+                  "paragraph_id": "p0021",
+                  "scope": "paragraph",
+                  "scope_id": "p0021",
+                  "start": 8
+                },
+                {
+                  "end": 327,
+                  "excerpt": "ter-mason—a rough sort of architect—one Mr. Scribe, was summoned to a conference. I formal",
+                  "paragraph_id": "p0054",
+                  "scope": "paragraph",
+                  "scope_id": "p0054",
+                  "start": 317
+                },
+                {
+                  "end": 355,
+                  "excerpt": "ith itself, in darkness. But probably a secret closet would not have been contrived except fo",
+                  "paragraph_id": "p0097",
+                  "scope": "paragraph",
+                  "scope_id": "p0097",
+                  "start": 342
+                },
+                {
+                  "end": 16,
+                  "excerpt": "I and My Chimney",
+                  "paragraph_id": "p0001",
+                  "scope": "paragraph",
+                  "scope_id": "p0001",
+                  "start": 2
+                },
+                {
+                  "end": 290,
+                  "excerpt": "re the chimney joined the roof. “Wife,” said I, “far better that my house should burn ",
+                  "paragraph_id": "p0021",
+                  "scope": "paragraph",
+                  "scope_id": "p0021",
+                  "start": 284
+                },
+                {
+                  "end": 112,
+                  "excerpt": "ect, not more of the landscape, than of the house; all the rest of which house, in each a",
+                  "paragraph_id": "p0008",
+                  "scope": "paragraph",
+                  "scope_id": "p0008",
+                  "start": 103
+                },
+                {
+                  "end": 505,
+                  "excerpt": " proper fraternal feeling. Has it not a sort of sulky appearance? But very probably thi",
+                  "paragraph_id": "p0010",
+                  "scope": "paragraph",
+                  "scope_id": "p0010",
+                  "start": 498
+                },
+                {
+                  "end": 171,
+                  "excerpt": "eaking, wherein I take precedence of my chimney, is hardly borne out by the facts; in every",
+                  "paragraph_id": "p0004",
+                  "scope": "paragraph",
+                  "scope_id": "p0004",
+                  "start": 160
+                }
+              ],
+              "metric_id": "repetition.top_ngrams",
+              "sample_size": 11425,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "ngram-count list",
+              "value": [
+                {
+                  "count": 59,
+                  "n": 2,
+                  "ngram": "my chimney"
+                },
+                {
+                  "count": 52,
+                  "n": 2,
+                  "ngram": "the chimney"
+                },
+                {
+                  "count": 36,
+                  "n": 2,
+                  "ngram": "my wife"
+                },
+                {
+                  "count": 32,
+                  "n": 2,
+                  "ngram": "mr scribe"
+                },
+                {
+                  "count": 22,
+                  "n": 2,
+                  "ngram": "secret closet"
+                },
+                {
+                  "count": 21,
+                  "n": 3,
+                  "ngram": "and my chimney"
+                },
+                {
+                  "count": 20,
+                  "n": 2,
+                  "ngram": "said i"
+                },
+                {
+                  "count": 18,
+                  "n": 2,
+                  "ngram": "the house"
+                },
+                {
+                  "count": 16,
+                  "n": 2,
+                  "ngram": "sort of"
+                },
+                {
+                  "count": 14,
+                  "n": 2,
+                  "ngram": "chimney is"
+                }
+              ],
+              "version": "0.1",
+              "warnings": [
+                "repetition may be rhetorical or thematic; review evidence before editing"
+              ]
+            },
+            {
+              "construct": "repetition",
+              "evidence": [],
+              "metric_id": "repetition.local_content_token_ratio",
+              "sample_size": 5510,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "ratio",
+              "value": 0.0726,
+              "version": "0.1",
+              "warnings": [
+                "repetition may be rhetorical or thematic; review evidence before editing"
+              ]
+            },
+            {
+              "construct": "readability",
+              "evidence": [],
+              "metric_id": "readability.flesch_reading_ease",
+              "sample_size": 11424,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "score",
+              "value": 59.8975,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "readability",
+              "evidence": [],
+              "metric_id": "readability.flesch_kincaid_grade",
+              "sample_size": 11424,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "grade",
+              "value": 10.7444,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "readability",
+              "evidence": [],
+              "metric_id": "readability.coleman_liau_index",
+              "sample_size": 11424,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "grade",
+              "value": 8.8207,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "readability",
+              "evidence": [],
+              "metric_id": "readability.automated_readability_index",
+              "sample_size": 11424,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "grade",
+              "value": 11.0534,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "readability",
+              "evidence": [],
+              "metric_id": "readability.smog_index",
+              "sample_size": 486,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "grade",
+              "value": 12.3494,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "syntactic_variety",
+              "evidence": [],
+              "metric_id": "syntax.clause_marker_rate",
+              "sample_size": 11425,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "markers/100 tokens",
+              "value": 9.6543,
+              "version": "0.1",
+              "warnings": [
+                "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+              ]
+            },
+            {
+              "construct": "syntactic_variety",
+              "evidence": [],
+              "metric_id": "syntax.subordinate_marker_rate",
+              "sample_size": 11425,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "markers/100 tokens",
+              "value": 4.105,
+              "version": "0.1",
+              "warnings": [
+                "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+              ]
+            },
+            {
+              "construct": "syntactic_variety",
+              "evidence": [
+                {
+                  "end": 162,
+                  "excerpt": "At least such an arrangement is deemed desirable.",
+                  "paragraph_id": "p0011",
+                  "scope": "paragraph",
+                  "scope_id": "p0011",
+                  "start": 113
+                },
+                {
+                  "end": 607,
+                  "excerpt": "But still more, all these separate flues, instead of having independent masonry establishments of their own, or instead of being grouped together in one federal stock in the middl…",
+                  "paragraph_id": "p0011",
+                  "scope": "paragraph",
+                  "scope_id": "p0011",
+                  "start": 204
+                },
+                {
+                  "end": 108,
+                  "excerpt": "But nowadays it is different; and furthermore, what originated in a necessity has been mounted into a vaunt.",
+                  "paragraph_id": "p0012",
+                  "scope": "paragraph",
+                  "scope_id": "p0012",
+                  "start": 0
+                },
+                {
+                  "end": 441,
+                  "excerpt": "If one gentleman builds his house four stories high, and another gentleman comes next door and builds five stories high, then the former, not to be looked down upon that way, imme…",
+                  "paragraph_id": "p0012",
+                  "scope": "paragraph",
+                  "scope_id": "p0012",
+                  "start": 166
+                },
+                {
+                  "end": 2158,
+                  "excerpt": "The stranger who is buried here, what liberal-hearted landed proprietor among us grudges him his six feet of rocky pasture?",
+                  "paragraph_id": "p0014",
+                  "scope": "paragraph",
+                  "scope_id": "p0014",
+                  "start": 2035
+                }
+              ],
+              "metric_id": "syntax.passive_sentence_ratio",
+              "sample_size": 498,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "ratio",
+              "value": 0.1104,
+              "version": "0.1",
+              "warnings": [
+                "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+              ]
+            },
+            {
+              "construct": "syntactic_variety",
+              "evidence": [],
+              "metric_id": "syntax.sentence_opener_diversity",
+              "sample_size": 498,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "ratio",
+              "value": 0.3193,
+              "version": "0.1",
+              "warnings": [
+                "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+              ]
+            },
+            {
+              "construct": "syntactic_variety",
+              "evidence": [],
+              "metric_id": "syntax.question_sentence_ratio",
+              "sample_size": 498,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "ratio",
+              "value": 0.1104,
+              "version": "0.1",
+              "warnings": [
+                "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+              ]
+            },
+            {
+              "construct": "syntactic_variety",
+              "evidence": [],
+              "metric_id": "syntax.exclamation_sentence_ratio",
+              "sample_size": 498,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "ratio",
+              "value": 0.0361,
+              "version": "0.1",
+              "warnings": [
+                "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+              ]
+            },
+            {
+              "construct": "syntactic_variety",
+              "evidence": [],
+              "metric_id": "syntax.comma_per_sentence",
+              "sample_size": 498,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "commas/sentence",
+              "value": 2.7048,
+              "version": "0.1",
+              "warnings": [
+                "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+              ]
+            },
+            {
+              "construct": "syntactic_variety",
+              "evidence": [],
+              "metric_id": "syntax.adverb_rate",
+              "sample_size": 11425,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "tokens/100 tokens",
+              "value": 1.3829,
+              "version": "0.1",
+              "warnings": [
+                "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+              ]
+            }
+          ],
+          "order": 1,
+          "paragraph_count": 167,
+          "paragraphs": []
+        }
+      ]
+    }
+  ],
+  "manifest": {
+    "config": {
+      "analysis": {
+        "enabled_analyzers": [
+          "sentence",
+          "paragraph",
+          "lexical",
+          "repetition",
+          "readability",
+          "syntax"
+        ],
+        "excluded_metrics": []
+      },
+      "compare": {
+        "absolute_tolerance": 0.0,
+        "protected_metrics": [],
+        "relative_tolerance": 0.05
+      },
+      "lexical": {
+        "mattr_window": 50,
+        "mtld_threshold": 0.72,
+        "top_content_words": 20
+      },
+      "project": {
+        "language": "en",
+        "name": "eco-example",
+        "title": "The Lantern"
+      },
+      "readability": {
+        "formulas": [
+          "flesch_reading_ease",
+          "flesch_kincaid_grade",
+          "coleman_liau_index",
+          "automated_readability_index",
+          "smog_index"
+        ],
+        "min_words": 30
+      },
+      "repetition": {
+        "max_examples": 10,
+        "ngram_max": 3,
+        "ngram_min": 2,
+        "ngram_min_count": 2,
+        "window_tokens": 30
+      },
+      "report": {
+        "include_paragraph_results": false,
+        "include_section_results": true
+      },
+      "segmentation": {
+        "sentence_splitter": "rule_based",
+        "split_chapters": true
+      }
+    },
+    "config_hash": "1c4699c93b308905727effbfdc11648acb5b26b5285ab26fa3ecc3bdb9f0d67e",
+    "dependency_versions": {
+      "eco": "0.1.0",
+      "implementation": "CPython",
+      "python": "3.14.10",
+      "runtime_dependencies": "standard library only"
+    },
+    "eco_version": "0.1.0",
+    "enabled_analyzers": [
+      "sentence",
+      "paragraph",
+      "lexical",
+      "repetition",
+      "readability",
+      "syntax"
+    ],
+    "excluded_metrics": [],
+    "input_hash": "c0fff0f9792da67c5a2cfbf941447481015cfec7ed604bd00f675bf4df9105fe",
+    "inputs": [
+      {
+        "bytes": 86064,
+        "document_id": null,
+        "path": "2694.txt",
+        "sha256": "e11af7340deaed64c8cdd174fd71740f9f190d4435264ab51a9bd5c8ad6512a6"
+      }
+    ],
+    "language": "en",
+    "resources": {
+      "pos_tagger": "not enabled (conservative syntax heuristics in v0.1)",
+      "readability_syllables": "heuristic English counter",
+      "sentence_splitter": "rule_based"
+    },
+    "schema_version": "0.1",
+    "timestamp": "2026-12-17T21:21:38Z"
+  },
+  "schema_version": "0.1",
+  "warnings": []
+}

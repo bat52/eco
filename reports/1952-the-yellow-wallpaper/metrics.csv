@@ -1,0 +1,73 @@
+document_id,document_title,scope,scope_id,metric_id,version,construct,value,unit,sample_size,warnings,evidence_count
+doc-5154473bd161,The Yellow Wallpaper,document,doc-5154473bd161,sentence.count,0.1,text_length_and_rhythm,390,sentences,390,,0
+doc-5154473bd161,The Yellow Wallpaper,document,doc-5154473bd161,sentence.length.mean,0.1,text_length_and_rhythm,15.7615,tokens/sentence,390,,0
+doc-5154473bd161,The Yellow Wallpaper,document,doc-5154473bd161,sentence.length.median,0.1,text_length_and_rhythm,14.0,tokens/sentence,390,,0
+doc-5154473bd161,The Yellow Wallpaper,document,doc-5154473bd161,sentence.length.stdev,0.1,text_length_and_rhythm,9.4126,tokens,390,,0
+doc-5154473bd161,The Yellow Wallpaper,document,doc-5154473bd161,sentence.length.percentiles,0.1,text_length_and_rhythm,"{""p10"": 6.0, ""p25"": 8.0, ""p75"": 21.75, ""p90"": 29.0}",tokens,390,,0
+doc-5154473bd161,The Yellow Wallpaper,document,doc-5154473bd161,sentence.length.histogram,0.1,text_length_and_rhythm,"{""0-5"": 34, ""11-15"": 94, ""16-20"": 54, ""21-25"": 43, ""26-30"": 31, ""31-40"": 27, ""41+"": 6, ""6-10"": 101}",sentences,390,,0
+doc-5154473bd161,The Yellow Wallpaper,document,doc-5154473bd161,sentence.length.cv,0.1,text_length_and_rhythm,0.5972,ratio,390,,0
+doc-5154473bd161,The Yellow Wallpaper,document,doc-5154473bd161,paragraph.count,0.1,paragraph_structure,269,paragraphs,269,,0
+doc-5154473bd161,The Yellow Wallpaper,document,doc-5154473bd161,paragraph.sentence_count.mean,0.1,paragraph_structure,1.4498,sentences/paragraph,269,,0
+doc-5154473bd161,The Yellow Wallpaper,document,doc-5154473bd161,paragraph.word_count.mean,0.1,paragraph_structure,22.8513,tokens/paragraph,269,,0
+doc-5154473bd161,The Yellow Wallpaper,document,doc-5154473bd161,paragraph.dialogue_tagged_ratio,0.1,paragraph_structure,0.0558,ratio,269,,0
+doc-5154473bd161,The Yellow Wallpaper,document,doc-5154473bd161,dialogue.character_ratio,0.1,paragraph_structure,0.0641,ratio,269,,0
+doc-5154473bd161,The Yellow Wallpaper,document,doc-5154473bd161,lexical.token_count,0.1,lexical_variety,6147,tokens,6147,,0
+doc-5154473bd161,The Yellow Wallpaper,document,doc-5154473bd161,lexical.type_count,0.1,lexical_variety,1228,types,1228,,0
+doc-5154473bd161,The Yellow Wallpaper,document,doc-5154473bd161,lexical.type_token_ratio,0.1,lexical_variety,0.1998,ratio,6147,,0
+doc-5154473bd161,The Yellow Wallpaper,document,doc-5154473bd161,lexical.mattr,0.1,lexical_variety,0.7935,ratio,6147,,0
+doc-5154473bd161,The Yellow Wallpaper,document,doc-5154473bd161,lexical.mtld,0.1,lexical_variety,76.8041,tokens/factor,6147,,0
+doc-5154473bd161,The Yellow Wallpaper,document,doc-5154473bd161,lexical.hapax_ratio,0.1,lexical_variety,0.1136,ratio,6147,,0
+doc-5154473bd161,The Yellow Wallpaper,document,doc-5154473bd161,repetition.repeated_content_word_types,0.1,repetition,418,types,2638,repetition may be rhetorical or thematic; review evidence before editing,0
+doc-5154473bd161,The Yellow Wallpaper,document,doc-5154473bd161,repetition.top_content_words,0.1,repetition,"[{""count"": 43, ""word"": ""john""}, {""count"": 32, ""word"": ""one""}, {""count"": 30, ""word"": ""said""}, {""count"": 24, ""word"": ""get""}, {""count"": 24, ""word"": ""see""}, {""count"": 23, ""word"": ""paper""}, {""count"": 23, ""word"": ""room""}, {""count"": 22, ""word"": ""pattern""}, {""count"": 21, ""word"": ""like""}, {""count"": 21, ""word"": ""now""}, {""count"": 20, ""word"": ""little""}, {""count"": 19, ""word"": ""just""}, {""count"": 16, ""word"": ""good""}, {""count"": 16, ""word"": ""much""}, {""count"": 16, ""word"": ""think""}, {""count"": 15, ""word"": ""go""}, {""count"": 15, ""word"": ""know""}, {""count"": 14, ""word"": ""really""}, {""count"": 14, ""word"": ""thing""}, {""count"": 14, ""word"": ""well""}]",word-count list,2638,repetition may be rhetorical or thematic; review evidence before editing,10
+doc-5154473bd161,The Yellow Wallpaper,document,doc-5154473bd161,repetition.repeated_ngram_types,0.1,repetition,622,ngram types,6147,repetition may be rhetorical or thematic; review evidence before editing,0
+doc-5154473bd161,The Yellow Wallpaper,document,doc-5154473bd161,repetition.top_ngrams,0.1,repetition,"[{""count"": 12, ""n"": 2, ""ngram"": ""of course""}, {""count"": 12, ""n"": 2, ""ngram"": ""the room""}, {""count"": 10, ""n"": 2, ""ngram"": ""a little""}, {""count"": 10, ""n"": 2, ""ngram"": ""he said""}, {""count"": 10, ""n"": 2, ""ngram"": ""the paper""}, {""count"": 9, ""n"": 2, ""ngram"": ""john is""}, {""count"": 9, ""n"": 2, ""ngram"": ""want to""}, {""count"": 8, ""n"": 3, ""ngram"": ""i don't want""}, {""count"": 8, ""n"": 2, ""ngram"": ""don't want""}, {""count"": 8, ""n"": 2, ""ngram"": ""i know""}]",ngram-count list,6147,repetition may be rhetorical or thematic; review evidence before editing,10
+doc-5154473bd161,The Yellow Wallpaper,document,doc-5154473bd161,repetition.local_content_token_ratio,0.1,repetition,0.0656,ratio,2638,repetition may be rhetorical or thematic; review evidence before editing,0
+doc-5154473bd161,The Yellow Wallpaper,document,doc-5154473bd161,readability.flesch_reading_ease,0.1,readability,80.4594,score,6147,,0
+doc-5154473bd161,The Yellow Wallpaper,document,doc-5154473bd161,readability.flesch_kincaid_grade,0.1,readability,5.9726,grade,6147,,0
+doc-5154473bd161,The Yellow Wallpaper,document,doc-5154473bd161,readability.coleman_liau_index,0.1,readability,5.3791,grade,6147,,0
+doc-5154473bd161,The Yellow Wallpaper,document,doc-5154473bd161,readability.automated_readability_index,0.1,readability,4.9529,grade,6147,,0
+doc-5154473bd161,The Yellow Wallpaper,document,doc-5154473bd161,readability.smog_index,0.1,readability,8.6089,grade,388,,0
+doc-5154473bd161,The Yellow Wallpaper,document,doc-5154473bd161,syntax.clause_marker_rate,0.1,syntactic_variety,12.2173,markers/100 tokens,6147,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-5154473bd161,The Yellow Wallpaper,document,doc-5154473bd161,syntax.subordinate_marker_rate,0.1,syntactic_variety,4.0833,markers/100 tokens,6147,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-5154473bd161,The Yellow Wallpaper,document,doc-5154473bd161,syntax.passive_sentence_ratio,0.1,syntactic_variety,0.0615,ratio,390,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",5
+doc-5154473bd161,The Yellow Wallpaper,document,doc-5154473bd161,syntax.sentence_opener_diversity,0.1,syntactic_variety,0.1744,ratio,390,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-5154473bd161,The Yellow Wallpaper,document,doc-5154473bd161,syntax.question_sentence_ratio,0.1,syntactic_variety,0.0333,ratio,390,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-5154473bd161,The Yellow Wallpaper,document,doc-5154473bd161,syntax.exclamation_sentence_ratio,0.1,syntactic_variety,0.2231,ratio,390,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-5154473bd161,The Yellow Wallpaper,document,doc-5154473bd161,syntax.comma_per_sentence,0.1,syntactic_variety,1.0462,commas/sentence,390,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-5154473bd161,The Yellow Wallpaper,document,doc-5154473bd161,syntax.adverb_rate,0.1,syntactic_variety,1.1388,tokens/100 tokens,6147,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-5154473bd161,The Yellow Wallpaper,section,s001,sentence.count,0.1,text_length_and_rhythm,390,sentences,390,,0
+doc-5154473bd161,The Yellow Wallpaper,section,s001,sentence.length.mean,0.1,text_length_and_rhythm,15.7615,tokens/sentence,390,,0
+doc-5154473bd161,The Yellow Wallpaper,section,s001,sentence.length.median,0.1,text_length_and_rhythm,14.0,tokens/sentence,390,,0
+doc-5154473bd161,The Yellow Wallpaper,section,s001,sentence.length.stdev,0.1,text_length_and_rhythm,9.4126,tokens,390,,0
+doc-5154473bd161,The Yellow Wallpaper,section,s001,sentence.length.percentiles,0.1,text_length_and_rhythm,"{""p10"": 6.0, ""p25"": 8.0, ""p75"": 21.75, ""p90"": 29.0}",tokens,390,,0
+doc-5154473bd161,The Yellow Wallpaper,section,s001,sentence.length.histogram,0.1,text_length_and_rhythm,"{""0-5"": 34, ""11-15"": 94, ""16-20"": 54, ""21-25"": 43, ""26-30"": 31, ""31-40"": 27, ""41+"": 6, ""6-10"": 101}",sentences,390,,0
+doc-5154473bd161,The Yellow Wallpaper,section,s001,sentence.length.cv,0.1,text_length_and_rhythm,0.5972,ratio,390,,0
+doc-5154473bd161,The Yellow Wallpaper,section,s001,paragraph.count,0.1,paragraph_structure,269,paragraphs,269,,0
+doc-5154473bd161,The Yellow Wallpaper,section,s001,paragraph.sentence_count.mean,0.1,paragraph_structure,1.4498,sentences/paragraph,269,,0
+doc-5154473bd161,The Yellow Wallpaper,section,s001,paragraph.word_count.mean,0.1,paragraph_structure,22.8513,tokens/paragraph,269,,0
+doc-5154473bd161,The Yellow Wallpaper,section,s001,paragraph.dialogue_tagged_ratio,0.1,paragraph_structure,0.0558,ratio,269,,0
+doc-5154473bd161,The Yellow Wallpaper,section,s001,dialogue.character_ratio,0.1,paragraph_structure,0.0641,ratio,269,,0
+doc-5154473bd161,The Yellow Wallpaper,section,s001,lexical.token_count,0.1,lexical_variety,6147,tokens,6147,,0
+doc-5154473bd161,The Yellow Wallpaper,section,s001,lexical.type_count,0.1,lexical_variety,1228,types,1228,,0
+doc-5154473bd161,The Yellow Wallpaper,section,s001,lexical.type_token_ratio,0.1,lexical_variety,0.1998,ratio,6147,,0
+doc-5154473bd161,The Yellow Wallpaper,section,s001,lexical.mattr,0.1,lexical_variety,0.7935,ratio,6147,,0
+doc-5154473bd161,The Yellow Wallpaper,section,s001,lexical.mtld,0.1,lexical_variety,76.8041,tokens/factor,6147,,0
+doc-5154473bd161,The Yellow Wallpaper,section,s001,lexical.hapax_ratio,0.1,lexical_variety,0.1136,ratio,6147,,0
+doc-5154473bd161,The Yellow Wallpaper,section,s001,repetition.repeated_content_word_types,0.1,repetition,418,types,2638,repetition may be rhetorical or thematic; review evidence before editing,0
+doc-5154473bd161,The Yellow Wallpaper,section,s001,repetition.top_content_words,0.1,repetition,"[{""count"": 43, ""word"": ""john""}, {""count"": 32, ""word"": ""one""}, {""count"": 30, ""word"": ""said""}, {""count"": 24, ""word"": ""get""}, {""count"": 24, ""word"": ""see""}, {""count"": 23, ""word"": ""paper""}, {""count"": 23, ""word"": ""room""}, {""count"": 22, ""word"": ""pattern""}, {""count"": 21, ""word"": ""like""}, {""count"": 21, ""word"": ""now""}, {""count"": 20, ""word"": ""little""}, {""count"": 19, ""word"": ""just""}, {""count"": 16, ""word"": ""good""}, {""count"": 16, ""word"": ""much""}, {""count"": 16, ""word"": ""think""}, {""count"": 15, ""word"": ""go""}, {""count"": 15, ""word"": ""know""}, {""count"": 14, ""word"": ""really""}, {""count"": 14, ""word"": ""thing""}, {""count"": 14, ""word"": ""well""}]",word-count list,2638,repetition may be rhetorical or thematic; review evidence before editing,10
+doc-5154473bd161,The Yellow Wallpaper,section,s001,repetition.repeated_ngram_types,0.1,repetition,622,ngram types,6147,repetition may be rhetorical or thematic; review evidence before editing,0
+doc-5154473bd161,The Yellow Wallpaper,section,s001,repetition.top_ngrams,0.1,repetition,"[{""count"": 12, ""n"": 2, ""ngram"": ""of course""}, {""count"": 12, ""n"": 2, ""ngram"": ""the room""}, {""count"": 10, ""n"": 2, ""ngram"": ""a little""}, {""count"": 10, ""n"": 2, ""ngram"": ""he said""}, {""count"": 10, ""n"": 2, ""ngram"": ""the paper""}, {""count"": 9, ""n"": 2, ""ngram"": ""john is""}, {""count"": 9, ""n"": 2, ""ngram"": ""want to""}, {""count"": 8, ""n"": 3, ""ngram"": ""i don't want""}, {""count"": 8, ""n"": 2, ""ngram"": ""don't want""}, {""count"": 8, ""n"": 2, ""ngram"": ""i know""}]",ngram-count list,6147,repetition may be rhetorical or thematic; review evidence before editing,10
+doc-5154473bd161,The Yellow Wallpaper,section,s001,repetition.local_content_token_ratio,0.1,repetition,0.0656,ratio,2638,repetition may be rhetorical or thematic; review evidence before editing,0
+doc-5154473bd161,The Yellow Wallpaper,section,s001,readability.flesch_reading_ease,0.1,readability,80.4594,score,6147,,0
+doc-5154473bd161,The Yellow Wallpaper,section,s001,readability.flesch_kincaid_grade,0.1,readability,5.9726,grade,6147,,0
+doc-5154473bd161,The Yellow Wallpaper,section,s001,readability.coleman_liau_index,0.1,readability,5.3791,grade,6147,,0
+doc-5154473bd161,The Yellow Wallpaper,section,s001,readability.automated_readability_index,0.1,readability,4.9529,grade,6147,,0
+doc-5154473bd161,The Yellow Wallpaper,section,s001,readability.smog_index,0.1,readability,8.6089,grade,388,,0
+doc-5154473bd161,The Yellow Wallpaper,section,s001,syntax.clause_marker_rate,0.1,syntactic_variety,12.2173,markers/100 tokens,6147,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-5154473bd161,The Yellow Wallpaper,section,s001,syntax.subordinate_marker_rate,0.1,syntactic_variety,4.0833,markers/100 tokens,6147,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-5154473bd161,The Yellow Wallpaper,section,s001,syntax.passive_sentence_ratio,0.1,syntactic_variety,0.0615,ratio,390,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",5
+doc-5154473bd161,The Yellow Wallpaper,section,s001,syntax.sentence_opener_diversity,0.1,syntactic_variety,0.1744,ratio,390,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-5154473bd161,The Yellow Wallpaper,section,s001,syntax.question_sentence_ratio,0.1,syntactic_variety,0.0333,ratio,390,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-5154473bd161,The Yellow Wallpaper,section,s001,syntax.exclamation_sentence_ratio,0.1,syntactic_variety,0.2231,ratio,390,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-5154473bd161,The Yellow Wallpaper,section,s001,syntax.comma_per_sentence,0.1,syntactic_variety,1.0462,commas/sentence,390,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-5154473bd161,The Yellow Wallpaper,section,s001,syntax.adverb_rate,0.1,syntactic_variety,1.1388,tokens/100 tokens,6147,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0

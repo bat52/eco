@@ -1,0 +1,73 @@
+document_id,document_title,scope,scope_id,metric_id,version,construct,value,unit,sample_size,warnings,evidence_count
+doc-30a593ffefc5,The Velveteen Rabbit,document,doc-30a593ffefc5,sentence.count,0.1,text_length_and_rhythm,233,sentences,233,,0
+doc-30a593ffefc5,The Velveteen Rabbit,document,doc-30a593ffefc5,sentence.length.mean,0.1,text_length_and_rhythm,17.0215,tokens/sentence,233,,0
+doc-30a593ffefc5,The Velveteen Rabbit,document,doc-30a593ffefc5,sentence.length.median,0.1,text_length_and_rhythm,14.0,tokens/sentence,233,,0
+doc-30a593ffefc5,The Velveteen Rabbit,document,doc-30a593ffefc5,sentence.length.stdev,0.1,text_length_and_rhythm,12.3939,tokens,233,,0
+doc-30a593ffefc5,The Velveteen Rabbit,document,doc-30a593ffefc5,sentence.length.percentiles,0.1,text_length_and_rhythm,"{""p10"": 4.0, ""p25"": 7.0, ""p75"": 25.0, ""p90"": 33.0}",tokens,233,,0
+doc-30a593ffefc5,The Velveteen Rabbit,document,doc-30a593ffefc5,sentence.length.histogram,0.1,text_length_and_rhythm,"{""0-5"": 39, ""11-15"": 25, ""16-20"": 27, ""21-25"": 24, ""26-30"": 29, ""31-40"": 16, ""41+"": 13, ""6-10"": 60}",sentences,233,,0
+doc-30a593ffefc5,The Velveteen Rabbit,document,doc-30a593ffefc5,sentence.length.cv,0.1,text_length_and_rhythm,0.7281,ratio,233,,0
+doc-30a593ffefc5,The Velveteen Rabbit,document,doc-30a593ffefc5,paragraph.count,0.1,paragraph_structure,96,paragraphs,96,,0
+doc-30a593ffefc5,The Velveteen Rabbit,document,doc-30a593ffefc5,paragraph.sentence_count.mean,0.1,paragraph_structure,2.4271,sentences/paragraph,96,,0
+doc-30a593ffefc5,The Velveteen Rabbit,document,doc-30a593ffefc5,paragraph.word_count.mean,0.1,paragraph_structure,41.3125,tokens/paragraph,96,,0
+doc-30a593ffefc5,The Velveteen Rabbit,document,doc-30a593ffefc5,paragraph.dialogue_tagged_ratio,0.1,paragraph_structure,0.375,ratio,96,,0
+doc-30a593ffefc5,The Velveteen Rabbit,document,doc-30a593ffefc5,dialogue.character_ratio,0.1,paragraph_structure,0.1373,ratio,96,,0
+doc-30a593ffefc5,The Velveteen Rabbit,document,doc-30a593ffefc5,lexical.token_count,0.1,lexical_variety,3966,tokens,3966,,0
+doc-30a593ffefc5,The Velveteen Rabbit,document,doc-30a593ffefc5,lexical.type_count,0.1,lexical_variety,892,types,892,,0
+doc-30a593ffefc5,The Velveteen Rabbit,document,doc-30a593ffefc5,lexical.type_token_ratio,0.1,lexical_variety,0.2249,ratio,3966,,0
+doc-30a593ffefc5,The Velveteen Rabbit,document,doc-30a593ffefc5,lexical.mattr,0.1,lexical_variety,0.7782,ratio,3966,,0
+doc-30a593ffefc5,The Velveteen Rabbit,document,doc-30a593ffefc5,lexical.mtld,0.1,lexical_variety,70.5723,tokens/factor,3966,,0
+doc-30a593ffefc5,The Velveteen Rabbit,document,doc-30a593ffefc5,lexical.hapax_ratio,0.1,lexical_variety,0.1228,ratio,3966,,0
+doc-30a593ffefc5,The Velveteen Rabbit,document,doc-30a593ffefc5,repetition.repeated_content_word_types,0.1,repetition,306,types,1831,repetition may be rhetorical or thematic; review evidence before editing,0
+doc-30a593ffefc5,The Velveteen Rabbit,document,doc-30a593ffefc5,repetition.top_content_words,0.1,repetition,"[{""count"": 63, ""word"": ""rabbit""}, {""count"": 38, ""word"": ""little""}, {""count"": 37, ""word"": ""boy""}, {""count"": 34, ""word"": ""real""}, {""count"": 28, ""word"": ""said""}, {""count"": 24, ""word"": ""like""}, {""count"": 21, ""word"": ""long""}, {""count"": 18, ""word"": ""one""}, {""count"": 16, ""word"": ""time""}, {""count"": 14, ""word"": ""velveteen""}, {""count"": 13, ""word"": ""horse""}, {""count"": 13, ""word"": ""made""}, {""count"": 13, ""word"": ""quite""}, {""count"": 13, ""word"": ""skin""}, {""count"": 12, ""word"": ""fairy""}, {""count"": 11, ""word"": ""came""}, {""count"": 11, ""word"": ""close""}, {""count"": 11, ""word"": ""old""}, {""count"": 11, ""word"": ""rabbits""}, {""count"": 10, ""word"": ""bunny""}]",word-count list,1831,repetition may be rhetorical or thematic; review evidence before editing,10
+doc-30a593ffefc5,The Velveteen Rabbit,document,doc-30a593ffefc5,repetition.repeated_ngram_types,0.1,repetition,427,ngram types,3966,repetition may be rhetorical or thematic; review evidence before editing,0
+doc-30a593ffefc5,The Velveteen Rabbit,document,doc-30a593ffefc5,repetition.top_ngrams,0.1,repetition,"[{""count"": 36, ""n"": 2, ""ngram"": ""the boy""}, {""count"": 27, ""n"": 2, ""ngram"": ""the little""}, {""count"": 26, ""n"": 2, ""ngram"": ""little rabbit""}, {""count"": 23, ""n"": 3, ""ngram"": ""the little rabbit""}, {""count"": 18, ""n"": 2, ""ngram"": ""the rabbit""}, {""count"": 13, ""n"": 3, ""ngram"": ""the skin horse""}, {""count"": 13, ""n"": 2, ""ngram"": ""skin horse""}, {""count"": 13, ""n"": 2, ""ngram"": ""the skin""}, {""count"": 10, ""n"": 2, ""ngram"": ""said the""}, {""count"": 9, ""n"": 2, ""ngram"": ""hind legs""}]",ngram-count list,3966,repetition may be rhetorical or thematic; review evidence before editing,10
+doc-30a593ffefc5,The Velveteen Rabbit,document,doc-30a593ffefc5,repetition.local_content_token_ratio,0.1,repetition,0.0781,ratio,1831,repetition may be rhetorical or thematic; review evidence before editing,0
+doc-30a593ffefc5,The Velveteen Rabbit,document,doc-30a593ffefc5,readability.flesch_reading_ease,0.1,readability,78.1709,score,3966,,0
+doc-30a593ffefc5,The Velveteen Rabbit,document,doc-30a593ffefc5,readability.flesch_kincaid_grade,0.1,readability,6.855,grade,3966,,0
+doc-30a593ffefc5,The Velveteen Rabbit,document,doc-30a593ffefc5,readability.coleman_liau_index,0.1,readability,6.5614,grade,3966,,0
+doc-30a593ffefc5,The Velveteen Rabbit,document,doc-30a593ffefc5,readability.automated_readability_index,0.1,readability,6.846,grade,3966,,0
+doc-30a593ffefc5,The Velveteen Rabbit,document,doc-30a593ffefc5,readability.smog_index,0.1,readability,8.4642,grade,219,,0
+doc-30a593ffefc5,The Velveteen Rabbit,document,doc-30a593ffefc5,syntax.clause_marker_rate,0.1,syntactic_variety,11.5229,markers/100 tokens,3966,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-30a593ffefc5,The Velveteen Rabbit,document,doc-30a593ffefc5,syntax.subordinate_marker_rate,0.1,syntactic_variety,3.6561,markers/100 tokens,3966,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-30a593ffefc5,The Velveteen Rabbit,document,doc-30a593ffefc5,syntax.passive_sentence_ratio,0.1,syntactic_variety,0.0515,ratio,233,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",5
+doc-30a593ffefc5,The Velveteen Rabbit,document,doc-30a593ffefc5,syntax.sentence_opener_diversity,0.1,syntactic_variety,0.309,ratio,233,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-30a593ffefc5,The Velveteen Rabbit,document,doc-30a593ffefc5,syntax.question_sentence_ratio,0.1,syntactic_variety,0.0644,ratio,233,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-30a593ffefc5,The Velveteen Rabbit,document,doc-30a593ffefc5,syntax.exclamation_sentence_ratio,0.1,syntactic_variety,0.1888,ratio,233,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-30a593ffefc5,The Velveteen Rabbit,document,doc-30a593ffefc5,syntax.comma_per_sentence,0.1,syntactic_variety,1.0815,commas/sentence,233,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-30a593ffefc5,The Velveteen Rabbit,document,doc-30a593ffefc5,syntax.adverb_rate,0.1,syntactic_variety,0.6808,tokens/100 tokens,3966,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-30a593ffefc5,The Velveteen Rabbit,section,s001,sentence.count,0.1,text_length_and_rhythm,233,sentences,233,,0
+doc-30a593ffefc5,The Velveteen Rabbit,section,s001,sentence.length.mean,0.1,text_length_and_rhythm,17.0215,tokens/sentence,233,,0
+doc-30a593ffefc5,The Velveteen Rabbit,section,s001,sentence.length.median,0.1,text_length_and_rhythm,14.0,tokens/sentence,233,,0
+doc-30a593ffefc5,The Velveteen Rabbit,section,s001,sentence.length.stdev,0.1,text_length_and_rhythm,12.3939,tokens,233,,0
+doc-30a593ffefc5,The Velveteen Rabbit,section,s001,sentence.length.percentiles,0.1,text_length_and_rhythm,"{""p10"": 4.0, ""p25"": 7.0, ""p75"": 25.0, ""p90"": 33.0}",tokens,233,,0
+doc-30a593ffefc5,The Velveteen Rabbit,section,s001,sentence.length.histogram,0.1,text_length_and_rhythm,"{""0-5"": 39, ""11-15"": 25, ""16-20"": 27, ""21-25"": 24, ""26-30"": 29, ""31-40"": 16, ""41+"": 13, ""6-10"": 60}",sentences,233,,0
+doc-30a593ffefc5,The Velveteen Rabbit,section,s001,sentence.length.cv,0.1,text_length_and_rhythm,0.7281,ratio,233,,0
+doc-30a593ffefc5,The Velveteen Rabbit,section,s001,paragraph.count,0.1,paragraph_structure,96,paragraphs,96,,0
+doc-30a593ffefc5,The Velveteen Rabbit,section,s001,paragraph.sentence_count.mean,0.1,paragraph_structure,2.4271,sentences/paragraph,96,,0
+doc-30a593ffefc5,The Velveteen Rabbit,section,s001,paragraph.word_count.mean,0.1,paragraph_structure,41.3125,tokens/paragraph,96,,0
+doc-30a593ffefc5,The Velveteen Rabbit,section,s001,paragraph.dialogue_tagged_ratio,0.1,paragraph_structure,0.375,ratio,96,,0
+doc-30a593ffefc5,The Velveteen Rabbit,section,s001,dialogue.character_ratio,0.1,paragraph_structure,0.1373,ratio,96,,0
+doc-30a593ffefc5,The Velveteen Rabbit,section,s001,lexical.token_count,0.1,lexical_variety,3966,tokens,3966,,0
+doc-30a593ffefc5,The Velveteen Rabbit,section,s001,lexical.type_count,0.1,lexical_variety,892,types,892,,0
+doc-30a593ffefc5,The Velveteen Rabbit,section,s001,lexical.type_token_ratio,0.1,lexical_variety,0.2249,ratio,3966,,0
+doc-30a593ffefc5,The Velveteen Rabbit,section,s001,lexical.mattr,0.1,lexical_variety,0.7782,ratio,3966,,0
+doc-30a593ffefc5,The Velveteen Rabbit,section,s001,lexical.mtld,0.1,lexical_variety,70.5723,tokens/factor,3966,,0
+doc-30a593ffefc5,The Velveteen Rabbit,section,s001,lexical.hapax_ratio,0.1,lexical_variety,0.1228,ratio,3966,,0
+doc-30a593ffefc5,The Velveteen Rabbit,section,s001,repetition.repeated_content_word_types,0.1,repetition,306,types,1831,repetition may be rhetorical or thematic; review evidence before editing,0
+doc-30a593ffefc5,The Velveteen Rabbit,section,s001,repetition.top_content_words,0.1,repetition,"[{""count"": 63, ""word"": ""rabbit""}, {""count"": 38, ""word"": ""little""}, {""count"": 37, ""word"": ""boy""}, {""count"": 34, ""word"": ""real""}, {""count"": 28, ""word"": ""said""}, {""count"": 24, ""word"": ""like""}, {""count"": 21, ""word"": ""long""}, {""count"": 18, ""word"": ""one""}, {""count"": 16, ""word"": ""time""}, {""count"": 14, ""word"": ""velveteen""}, {""count"": 13, ""word"": ""horse""}, {""count"": 13, ""word"": ""made""}, {""count"": 13, ""word"": ""quite""}, {""count"": 13, ""word"": ""skin""}, {""count"": 12, ""word"": ""fairy""}, {""count"": 11, ""word"": ""came""}, {""count"": 11, ""word"": ""close""}, {""count"": 11, ""word"": ""old""}, {""count"": 11, ""word"": ""rabbits""}, {""count"": 10, ""word"": ""bunny""}]",word-count list,1831,repetition may be rhetorical or thematic; review evidence before editing,10
+doc-30a593ffefc5,The Velveteen Rabbit,section,s001,repetition.repeated_ngram_types,0.1,repetition,427,ngram types,3966,repetition may be rhetorical or thematic; review evidence before editing,0
+doc-30a593ffefc5,The Velveteen Rabbit,section,s001,repetition.top_ngrams,0.1,repetition,"[{""count"": 36, ""n"": 2, ""ngram"": ""the boy""}, {""count"": 27, ""n"": 2, ""ngram"": ""the little""}, {""count"": 26, ""n"": 2, ""ngram"": ""little rabbit""}, {""count"": 23, ""n"": 3, ""ngram"": ""the little rabbit""}, {""count"": 18, ""n"": 2, ""ngram"": ""the rabbit""}, {""count"": 13, ""n"": 3, ""ngram"": ""the skin horse""}, {""count"": 13, ""n"": 2, ""ngram"": ""skin horse""}, {""count"": 13, ""n"": 2, ""ngram"": ""the skin""}, {""count"": 10, ""n"": 2, ""ngram"": ""said the""}, {""count"": 9, ""n"": 2, ""ngram"": ""hind legs""}]",ngram-count list,3966,repetition may be rhetorical or thematic; review evidence before editing,10
+doc-30a593ffefc5,The Velveteen Rabbit,section,s001,repetition.local_content_token_ratio,0.1,repetition,0.0781,ratio,1831,repetition may be rhetorical or thematic; review evidence before editing,0
+doc-30a593ffefc5,The Velveteen Rabbit,section,s001,readability.flesch_reading_ease,0.1,readability,78.1709,score,3966,,0
+doc-30a593ffefc5,The Velveteen Rabbit,section,s001,readability.flesch_kincaid_grade,0.1,readability,6.855,grade,3966,,0
+doc-30a593ffefc5,The Velveteen Rabbit,section,s001,readability.coleman_liau_index,0.1,readability,6.5614,grade,3966,,0
+doc-30a593ffefc5,The Velveteen Rabbit,section,s001,readability.automated_readability_index,0.1,readability,6.846,grade,3966,,0
+doc-30a593ffefc5,The Velveteen Rabbit,section,s001,readability.smog_index,0.1,readability,8.4642,grade,219,,0
+doc-30a593ffefc5,The Velveteen Rabbit,section,s001,syntax.clause_marker_rate,0.1,syntactic_variety,11.5229,markers/100 tokens,3966,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-30a593ffefc5,The Velveteen Rabbit,section,s001,syntax.subordinate_marker_rate,0.1,syntactic_variety,3.6561,markers/100 tokens,3966,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-30a593ffefc5,The Velveteen Rabbit,section,s001,syntax.passive_sentence_ratio,0.1,syntactic_variety,0.0515,ratio,233,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",5
+doc-30a593ffefc5,The Velveteen Rabbit,section,s001,syntax.sentence_opener_diversity,0.1,syntactic_variety,0.309,ratio,233,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-30a593ffefc5,The Velveteen Rabbit,section,s001,syntax.question_sentence_ratio,0.1,syntactic_variety,0.0644,ratio,233,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-30a593ffefc5,The Velveteen Rabbit,section,s001,syntax.exclamation_sentence_ratio,0.1,syntactic_variety,0.1888,ratio,233,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-30a593ffefc5,The Velveteen Rabbit,section,s001,syntax.comma_per_sentence,0.1,syntactic_variety,1.0815,commas/sentence,233,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0
+doc-30a593ffefc5,The Velveteen Rabbit,section,s001,syntax.adverb_rate,0.1,syntactic_variety,0.6808,tokens/100 tokens,3966,"heuristic syntax diagnostic, not parser-accurate; treat as a review prompt",0

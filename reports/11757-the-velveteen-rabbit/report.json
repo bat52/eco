@@ -1,0 +1,1749 @@
+{
+  "documents": [
+    {
+      "document": {
+        "author": "Margery Williams Bianco",
+        "edition": null,
+        "id": "doc-30a593ffefc5",
+        "language": "en",
+        "license": "Public-domain text via Project Gutenberg; verify local jurisdiction and terms before redistribution.",
+        "metadata": {
+          "author": "Margery Williams Bianco",
+          "credits": "This eBook is courtesy of the Celebration of Women Writers, online at http://digital.library.upenn.edu/women/",
+          "encoding": "utf-8",
+          "gutenberg_id": "11757",
+          "gutenberg_language": "English",
+          "license": "Public-domain text via Project Gutenberg; verify local jurisdiction and terms before redistribution.",
+          "provenance": "Project Gutenberg eBook #11757",
+          "release_date": "March 1, 2004 [eBook #11757]",
+          "source_format": "gutenberg",
+          "title": "The Velveteen Rabbit"
+        },
+        "paragraph_count": 96,
+        "provenance": "Project Gutenberg eBook #11757",
+        "section_count": 1,
+        "source": "11757.txt",
+        "title": "The Velveteen Rabbit",
+        "token_count": 3966
+      },
+      "metrics": [
+        {
+          "construct": "text_length_and_rhythm",
+          "evidence": [],
+          "metric_id": "sentence.count",
+          "sample_size": 233,
+          "scope": "document",
+          "scope_id": "doc-30a593ffefc5",
+          "unit": "sentences",
+          "value": 233,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "text_length_and_rhythm",
+          "evidence": [],
+          "metric_id": "sentence.length.mean",
+          "sample_size": 233,
+          "scope": "document",
+          "scope_id": "doc-30a593ffefc5",
+          "unit": "tokens/sentence",
+          "value": 17.0215,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "text_length_and_rhythm",
+          "evidence": [],
+          "metric_id": "sentence.length.median",
+          "sample_size": 233,
+          "scope": "document",
+          "scope_id": "doc-30a593ffefc5",
+          "unit": "tokens/sentence",
+          "value": 14.0,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "text_length_and_rhythm",
+          "evidence": [],
+          "metric_id": "sentence.length.stdev",
+          "sample_size": 233,
+          "scope": "document",
+          "scope_id": "doc-30a593ffefc5",
+          "unit": "tokens",
+          "value": 12.3939,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "text_length_and_rhythm",
+          "evidence": [],
+          "metric_id": "sentence.length.percentiles",
+          "sample_size": 233,
+          "scope": "document",
+          "scope_id": "doc-30a593ffefc5",
+          "unit": "tokens",
+          "value": {
+            "p10": 4.0,
+            "p25": 7.0,
+            "p75": 25.0,
+            "p90": 33.0
+          },
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "text_length_and_rhythm",
+          "evidence": [],
+          "metric_id": "sentence.length.histogram",
+          "sample_size": 233,
+          "scope": "document",
+          "scope_id": "doc-30a593ffefc5",
+          "unit": "sentences",
+          "value": {
+            "0-5": 39,
+            "11-15": 25,
+            "16-20": 27,
+            "21-25": 24,
+            "26-30": 29,
+            "31-40": 16,
+            "41+": 13,
+            "6-10": 60
+          },
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "text_length_and_rhythm",
+          "evidence": [],
+          "metric_id": "sentence.length.cv",
+          "sample_size": 233,
+          "scope": "document",
+          "scope_id": "doc-30a593ffefc5",
+          "unit": "ratio",
+          "value": 0.7281,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "paragraph_structure",
+          "evidence": [],
+          "metric_id": "paragraph.count",
+          "sample_size": 96,
+          "scope": "document",
+          "scope_id": "doc-30a593ffefc5",
+          "unit": "paragraphs",
+          "value": 96,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "paragraph_structure",
+          "evidence": [],
+          "metric_id": "paragraph.sentence_count.mean",
+          "sample_size": 96,
+          "scope": "document",
+          "scope_id": "doc-30a593ffefc5",
+          "unit": "sentences/paragraph",
+          "value": 2.4271,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "paragraph_structure",
+          "evidence": [],
+          "metric_id": "paragraph.word_count.mean",
+          "sample_size": 96,
+          "scope": "document",
+          "scope_id": "doc-30a593ffefc5",
+          "unit": "tokens/paragraph",
+          "value": 41.3125,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "paragraph_structure",
+          "evidence": [],
+          "metric_id": "paragraph.dialogue_tagged_ratio",
+          "sample_size": 96,
+          "scope": "document",
+          "scope_id": "doc-30a593ffefc5",
+          "unit": "ratio",
+          "value": 0.375,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "paragraph_structure",
+          "evidence": [],
+          "metric_id": "dialogue.character_ratio",
+          "sample_size": 96,
+          "scope": "document",
+          "scope_id": "doc-30a593ffefc5",
+          "unit": "ratio",
+          "value": 0.1373,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "lexical_variety",
+          "evidence": [],
+          "metric_id": "lexical.token_count",
+          "sample_size": 3966,
+          "scope": "document",
+          "scope_id": "doc-30a593ffefc5",
+          "unit": "tokens",
+          "value": 3966,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "lexical_variety",
+          "evidence": [],
+          "metric_id": "lexical.type_count",
+          "sample_size": 892,
+          "scope": "document",
+          "scope_id": "doc-30a593ffefc5",
+          "unit": "types",
+          "value": 892,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "lexical_variety",
+          "evidence": [],
+          "metric_id": "lexical.type_token_ratio",
+          "sample_size": 3966,
+          "scope": "document",
+          "scope_id": "doc-30a593ffefc5",
+          "unit": "ratio",
+          "value": 0.2249,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "lexical_variety",
+          "evidence": [],
+          "metric_id": "lexical.mattr",
+          "sample_size": 3966,
+          "scope": "document",
+          "scope_id": "doc-30a593ffefc5",
+          "unit": "ratio",
+          "value": 0.7782,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "lexical_variety",
+          "evidence": [],
+          "metric_id": "lexical.mtld",
+          "sample_size": 3966,
+          "scope": "document",
+          "scope_id": "doc-30a593ffefc5",
+          "unit": "tokens/factor",
+          "value": 70.5723,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "lexical_variety",
+          "evidence": [],
+          "metric_id": "lexical.hapax_ratio",
+          "sample_size": 3966,
+          "scope": "document",
+          "scope_id": "doc-30a593ffefc5",
+          "unit": "ratio",
+          "value": 0.1228,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "repetition",
+          "evidence": [],
+          "metric_id": "repetition.repeated_content_word_types",
+          "sample_size": 1831,
+          "scope": "document",
+          "scope_id": "doc-30a593ffefc5",
+          "unit": "types",
+          "value": 306,
+          "version": "0.1",
+          "warnings": [
+            "repetition may be rhetorical or thematic; review evidence before editing"
+          ]
+        },
+        {
+          "construct": "repetition",
+          "evidence": [
+            {
+              "end": 20,
+              "excerpt": "THE Velveteen Rabbit",
+              "paragraph_id": "p0002",
+              "scope": "paragraph",
+              "scope_id": "p0002",
+              "start": 14
+            },
+            {
+              "end": 1007,
+              "excerpt": "h Government. Between them all the poor little Rabbit was made to feel himself very in",
+              "paragraph_id": "p0012",
+              "scope": "paragraph",
+              "scope_id": "p0012",
+              "start": 1001
+            },
+            {
+              "end": 193,
+              "excerpt": "best of all. For at least two hours the Boy loved him, and then Aunts and Uncles ca",
+              "paragraph_id": "p0010",
+              "scope": "paragraph",
+              "scope_id": "p0010",
+              "start": 190
+            },
+            {
+              "end": 23,
+              "excerpt": "OR HOW TOYS BECOME REAL",
+              "paragraph_id": "p0003",
+              "scope": "paragraph",
+              "scope_id": "p0003",
+              "start": 19
+            },
+            {
+              "end": 35,
+              "excerpt": "\"Real isn't how you are made,\" said the Skin Horse. \"It's a thing that happ",
+              "paragraph_id": "p0015",
+              "scope": "paragraph",
+              "scope_id": "p0015",
+              "start": 31
+            },
+            {
+              "end": 690,
+              "excerpt": "ught they were all stuffed with sawdust like himself, and he understood that sawdust",
+              "paragraph_id": "p0012",
+              "scope": "paragraph",
+              "scope_id": "p0012",
+              "start": 686
+            },
+            {
+              "end": 10,
+              "excerpt": "For a long time he lived in the toy cupboard or on",
+              "paragraph_id": "p0012",
+              "scope": "paragraph",
+              "scope_id": "p0012",
+              "start": 6
+            },
+            {
+              "end": 80,
+              "excerpt": "upboard or on the nursery floor, and no one thought very much about him. He was nat",
+              "paragraph_id": "p0012",
+              "scope": "paragraph",
+              "scope_id": "p0012",
+              "start": 77
+            },
+            {
+              "end": 60,
+              "excerpt": "g The Skin Horse Tells His Story Spring Time Summer Days Anxious Times The Fairy Flo",
+              "paragraph_id": "p0008",
+              "scope": "paragraph",
+              "scope_id": "p0008",
+              "start": 56
+            },
+            {
+              "end": 13,
+              "excerpt": "THE Velveteen Rabbit",
+              "paragraph_id": "p0002",
+              "scope": "paragraph",
+              "scope_id": "p0002",
+              "start": 4
+            }
+          ],
+          "metric_id": "repetition.top_content_words",
+          "sample_size": 1831,
+          "scope": "document",
+          "scope_id": "doc-30a593ffefc5",
+          "unit": "word-count list",
+          "value": [
+            {
+              "count": 63,
+              "word": "rabbit"
+            },
+            {
+              "count": 38,
+              "word": "little"
+            },
+            {
+              "count": 37,
+              "word": "boy"
+            },
+            {
+              "count": 34,
+              "word": "real"
+            },
+            {
+              "count": 28,
+              "word": "said"
+            },
+            {
+              "count": 24,
+              "word": "like"
+            },
+            {
+              "count": 21,
+              "word": "long"
+            },
+            {
+              "count": 18,
+              "word": "one"
+            },
+            {
+              "count": 16,
+              "word": "time"
+            },
+            {
+              "count": 14,
+              "word": "velveteen"
+            },
+            {
+              "count": 13,
+              "word": "horse"
+            },
+            {
+              "count": 13,
+              "word": "made"
+            },
+            {
+              "count": 13,
+              "word": "quite"
+            },
+            {
+              "count": 13,
+              "word": "skin"
+            },
+            {
+              "count": 12,
+              "word": "fairy"
+            },
+            {
+              "count": 11,
+              "word": "came"
+            },
+            {
+              "count": 11,
+              "word": "close"
+            },
+            {
+              "count": 11,
+              "word": "old"
+            },
+            {
+              "count": 11,
+              "word": "rabbits"
+            },
+            {
+              "count": 10,
+              "word": "bunny"
+            }
+          ],
+          "version": "0.1",
+          "warnings": [
+            "repetition may be rhetorical or thematic; review evidence before editing"
+          ]
+        },
+        {
+          "construct": "repetition",
+          "evidence": [],
+          "metric_id": "repetition.repeated_ngram_types",
+          "sample_size": 3966,
+          "scope": "document",
+          "scope_id": "doc-30a593ffefc5",
+          "unit": "ngram types",
+          "value": 427,
+          "version": "0.1",
+          "warnings": [
+            "repetition may be rhetorical or thematic; review evidence before editing"
+          ]
+        },
+        {
+          "construct": "repetition",
+          "evidence": [
+            {
+              "end": 193,
+              "excerpt": "the best of all. For at least two hours the Boy loved him, and then Aunts and Uncles ca",
+              "paragraph_id": "p0010",
+              "scope": "paragraph",
+              "scope_id": "p0010",
+              "start": 186
+            },
+            {
+              "end": 35,
+              "excerpt": "And so time went on, and the little Rabbit was very happy-so happy that he ",
+              "paragraph_id": "p0028",
+              "scope": "paragraph",
+              "scope_id": "p0028",
+              "start": 25
+            },
+            {
+              "end": 1014,
+              "excerpt": "h Government. Between them all the poor little Rabbit was made to feel himself very insignifi",
+              "paragraph_id": "p0012",
+              "scope": "paragraph",
+              "scope_id": "p0012",
+              "start": 1001
+            },
+            {
+              "end": 42,
+              "excerpt": "And so time went on, and the little Rabbit was very happy-so happy that he never n",
+              "paragraph_id": "p0028",
+              "scope": "paragraph",
+              "scope_id": "p0028",
+              "start": 25
+            },
+            {
+              "end": 135,
+              "excerpt": "late almonds and a clockwork mouse, but the Rabbit was quite the best of all. For at least",
+              "paragraph_id": "p0010",
+              "scope": "paragraph",
+              "scope_id": "p0010",
+              "start": 125
+            },
+            {
+              "end": 32,
+              "excerpt": "Christmas Morning The Skin Horse Tells His Story Spring Time Summer Days",
+              "paragraph_id": "p0008",
+              "scope": "paragraph",
+              "scope_id": "p0008",
+              "start": 18
+            },
+            {
+              "end": 32,
+              "excerpt": "Christmas Morning The Skin Horse Tells His Story Spring Time Summer Days",
+              "paragraph_id": "p0008",
+              "scope": "paragraph",
+              "scope_id": "p0008",
+              "start": 22
+            },
+            {
+              "end": 26,
+              "excerpt": "Christmas Morning The Skin Horse Tells His Story Spring Time Summe",
+              "paragraph_id": "p0008",
+              "scope": "paragraph",
+              "scope_id": "p0008",
+              "start": 18
+            },
+            {
+              "end": 39,
+              "excerpt": "\"Real isn't how you are made,\" said the Skin Horse. \"It's a thing that happens ",
+              "paragraph_id": "p0015",
+              "scope": "paragraph",
+              "scope_id": "p0015",
+              "start": 31
+            },
+            {
+              "end": 114,
+              "excerpt": "ave a big hop sideways and stood on his hind legs.",
+              "paragraph_id": "p0043",
+              "scope": "paragraph",
+              "scope_id": "p0043",
+              "start": 105
+            }
+          ],
+          "metric_id": "repetition.top_ngrams",
+          "sample_size": 3966,
+          "scope": "document",
+          "scope_id": "doc-30a593ffefc5",
+          "unit": "ngram-count list",
+          "value": [
+            {
+              "count": 36,
+              "n": 2,
+              "ngram": "the boy"
+            },
+            {
+              "count": 27,
+              "n": 2,
+              "ngram": "the little"
+            },
+            {
+              "count": 26,
+              "n": 2,
+              "ngram": "little rabbit"
+            },
+            {
+              "count": 23,
+              "n": 3,
+              "ngram": "the little rabbit"
+            },
+            {
+              "count": 18,
+              "n": 2,
+              "ngram": "the rabbit"
+            },
+            {
+              "count": 13,
+              "n": 3,
+              "ngram": "the skin horse"
+            },
+            {
+              "count": 13,
+              "n": 2,
+              "ngram": "skin horse"
+            },
+            {
+              "count": 13,
+              "n": 2,
+              "ngram": "the skin"
+            },
+            {
+              "count": 10,
+              "n": 2,
+              "ngram": "said the"
+            },
+            {
+              "count": 9,
+              "n": 2,
+              "ngram": "hind legs"
+            }
+          ],
+          "version": "0.1",
+          "warnings": [
+            "repetition may be rhetorical or thematic; review evidence before editing"
+          ]
+        },
+        {
+          "construct": "repetition",
+          "evidence": [],
+          "metric_id": "repetition.local_content_token_ratio",
+          "sample_size": 1831,
+          "scope": "document",
+          "scope_id": "doc-30a593ffefc5",
+          "unit": "ratio",
+          "value": 0.0781,
+          "version": "0.1",
+          "warnings": [
+            "repetition may be rhetorical or thematic; review evidence before editing"
+          ]
+        },
+        {
+          "construct": "readability",
+          "evidence": [],
+          "metric_id": "readability.flesch_reading_ease",
+          "sample_size": 3966,
+          "scope": "document",
+          "scope_id": "doc-30a593ffefc5",
+          "unit": "score",
+          "value": 78.1709,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "readability",
+          "evidence": [],
+          "metric_id": "readability.flesch_kincaid_grade",
+          "sample_size": 3966,
+          "scope": "document",
+          "scope_id": "doc-30a593ffefc5",
+          "unit": "grade",
+          "value": 6.855,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "readability",
+          "evidence": [],
+          "metric_id": "readability.coleman_liau_index",
+          "sample_size": 3966,
+          "scope": "document",
+          "scope_id": "doc-30a593ffefc5",
+          "unit": "grade",
+          "value": 6.5614,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "readability",
+          "evidence": [],
+          "metric_id": "readability.automated_readability_index",
+          "sample_size": 3966,
+          "scope": "document",
+          "scope_id": "doc-30a593ffefc5",
+          "unit": "grade",
+          "value": 6.846,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "readability",
+          "evidence": [],
+          "metric_id": "readability.smog_index",
+          "sample_size": 219,
+          "scope": "document",
+          "scope_id": "doc-30a593ffefc5",
+          "unit": "grade",
+          "value": 8.4642,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "syntactic_variety",
+          "evidence": [],
+          "metric_id": "syntax.clause_marker_rate",
+          "sample_size": 3966,
+          "scope": "document",
+          "scope_id": "doc-30a593ffefc5",
+          "unit": "markers/100 tokens",
+          "value": 11.5229,
+          "version": "0.1",
+          "warnings": [
+            "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+          ]
+        },
+        {
+          "construct": "syntactic_variety",
+          "evidence": [],
+          "metric_id": "syntax.subordinate_marker_rate",
+          "sample_size": 3966,
+          "scope": "document",
+          "scope_id": "doc-30a593ffefc5",
+          "unit": "markers/100 tokens",
+          "value": 3.6561,
+          "version": "0.1",
+          "warnings": [
+            "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+          ]
+        },
+        {
+          "construct": "syntactic_variety",
+          "evidence": [
+            {
+              "end": 233,
+              "excerpt": "He was fat and bunchy, as a rabbit should be; his coat was spotted brown and white, he had real thread whiskers, and his ears were lined with pink sateen.",
+              "paragraph_id": "p0009",
+              "scope": "paragraph",
+              "scope_id": "p0009",
+              "start": 79
+            },
+            {
+              "end": 413,
+              "excerpt": "For at least two hours the Boy loved him, and then Aunts and Uncles came to dinner, and there was a great rustling of tissue paper and unwrapping of parcels, and in the excitement…",
+              "paragraph_id": "p0010",
+              "scope": "paragraph",
+              "scope_id": "p0010",
+              "start": 163
+            },
+            {
+              "end": 801,
+              "excerpt": "The Rabbit could not claim to be a model of anything, for he didn't know that real rabbits existed; he thought they were all stuffed with sawdust like himself, and he understood t…",
+              "paragraph_id": "p0012",
+              "scope": "paragraph",
+              "scope_id": "p0012",
+              "start": 540
+            },
+            {
+              "end": 974,
+              "excerpt": "Even Timothy, the jointed wooden lion, who was made by the disabled soldiers, and should have had broader views, put on airs and pretended he was connected with Government.",
+              "paragraph_id": "p0012",
+              "scope": "paragraph",
+              "scope_id": "p0012",
+              "start": 802
+            },
+            {
+              "end": 237,
+              "excerpt": "He was so old that his brown coat was bald in patches and showed the seams underneath, and most of the hairs in his tail had been pulled out to string bead necklaces.",
+              "paragraph_id": "p0013",
+              "scope": "paragraph",
+              "scope_id": "p0013",
+              "start": 71
+            }
+          ],
+          "metric_id": "syntax.passive_sentence_ratio",
+          "sample_size": 233,
+          "scope": "document",
+          "scope_id": "doc-30a593ffefc5",
+          "unit": "ratio",
+          "value": 0.0515,
+          "version": "0.1",
+          "warnings": [
+            "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+          ]
+        },
+        {
+          "construct": "syntactic_variety",
+          "evidence": [],
+          "metric_id": "syntax.sentence_opener_diversity",
+          "sample_size": 233,
+          "scope": "document",
+          "scope_id": "doc-30a593ffefc5",
+          "unit": "ratio",
+          "value": 0.309,
+          "version": "0.1",
+          "warnings": [
+            "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+          ]
+        },
+        {
+          "construct": "syntactic_variety",
+          "evidence": [],
+          "metric_id": "syntax.question_sentence_ratio",
+          "sample_size": 233,
+          "scope": "document",
+          "scope_id": "doc-30a593ffefc5",
+          "unit": "ratio",
+          "value": 0.0644,
+          "version": "0.1",
+          "warnings": [
+            "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+          ]
+        },
+        {
+          "construct": "syntactic_variety",
+          "evidence": [],
+          "metric_id": "syntax.exclamation_sentence_ratio",
+          "sample_size": 233,
+          "scope": "document",
+          "scope_id": "doc-30a593ffefc5",
+          "unit": "ratio",
+          "value": 0.1888,
+          "version": "0.1",
+          "warnings": [
+            "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+          ]
+        },
+        {
+          "construct": "syntactic_variety",
+          "evidence": [],
+          "metric_id": "syntax.comma_per_sentence",
+          "sample_size": 233,
+          "scope": "document",
+          "scope_id": "doc-30a593ffefc5",
+          "unit": "commas/sentence",
+          "value": 1.0815,
+          "version": "0.1",
+          "warnings": [
+            "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+          ]
+        },
+        {
+          "construct": "syntactic_variety",
+          "evidence": [],
+          "metric_id": "syntax.adverb_rate",
+          "sample_size": 3966,
+          "scope": "document",
+          "scope_id": "doc-30a593ffefc5",
+          "unit": "tokens/100 tokens",
+          "value": 0.6808,
+          "version": "0.1",
+          "warnings": [
+            "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "heading": "",
+          "id": "s001",
+          "metrics": [
+            {
+              "construct": "text_length_and_rhythm",
+              "evidence": [],
+              "metric_id": "sentence.count",
+              "sample_size": 233,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "sentences",
+              "value": 233,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "text_length_and_rhythm",
+              "evidence": [],
+              "metric_id": "sentence.length.mean",
+              "sample_size": 233,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "tokens/sentence",
+              "value": 17.0215,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "text_length_and_rhythm",
+              "evidence": [],
+              "metric_id": "sentence.length.median",
+              "sample_size": 233,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "tokens/sentence",
+              "value": 14.0,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "text_length_and_rhythm",
+              "evidence": [],
+              "metric_id": "sentence.length.stdev",
+              "sample_size": 233,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "tokens",
+              "value": 12.3939,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "text_length_and_rhythm",
+              "evidence": [],
+              "metric_id": "sentence.length.percentiles",
+              "sample_size": 233,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "tokens",
+              "value": {
+                "p10": 4.0,
+                "p25": 7.0,
+                "p75": 25.0,
+                "p90": 33.0
+              },
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "text_length_and_rhythm",
+              "evidence": [],
+              "metric_id": "sentence.length.histogram",
+              "sample_size": 233,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "sentences",
+              "value": {
+                "0-5": 39,
+                "11-15": 25,
+                "16-20": 27,
+                "21-25": 24,
+                "26-30": 29,
+                "31-40": 16,
+                "41+": 13,
+                "6-10": 60
+              },
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "text_length_and_rhythm",
+              "evidence": [],
+              "metric_id": "sentence.length.cv",
+              "sample_size": 233,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "ratio",
+              "value": 0.7281,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "paragraph_structure",
+              "evidence": [],
+              "metric_id": "paragraph.count",
+              "sample_size": 96,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "paragraphs",
+              "value": 96,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "paragraph_structure",
+              "evidence": [],
+              "metric_id": "paragraph.sentence_count.mean",
+              "sample_size": 96,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "sentences/paragraph",
+              "value": 2.4271,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "paragraph_structure",
+              "evidence": [],
+              "metric_id": "paragraph.word_count.mean",
+              "sample_size": 96,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "tokens/paragraph",
+              "value": 41.3125,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "paragraph_structure",
+              "evidence": [],
+              "metric_id": "paragraph.dialogue_tagged_ratio",
+              "sample_size": 96,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "ratio",
+              "value": 0.375,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "paragraph_structure",
+              "evidence": [],
+              "metric_id": "dialogue.character_ratio",
+              "sample_size": 96,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "ratio",
+              "value": 0.1373,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "lexical_variety",
+              "evidence": [],
+              "metric_id": "lexical.token_count",
+              "sample_size": 3966,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "tokens",
+              "value": 3966,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "lexical_variety",
+              "evidence": [],
+              "metric_id": "lexical.type_count",
+              "sample_size": 892,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "types",
+              "value": 892,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "lexical_variety",
+              "evidence": [],
+              "metric_id": "lexical.type_token_ratio",
+              "sample_size": 3966,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "ratio",
+              "value": 0.2249,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "lexical_variety",
+              "evidence": [],
+              "metric_id": "lexical.mattr",
+              "sample_size": 3966,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "ratio",
+              "value": 0.7782,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "lexical_variety",
+              "evidence": [],
+              "metric_id": "lexical.mtld",
+              "sample_size": 3966,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "tokens/factor",
+              "value": 70.5723,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "lexical_variety",
+              "evidence": [],
+              "metric_id": "lexical.hapax_ratio",
+              "sample_size": 3966,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "ratio",
+              "value": 0.1228,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "repetition",
+              "evidence": [],
+              "metric_id": "repetition.repeated_content_word_types",
+              "sample_size": 1831,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "types",
+              "value": 306,
+              "version": "0.1",
+              "warnings": [
+                "repetition may be rhetorical or thematic; review evidence before editing"
+              ]
+            },
+            {
+              "construct": "repetition",
+              "evidence": [
+                {
+                  "end": 20,
+                  "excerpt": "THE Velveteen Rabbit",
+                  "paragraph_id": "p0002",
+                  "scope": "paragraph",
+                  "scope_id": "p0002",
+                  "start": 14
+                },
+                {
+                  "end": 1007,
+                  "excerpt": "h Government. Between them all the poor little Rabbit was made to feel himself very in",
+                  "paragraph_id": "p0012",
+                  "scope": "paragraph",
+                  "scope_id": "p0012",
+                  "start": 1001
+                },
+                {
+                  "end": 193,
+                  "excerpt": "best of all. For at least two hours the Boy loved him, and then Aunts and Uncles ca",
+                  "paragraph_id": "p0010",
+                  "scope": "paragraph",
+                  "scope_id": "p0010",
+                  "start": 190
+                },
+                {
+                  "end": 23,
+                  "excerpt": "OR HOW TOYS BECOME REAL",
+                  "paragraph_id": "p0003",
+                  "scope": "paragraph",
+                  "scope_id": "p0003",
+                  "start": 19
+                },
+                {
+                  "end": 35,
+                  "excerpt": "\"Real isn't how you are made,\" said the Skin Horse. \"It's a thing that happ",
+                  "paragraph_id": "p0015",
+                  "scope": "paragraph",
+                  "scope_id": "p0015",
+                  "start": 31
+                },
+                {
+                  "end": 690,
+                  "excerpt": "ught they were all stuffed with sawdust like himself, and he understood that sawdust",
+                  "paragraph_id": "p0012",
+                  "scope": "paragraph",
+                  "scope_id": "p0012",
+                  "start": 686
+                },
+                {
+                  "end": 10,
+                  "excerpt": "For a long time he lived in the toy cupboard or on",
+                  "paragraph_id": "p0012",
+                  "scope": "paragraph",
+                  "scope_id": "p0012",
+                  "start": 6
+                },
+                {
+                  "end": 80,
+                  "excerpt": "upboard or on the nursery floor, and no one thought very much about him. He was nat",
+                  "paragraph_id": "p0012",
+                  "scope": "paragraph",
+                  "scope_id": "p0012",
+                  "start": 77
+                },
+                {
+                  "end": 60,
+                  "excerpt": "g The Skin Horse Tells His Story Spring Time Summer Days Anxious Times The Fairy Flo",
+                  "paragraph_id": "p0008",
+                  "scope": "paragraph",
+                  "scope_id": "p0008",
+                  "start": 56
+                },
+                {
+                  "end": 13,
+                  "excerpt": "THE Velveteen Rabbit",
+                  "paragraph_id": "p0002",
+                  "scope": "paragraph",
+                  "scope_id": "p0002",
+                  "start": 4
+                }
+              ],
+              "metric_id": "repetition.top_content_words",
+              "sample_size": 1831,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "word-count list",
+              "value": [
+                {
+                  "count": 63,
+                  "word": "rabbit"
+                },
+                {
+                  "count": 38,
+                  "word": "little"
+                },
+                {
+                  "count": 37,
+                  "word": "boy"
+                },
+                {
+                  "count": 34,
+                  "word": "real"
+                },
+                {
+                  "count": 28,
+                  "word": "said"
+                },
+                {
+                  "count": 24,
+                  "word": "like"
+                },
+                {
+                  "count": 21,
+                  "word": "long"
+                },
+                {
+                  "count": 18,
+                  "word": "one"
+                },
+                {
+                  "count": 16,
+                  "word": "time"
+                },
+                {
+                  "count": 14,
+                  "word": "velveteen"
+                },
+                {
+                  "count": 13,
+                  "word": "horse"
+                },
+                {
+                  "count": 13,
+                  "word": "made"
+                },
+                {
+                  "count": 13,
+                  "word": "quite"
+                },
+                {
+                  "count": 13,
+                  "word": "skin"
+                },
+                {
+                  "count": 12,
+                  "word": "fairy"
+                },
+                {
+                  "count": 11,
+                  "word": "came"
+                },
+                {
+                  "count": 11,
+                  "word": "close"
+                },
+                {
+                  "count": 11,
+                  "word": "old"
+                },
+                {
+                  "count": 11,
+                  "word": "rabbits"
+                },
+                {
+                  "count": 10,
+                  "word": "bunny"
+                }
+              ],
+              "version": "0.1",
+              "warnings": [
+                "repetition may be rhetorical or thematic; review evidence before editing"
+              ]
+            },
+            {
+              "construct": "repetition",
+              "evidence": [],
+              "metric_id": "repetition.repeated_ngram_types",
+              "sample_size": 3966,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "ngram types",
+              "value": 427,
+              "version": "0.1",
+              "warnings": [
+                "repetition may be rhetorical or thematic; review evidence before editing"
+              ]
+            },
+            {
+              "construct": "repetition",
+              "evidence": [
+                {
+                  "end": 193,
+                  "excerpt": "the best of all. For at least two hours the Boy loved him, and then Aunts and Uncles ca",
+                  "paragraph_id": "p0010",
+                  "scope": "paragraph",
+                  "scope_id": "p0010",
+                  "start": 186
+                },
+                {
+                  "end": 35,
+                  "excerpt": "And so time went on, and the little Rabbit was very happy-so happy that he ",
+                  "paragraph_id": "p0028",
+                  "scope": "paragraph",
+                  "scope_id": "p0028",
+                  "start": 25
+                },
+                {
+                  "end": 1014,
+                  "excerpt": "h Government. Between them all the poor little Rabbit was made to feel himself very insignifi",
+                  "paragraph_id": "p0012",
+                  "scope": "paragraph",
+                  "scope_id": "p0012",
+                  "start": 1001
+                },
+                {
+                  "end": 42,
+                  "excerpt": "And so time went on, and the little Rabbit was very happy-so happy that he never n",
+                  "paragraph_id": "p0028",
+                  "scope": "paragraph",
+                  "scope_id": "p0028",
+                  "start": 25
+                },
+                {
+                  "end": 135,
+                  "excerpt": "late almonds and a clockwork mouse, but the Rabbit was quite the best of all. For at least",
+                  "paragraph_id": "p0010",
+                  "scope": "paragraph",
+                  "scope_id": "p0010",
+                  "start": 125
+                },
+                {
+                  "end": 32,
+                  "excerpt": "Christmas Morning The Skin Horse Tells His Story Spring Time Summer Days",
+                  "paragraph_id": "p0008",
+                  "scope": "paragraph",
+                  "scope_id": "p0008",
+                  "start": 18
+                },
+                {
+                  "end": 32,
+                  "excerpt": "Christmas Morning The Skin Horse Tells His Story Spring Time Summer Days",
+                  "paragraph_id": "p0008",
+                  "scope": "paragraph",
+                  "scope_id": "p0008",
+                  "start": 22
+                },
+                {
+                  "end": 26,
+                  "excerpt": "Christmas Morning The Skin Horse Tells His Story Spring Time Summe",
+                  "paragraph_id": "p0008",
+                  "scope": "paragraph",
+                  "scope_id": "p0008",
+                  "start": 18
+                },
+                {
+                  "end": 39,
+                  "excerpt": "\"Real isn't how you are made,\" said the Skin Horse. \"It's a thing that happens ",
+                  "paragraph_id": "p0015",
+                  "scope": "paragraph",
+                  "scope_id": "p0015",
+                  "start": 31
+                },
+                {
+                  "end": 114,
+                  "excerpt": "ave a big hop sideways and stood on his hind legs.",
+                  "paragraph_id": "p0043",
+                  "scope": "paragraph",
+                  "scope_id": "p0043",
+                  "start": 105
+                }
+              ],
+              "metric_id": "repetition.top_ngrams",
+              "sample_size": 3966,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "ngram-count list",
+              "value": [
+                {
+                  "count": 36,
+                  "n": 2,
+                  "ngram": "the boy"
+                },
+                {
+                  "count": 27,
+                  "n": 2,
+                  "ngram": "the little"
+                },
+                {
+                  "count": 26,
+                  "n": 2,
+                  "ngram": "little rabbit"
+                },
+                {
+                  "count": 23,
+                  "n": 3,
+                  "ngram": "the little rabbit"
+                },
+                {
+                  "count": 18,
+                  "n": 2,
+                  "ngram": "the rabbit"
+                },
+                {
+                  "count": 13,
+                  "n": 3,
+                  "ngram": "the skin horse"
+                },
+                {
+                  "count": 13,
+                  "n": 2,
+                  "ngram": "skin horse"
+                },
+                {
+                  "count": 13,
+                  "n": 2,
+                  "ngram": "the skin"
+                },
+                {
+                  "count": 10,
+                  "n": 2,
+                  "ngram": "said the"
+                },
+                {
+                  "count": 9,
+                  "n": 2,
+                  "ngram": "hind legs"
+                }
+              ],
+              "version": "0.1",
+              "warnings": [
+                "repetition may be rhetorical or thematic; review evidence before editing"
+              ]
+            },
+            {
+              "construct": "repetition",
+              "evidence": [],
+              "metric_id": "repetition.local_content_token_ratio",
+              "sample_size": 1831,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "ratio",
+              "value": 0.0781,
+              "version": "0.1",
+              "warnings": [
+                "repetition may be rhetorical or thematic; review evidence before editing"
+              ]
+            },
+            {
+              "construct": "readability",
+              "evidence": [],
+              "metric_id": "readability.flesch_reading_ease",
+              "sample_size": 3966,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "score",
+              "value": 78.1709,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "readability",
+              "evidence": [],
+              "metric_id": "readability.flesch_kincaid_grade",
+              "sample_size": 3966,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "grade",
+              "value": 6.855,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "readability",
+              "evidence": [],
+              "metric_id": "readability.coleman_liau_index",
+              "sample_size": 3966,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "grade",
+              "value": 6.5614,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "readability",
+              "evidence": [],
+              "metric_id": "readability.automated_readability_index",
+              "sample_size": 3966,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "grade",
+              "value": 6.846,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "readability",
+              "evidence": [],
+              "metric_id": "readability.smog_index",
+              "sample_size": 219,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "grade",
+              "value": 8.4642,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "syntactic_variety",
+              "evidence": [],
+              "metric_id": "syntax.clause_marker_rate",
+              "sample_size": 3966,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "markers/100 tokens",
+              "value": 11.5229,
+              "version": "0.1",
+              "warnings": [
+                "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+              ]
+            },
+            {
+              "construct": "syntactic_variety",
+              "evidence": [],
+              "metric_id": "syntax.subordinate_marker_rate",
+              "sample_size": 3966,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "markers/100 tokens",
+              "value": 3.6561,
+              "version": "0.1",
+              "warnings": [
+                "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+              ]
+            },
+            {
+              "construct": "syntactic_variety",
+              "evidence": [
+                {
+                  "end": 233,
+                  "excerpt": "He was fat and bunchy, as a rabbit should be; his coat was spotted brown and white, he had real thread whiskers, and his ears were lined with pink sateen.",
+                  "paragraph_id": "p0009",
+                  "scope": "paragraph",
+                  "scope_id": "p0009",
+                  "start": 79
+                },
+                {
+                  "end": 413,
+                  "excerpt": "For at least two hours the Boy loved him, and then Aunts and Uncles came to dinner, and there was a great rustling of tissue paper and unwrapping of parcels, and in the excitement…",
+                  "paragraph_id": "p0010",
+                  "scope": "paragraph",
+                  "scope_id": "p0010",
+                  "start": 163
+                },
+                {
+                  "end": 801,
+                  "excerpt": "The Rabbit could not claim to be a model of anything, for he didn't know that real rabbits existed; he thought they were all stuffed with sawdust like himself, and he understood t…",
+                  "paragraph_id": "p0012",
+                  "scope": "paragraph",
+                  "scope_id": "p0012",
+                  "start": 540
+                },
+                {
+                  "end": 974,
+                  "excerpt": "Even Timothy, the jointed wooden lion, who was made by the disabled soldiers, and should have had broader views, put on airs and pretended he was connected with Government.",
+                  "paragraph_id": "p0012",
+                  "scope": "paragraph",
+                  "scope_id": "p0012",
+                  "start": 802
+                },
+                {
+                  "end": 237,
+                  "excerpt": "He was so old that his brown coat was bald in patches and showed the seams underneath, and most of the hairs in his tail had been pulled out to string bead necklaces.",
+                  "paragraph_id": "p0013",
+                  "scope": "paragraph",
+                  "scope_id": "p0013",
+                  "start": 71
+                }
+              ],
+              "metric_id": "syntax.passive_sentence_ratio",
+              "sample_size": 233,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "ratio",
+              "value": 0.0515,
+              "version": "0.1",
+              "warnings": [
+                "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+              ]
+            },
+            {
+              "construct": "syntactic_variety",
+              "evidence": [],
+              "metric_id": "syntax.sentence_opener_diversity",
+              "sample_size": 233,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "ratio",
+              "value": 0.309,
+              "version": "0.1",
+              "warnings": [
+                "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+              ]
+            },
+            {
+              "construct": "syntactic_variety",
+              "evidence": [],
+              "metric_id": "syntax.question_sentence_ratio",
+              "sample_size": 233,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "ratio",
+              "value": 0.0644,
+              "version": "0.1",
+              "warnings": [
+                "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+              ]
+            },
+            {
+              "construct": "syntactic_variety",
+              "evidence": [],
+              "metric_id": "syntax.exclamation_sentence_ratio",
+              "sample_size": 233,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "ratio",
+              "value": 0.1888,
+              "version": "0.1",
+              "warnings": [
+                "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+              ]
+            },
+            {
+              "construct": "syntactic_variety",
+              "evidence": [],
+              "metric_id": "syntax.comma_per_sentence",
+              "sample_size": 233,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "commas/sentence",
+              "value": 1.0815,
+              "version": "0.1",
+              "warnings": [
+                "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+              ]
+            },
+            {
+              "construct": "syntactic_variety",
+              "evidence": [],
+              "metric_id": "syntax.adverb_rate",
+              "sample_size": 3966,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "tokens/100 tokens",
+              "value": 0.6808,
+              "version": "0.1",
+              "warnings": [
+                "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+              ]
+            }
+          ],
+          "order": 1,
+          "paragraph_count": 96,
+          "paragraphs": []
+        }
+      ]
+    }
+  ],
+  "manifest": {
+    "config": {
+      "analysis": {
+        "enabled_analyzers": [
+          "sentence",
+          "paragraph",
+          "lexical",
+          "repetition",
+          "readability",
+          "syntax"
+        ],
+        "excluded_metrics": []
+      },
+      "compare": {
+        "absolute_tolerance": 0.0,
+        "protected_metrics": [],
+        "relative_tolerance": 0.05
+      },
+      "lexical": {
+        "mattr_window": 50,
+        "mtld_threshold": 0.72,
+        "top_content_words": 20
+      },
+      "project": {
+        "language": "en",
+        "name": "eco-example",
+        "title": "The Lantern"
+      },
+      "readability": {
+        "formulas": [
+          "flesch_reading_ease",
+          "flesch_kincaid_grade",
+          "coleman_liau_index",
+          "automated_readability_index",
+          "smog_index"
+        ],
+        "min_words": 30
+      },
+      "repetition": {
+        "max_examples": 10,
+        "ngram_max": 3,
+        "ngram_min": 2,
+        "ngram_min_count": 2,
+        "window_tokens": 30
+      },
+      "report": {
+        "include_paragraph_results": false,
+        "include_section_results": true
+      },
+      "segmentation": {
+        "sentence_splitter": "rule_based",
+        "split_chapters": true
+      }
+    },
+    "config_hash": "1c4699c93b308905727effbfdc11648acb5b26b5285ab26fa3ecc3bdb9f0d67e",
+    "dependency_versions": {
+      "eco": "0.1.0",
+      "implementation": "CPython",
+      "python": "3.14.10",
+      "runtime_dependencies": "standard library only"
+    },
+    "eco_version": "0.1.0",
+    "enabled_analyzers": [
+      "sentence",
+      "paragraph",
+      "lexical",
+      "repetition",
+      "readability",
+      "syntax"
+    ],
+    "excluded_metrics": [],
+    "input_hash": "08f6fcc7ad1e02f5b4191e94b3eabff6a52f427975448987e91d82ecb24b04bd",
+    "inputs": [
+      {
+        "bytes": 42222,
+        "document_id": null,
+        "path": "11757.txt",
+        "sha256": "01c84466faf26379e7b49f364d2452d14da26fcbc9378d751b5caf3cf2580bfb"
+      }
+    ],
+    "language": "en",
+    "resources": {
+      "pos_tagger": "not enabled (conservative syntax heuristics in v0.1)",
+      "readability_syllables": "heuristic English counter",
+      "sentence_splitter": "rule_based"
+    },
+    "schema_version": "0.1",
+    "timestamp": "2026-12-17T21:20:56Z"
+  },
+  "schema_version": "0.1",
+  "warnings": []
+}

@@ -1,0 +1,1749 @@
+{
+  "documents": [
+    {
+      "document": {
+        "author": "Herman Melville",
+        "edition": null,
+        "id": "doc-560fab647d73",
+        "language": "en",
+        "license": "Public-domain text via Project Gutenberg; verify local jurisdiction and terms before redistribution.",
+        "metadata": {
+          "author": "Herman Melville",
+          "credits": "Project Gutenberg volunteers and Blackmask Online",
+          "encoding": "utf-8",
+          "gutenberg_id": "8118",
+          "gutenberg_language": "English",
+          "license": "Public-domain text via Project Gutenberg; verify local jurisdiction and terms before redistribution.",
+          "provenance": "Project Gutenberg eBook #8118",
+          "release_date": "May 1, 2005 [eBook #8118]",
+          "source_format": "gutenberg",
+          "title": "Redburn. His First Voyage"
+        },
+        "paragraph_count": 1789,
+        "provenance": "Project Gutenberg eBook #8118",
+        "section_count": 1,
+        "source": "8118.txt",
+        "title": "Redburn. His First Voyage",
+        "token_count": 118973
+      },
+      "metrics": [
+        {
+          "construct": "text_length_and_rhythm",
+          "evidence": [],
+          "metric_id": "sentence.count",
+          "sample_size": 3989,
+          "scope": "document",
+          "scope_id": "doc-560fab647d73",
+          "unit": "sentences",
+          "value": 3989,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "text_length_and_rhythm",
+          "evidence": [],
+          "metric_id": "sentence.length.mean",
+          "sample_size": 3989,
+          "scope": "document",
+          "scope_id": "doc-560fab647d73",
+          "unit": "tokens/sentence",
+          "value": 29.8253,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "text_length_and_rhythm",
+          "evidence": [],
+          "metric_id": "sentence.length.median",
+          "sample_size": 3989,
+          "scope": "document",
+          "scope_id": "doc-560fab647d73",
+          "unit": "tokens/sentence",
+          "value": 27.0,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "text_length_and_rhythm",
+          "evidence": [],
+          "metric_id": "sentence.length.stdev",
+          "sample_size": 3989,
+          "scope": "document",
+          "scope_id": "doc-560fab647d73",
+          "unit": "tokens",
+          "value": 20.7478,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "text_length_and_rhythm",
+          "evidence": [],
+          "metric_id": "sentence.length.percentiles",
+          "sample_size": 3989,
+          "scope": "document",
+          "scope_id": "doc-560fab647d73",
+          "unit": "tokens",
+          "value": {
+            "p10": 7.0,
+            "p25": 15.0,
+            "p75": 39.0,
+            "p90": 54.0
+          },
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "text_length_and_rhythm",
+          "evidence": [],
+          "metric_id": "sentence.length.histogram",
+          "sample_size": 3989,
+          "scope": "document",
+          "scope_id": "doc-560fab647d73",
+          "unit": "sentences",
+          "value": {
+            "0-5": 267,
+            "11-15": 396,
+            "16-20": 443,
+            "21-25": 446,
+            "26-30": 466,
+            "31-40": 711,
+            "41+": 914,
+            "6-10": 346
+          },
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "text_length_and_rhythm",
+          "evidence": [],
+          "metric_id": "sentence.length.cv",
+          "sample_size": 3989,
+          "scope": "document",
+          "scope_id": "doc-560fab647d73",
+          "unit": "ratio",
+          "value": 0.6956,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "paragraph_structure",
+          "evidence": [],
+          "metric_id": "paragraph.count",
+          "sample_size": 1789,
+          "scope": "document",
+          "scope_id": "doc-560fab647d73",
+          "unit": "paragraphs",
+          "value": 1789,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "paragraph_structure",
+          "evidence": [],
+          "metric_id": "paragraph.sentence_count.mean",
+          "sample_size": 1789,
+          "scope": "document",
+          "scope_id": "doc-560fab647d73",
+          "unit": "sentences/paragraph",
+          "value": 2.2297,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "paragraph_structure",
+          "evidence": [],
+          "metric_id": "paragraph.word_count.mean",
+          "sample_size": 1789,
+          "scope": "document",
+          "scope_id": "doc-560fab647d73",
+          "unit": "tokens/paragraph",
+          "value": 66.5025,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "paragraph_structure",
+          "evidence": [],
+          "metric_id": "paragraph.dialogue_tagged_ratio",
+          "sample_size": 1789,
+          "scope": "document",
+          "scope_id": "doc-560fab647d73",
+          "unit": "ratio",
+          "value": 0.1699,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "paragraph_structure",
+          "evidence": [],
+          "metric_id": "dialogue.character_ratio",
+          "sample_size": 1789,
+          "scope": "document",
+          "scope_id": "doc-560fab647d73",
+          "unit": "ratio",
+          "value": 0.0696,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "lexical_variety",
+          "evidence": [],
+          "metric_id": "lexical.token_count",
+          "sample_size": 118973,
+          "scope": "document",
+          "scope_id": "doc-560fab647d73",
+          "unit": "tokens",
+          "value": 118973,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "lexical_variety",
+          "evidence": [],
+          "metric_id": "lexical.type_count",
+          "sample_size": 12157,
+          "scope": "document",
+          "scope_id": "doc-560fab647d73",
+          "unit": "types",
+          "value": 12157,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "lexical_variety",
+          "evidence": [],
+          "metric_id": "lexical.type_token_ratio",
+          "sample_size": 118973,
+          "scope": "document",
+          "scope_id": "doc-560fab647d73",
+          "unit": "ratio",
+          "value": 0.1022,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "lexical_variety",
+          "evidence": [],
+          "metric_id": "lexical.mattr",
+          "sample_size": 118973,
+          "scope": "document",
+          "scope_id": "doc-560fab647d73",
+          "unit": "ratio",
+          "value": 0.812,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "lexical_variety",
+          "evidence": [],
+          "metric_id": "lexical.mtld",
+          "sample_size": 118973,
+          "scope": "document",
+          "scope_id": "doc-560fab647d73",
+          "unit": "tokens/factor",
+          "value": 97.3162,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "lexical_variety",
+          "evidence": [],
+          "metric_id": "lexical.hapax_ratio",
+          "sample_size": 118973,
+          "scope": "document",
+          "scope_id": "doc-560fab647d73",
+          "unit": "ratio",
+          "value": 0.0507,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "repetition",
+          "evidence": [],
+          "metric_id": "repetition.repeated_content_word_types",
+          "sample_size": 56547,
+          "scope": "document",
+          "scope_id": "doc-560fab647d73",
+          "unit": "types",
+          "value": 5975,
+          "version": "0.1",
+          "warnings": [
+            "repetition may be rhetorical or thematic; review evidence before editing"
+          ]
+        },
+        {
+          "construct": "repetition",
+          "evidence": [
+            {
+              "end": 862,
+              "excerpt": "T CHAPTER XII. HE GIVES SOME ACCOUNT OF ONE OF HIS SHIPMATES CALLED JACKSON CHAPTER",
+              "paragraph_id": "p0005",
+              "scope": "paragraph",
+              "scope_id": "p0005",
+              "start": 859
+            },
+            {
+              "end": 949,
+              "excerpt": "II. HE HAS A FINE DAY AT SEA, BEGINS TO LIKE IT; BUT CHANGES HIS MIND CHAPTER XIV. H",
+              "paragraph_id": "p0005",
+              "scope": "paragraph",
+              "scope_id": "p0005",
+              "start": 945
+            },
+            {
+              "end": 88,
+              "excerpt": "art, thus spoke my elder brother to me, upon the _eve_ of my departure for the seapo",
+              "paragraph_id": "p0008",
+              "scope": "paragraph",
+              "scope_id": "p0008",
+              "start": 84
+            },
+            {
+              "end": 2057,
+              "excerpt": "LY FLAT AND STUPID OVER SOME OUTLANDISH OLD GUIDE-BOOKS CHAPTER XXXI. WITH HIS PROS",
+              "paragraph_id": "p0005",
+              "scope": "paragraph",
+              "scope_id": "p0005",
+              "start": 2054
+            },
+            {
+              "end": 250,
+              "excerpt": "get.—Nay, take it; it’s of no use to me now; I can’t find it in powder any more.”",
+              "paragraph_id": "p0009",
+              "scope": "paragraph",
+              "scope_id": "p0009",
+              "start": 247
+            },
+            {
+              "end": 621,
+              "excerpt": "NCES CHAPTER IX. THE SAILORS BECOMING A LITTLE SOCIAL, REDBURN CONVERSES WITH THEM CHA",
+              "paragraph_id": "p0005",
+              "scope": "paragraph",
+              "scope_id": "p0005",
+              "start": 615
+            },
+            {
+              "end": 289,
+              "excerpt": "g and follow the traveler home. But she said the constables would take us up, if we ",
+              "paragraph_id": "p0026",
+              "scope": "paragraph",
+              "scope_id": "p0026",
+              "start": 285
+            },
+            {
+              "end": 3514,
+              "excerpt": "ER LVII. ALMOST A FAMINE CHAPTER LVIII. THOUGH THE HIGHLANDER PUTS INTO NO HARBOR AS Y",
+              "paragraph_id": "p0005",
+              "scope": "paragraph",
+              "scope_id": "p0005",
+              "start": 3508
+            },
+            {
+              "end": 101,
+              "excerpt": "isement like this, suggested volumes of thought.",
+              "paragraph_id": "p0014",
+              "scope": "paragraph",
+              "scope_id": "p0014",
+              "start": 94
+            },
+            {
+              "end": 100,
+              "excerpt": " salt water! How different such vessels must be from the wooden, one-masted, green-a",
+              "paragraph_id": "p0016",
+              "scope": "paragraph",
+              "scope_id": "p0016",
+              "start": 96
+            }
+          ],
+          "metric_id": "repetition.top_content_words",
+          "sample_size": 56547,
+          "scope": "document",
+          "scope_id": "doc-560fab647d73",
+          "unit": "word-count list",
+          "value": [
+            {
+              "count": 442,
+              "word": "one"
+            },
+            {
+              "count": 381,
+              "word": "like"
+            },
+            {
+              "count": 322,
+              "word": "upon"
+            },
+            {
+              "count": 304,
+              "word": "old"
+            },
+            {
+              "count": 283,
+              "word": "now"
+            },
+            {
+              "count": 248,
+              "word": "little"
+            },
+            {
+              "count": 235,
+              "word": "said"
+            },
+            {
+              "count": 211,
+              "word": "though"
+            },
+            {
+              "count": 209,
+              "word": "thought"
+            },
+            {
+              "count": 199,
+              "word": "must"
+            },
+            {
+              "count": 194,
+              "word": "harry"
+            },
+            {
+              "count": 194,
+              "word": "man"
+            },
+            {
+              "count": 194,
+              "word": "much"
+            },
+            {
+              "count": 193,
+              "word": "sailors"
+            },
+            {
+              "count": 191,
+              "word": "every"
+            },
+            {
+              "count": 191,
+              "word": "never"
+            },
+            {
+              "count": 190,
+              "word": "sea"
+            },
+            {
+              "count": 188,
+              "word": "time"
+            },
+            {
+              "count": 181,
+              "word": "ship"
+            },
+            {
+              "count": 178,
+              "word": "last"
+            }
+          ],
+          "version": "0.1",
+          "warnings": [
+            "repetition may be rhetorical or thematic; review evidence before editing"
+          ]
+        },
+        {
+          "construct": "repetition",
+          "evidence": [],
+          "metric_id": "repetition.repeated_ngram_types",
+          "sample_size": 118973,
+          "scope": "document",
+          "scope_id": "doc-560fab647d73",
+          "unit": "ngram types",
+          "value": 16848,
+          "version": "0.1",
+          "warnings": [
+            "repetition may be rhetorical or thematic; review evidence before editing"
+          ]
+        },
+        {
+          "construct": "repetition",
+          "evidence": [
+            {
+              "end": 1648,
+              "excerpt": ". HE BEGINS TO HOP ABOUT IN THE RIGGING LIKE A SAINT JAGO’s MONKEY CHAPTER XXV. QUARTE",
+              "paragraph_id": "p0005",
+              "scope": "paragraph",
+              "scope_id": "p0005",
+              "start": 1642
+            },
+            {
+              "end": 1802,
+              "excerpt": "R XXVII. HE GETS A PEEP AT IRELAND, AND AT LAST ARRIVES AT LIVERPOOL CHAPTER XXVIII. HE",
+              "paragraph_id": "p0005",
+              "scope": "paragraph",
+              "scope_id": "p0005",
+              "start": 1795
+            },
+            {
+              "end": 865,
+              "excerpt": "T CHAPTER XII. HE GIVES SOME ACCOUNT OF ONE OF HIS SHIPMATES CALLED JACKSON CHAPTER XI",
+              "paragraph_id": "p0005",
+              "scope": "paragraph",
+              "scope_id": "p0005",
+              "start": 859
+            },
+            {
+              "end": 1039,
+              "excerpt": "HE CONTEMPLATES MAKING A SOCIAL CALL ON THE CAPTAIN IN HIS CABIN CHAPTER XV. THE MELANCHOLY",
+              "paragraph_id": "p0005",
+              "scope": "paragraph",
+              "scope_id": "p0005",
+              "start": 1028
+            },
+            {
+              "end": 621,
+              "excerpt": "IENCES CHAPTER IX. THE SAILORS BECOMING A LITTLE SOCIAL, REDBURN CONVERSES WITH THEM CHA",
+              "paragraph_id": "p0005",
+              "scope": "paragraph",
+              "scope_id": "p0005",
+              "start": 613
+            },
+            {
+              "end": 603,
+              "excerpt": "ME OTHER OF HIS EXPERIENCES CHAPTER IX. THE SAILORS BECOMING A LITTLE SOCIAL, REDBURN CONVE",
+              "paragraph_id": "p0005",
+              "scope": "paragraph",
+              "scope_id": "p0005",
+              "start": 592
+            },
+            {
+              "end": 277,
+              "excerpt": "ove the high bulwarks. I remembered how I thought of their crossing the great ocean; and ",
+              "paragraph_id": "p0022",
+              "scope": "paragraph",
+              "scope_id": "p0022",
+              "start": 268
+            },
+            {
+              "end": 532,
+              "excerpt": "named. Upon the decease of the Senator, the ship was returned to the donor.",
+              "paragraph_id": "p0037",
+              "scope": "paragraph",
+              "scope_id": "p0037",
+              "start": 524
+            },
+            {
+              "end": 92,
+              "excerpt": "art, thus spoke my elder brother to me, upon the _eve_ of my departure for the seaport.",
+              "paragraph_id": "p0008",
+              "scope": "paragraph",
+              "scope_id": "p0008",
+              "start": 84
+            },
+            {
+              "end": 267,
+              "excerpt": "g beforehand; the river sloops were not used to make such prospective announcements.",
+              "paragraph_id": "p0018",
+              "scope": "paragraph",
+              "scope_id": "p0018",
+              "start": 260
+            }
+          ],
+          "metric_id": "repetition.top_ngrams",
+          "sample_size": 118973,
+          "scope": "document",
+          "scope_id": "doc-560fab647d73",
+          "unit": "ngram-count list",
+          "value": [
+            {
+              "count": 139,
+              "n": 2,
+              "ngram": "like a"
+            },
+            {
+              "count": 125,
+              "n": 2,
+              "ngram": "at last"
+            },
+            {
+              "count": 121,
+              "n": 2,
+              "ngram": "one of"
+            },
+            {
+              "count": 107,
+              "n": 2,
+              "ngram": "the captain"
+            },
+            {
+              "count": 104,
+              "n": 2,
+              "ngram": "a little"
+            },
+            {
+              "count": 103,
+              "n": 2,
+              "ngram": "the sailors"
+            },
+            {
+              "count": 98,
+              "n": 2,
+              "ngram": "i thought"
+            },
+            {
+              "count": 98,
+              "n": 2,
+              "ngram": "the ship"
+            },
+            {
+              "count": 84,
+              "n": 2,
+              "ngram": "upon the"
+            },
+            {
+              "count": 84,
+              "n": 2,
+              "ngram": "used to"
+            }
+          ],
+          "version": "0.1",
+          "warnings": [
+            "repetition may be rhetorical or thematic; review evidence before editing"
+          ]
+        },
+        {
+          "construct": "repetition",
+          "evidence": [],
+          "metric_id": "repetition.local_content_token_ratio",
+          "sample_size": 56547,
+          "scope": "document",
+          "scope_id": "doc-560fab647d73",
+          "unit": "ratio",
+          "value": 0.0419,
+          "version": "0.1",
+          "warnings": [
+            "repetition may be rhetorical or thematic; review evidence before editing"
+          ]
+        },
+        {
+          "construct": "readability",
+          "evidence": [],
+          "metric_id": "readability.flesch_reading_ease",
+          "sample_size": 118938,
+          "scope": "document",
+          "scope_id": "doc-560fab647d73",
+          "unit": "score",
+          "value": 55.0501,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "readability",
+          "evidence": [],
+          "metric_id": "readability.flesch_kincaid_grade",
+          "sample_size": 118938,
+          "scope": "document",
+          "scope_id": "doc-560fab647d73",
+          "unit": "grade",
+          "value": 13.2977,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "readability",
+          "evidence": [],
+          "metric_id": "readability.coleman_liau_index",
+          "sample_size": 118938,
+          "scope": "document",
+          "scope_id": "doc-560fab647d73",
+          "unit": "grade",
+          "value": 8.729,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "readability",
+          "evidence": [],
+          "metric_id": "readability.automated_readability_index",
+          "sample_size": 118938,
+          "scope": "document",
+          "scope_id": "doc-560fab647d73",
+          "unit": "grade",
+          "value": 14.5128,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "readability",
+          "evidence": [],
+          "metric_id": "readability.smog_index",
+          "sample_size": 3829,
+          "scope": "document",
+          "scope_id": "doc-560fab647d73",
+          "unit": "grade",
+          "value": 13.0677,
+          "version": "0.1",
+          "warnings": []
+        },
+        {
+          "construct": "syntactic_variety",
+          "evidence": [],
+          "metric_id": "syntax.clause_marker_rate",
+          "sample_size": 118973,
+          "scope": "document",
+          "scope_id": "doc-560fab647d73",
+          "unit": "markers/100 tokens",
+          "value": 10.8235,
+          "version": "0.1",
+          "warnings": [
+            "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+          ]
+        },
+        {
+          "construct": "syntactic_variety",
+          "evidence": [],
+          "metric_id": "syntax.subordinate_marker_rate",
+          "sample_size": 118973,
+          "scope": "document",
+          "scope_id": "doc-560fab647d73",
+          "unit": "markers/100 tokens",
+          "value": 4.19,
+          "version": "0.1",
+          "warnings": [
+            "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+          ]
+        },
+        {
+          "construct": "syntactic_variety",
+          "evidence": [
+            {
+              "end": 439,
+              "excerpt": "HE IS INITIATED IN THE BUSINESS OF CLEANING OUT THE PIG-PEN, AND SLUSHING DOWN THE TOP-MAST CHAPTER VII.",
+              "paragraph_id": "p0005",
+              "scope": "paragraph",
+              "scope_id": "p0005",
+              "start": 335
+            },
+            {
+              "end": 21,
+              "excerpt": "I was then but a boy.",
+              "paragraph_id": "p0010",
+              "scope": "paragraph",
+              "scope_id": "p0010",
+              "start": 0
+            },
+            {
+              "end": 304,
+              "excerpt": "Fifteen whole days beforehand; think of that; what an important voyage it must be, that the time of sailing was fixed upon so long beforehand; the river sloops were not used to ma…",
+              "paragraph_id": "p0018",
+              "scope": "paragraph",
+              "scope_id": "p0018",
+              "start": 91
+            },
+            {
+              "end": 202,
+              "excerpt": "All these my imaginations were wonderfully assisted by certain shadowy reminiscences of wharves, and warehouses, and shipping, with which a residence in a seaport during early chi…",
+              "paragraph_id": "p0021",
+              "scope": "paragraph",
+              "scope_id": "p0021",
+              "start": 0
+            },
+            {
+              "end": 698,
+              "excerpt": "Indeed, during my early life, most of my thoughts of the sea were connected with the land; but with fine old lands, full of mossy cathedrals and churches, and long, narrow, crooke…",
+              "paragraph_id": "p0023",
+              "scope": "paragraph",
+              "scope_id": "p0023",
+              "start": 460
+            }
+          ],
+          "metric_id": "syntax.passive_sentence_ratio",
+          "sample_size": 3989,
+          "scope": "document",
+          "scope_id": "doc-560fab647d73",
+          "unit": "ratio",
+          "value": 0.1554,
+          "version": "0.1",
+          "warnings": [
+            "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+          ]
+        },
+        {
+          "construct": "syntactic_variety",
+          "evidence": [],
+          "metric_id": "syntax.sentence_opener_diversity",
+          "sample_size": 3989,
+          "scope": "document",
+          "scope_id": "doc-560fab647d73",
+          "unit": "ratio",
+          "value": 0.1193,
+          "version": "0.1",
+          "warnings": [
+            "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+          ]
+        },
+        {
+          "construct": "syntactic_variety",
+          "evidence": [],
+          "metric_id": "syntax.question_sentence_ratio",
+          "sample_size": 3989,
+          "scope": "document",
+          "scope_id": "doc-560fab647d73",
+          "unit": "ratio",
+          "value": 0.0755,
+          "version": "0.1",
+          "warnings": [
+            "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+          ]
+        },
+        {
+          "construct": "syntactic_variety",
+          "evidence": [],
+          "metric_id": "syntax.exclamation_sentence_ratio",
+          "sample_size": 3989,
+          "scope": "document",
+          "scope_id": "doc-560fab647d73",
+          "unit": "ratio",
+          "value": 0.0722,
+          "version": "0.1",
+          "warnings": [
+            "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+          ]
+        },
+        {
+          "construct": "syntactic_variety",
+          "evidence": [],
+          "metric_id": "syntax.comma_per_sentence",
+          "sample_size": 3989,
+          "scope": "document",
+          "scope_id": "doc-560fab647d73",
+          "unit": "commas/sentence",
+          "value": 2.8513,
+          "version": "0.1",
+          "warnings": [
+            "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+          ]
+        },
+        {
+          "construct": "syntactic_variety",
+          "evidence": [],
+          "metric_id": "syntax.adverb_rate",
+          "sample_size": 118973,
+          "scope": "document",
+          "scope_id": "doc-560fab647d73",
+          "unit": "tokens/100 tokens",
+          "value": 0.9876,
+          "version": "0.1",
+          "warnings": [
+            "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "heading": "",
+          "id": "s001",
+          "metrics": [
+            {
+              "construct": "text_length_and_rhythm",
+              "evidence": [],
+              "metric_id": "sentence.count",
+              "sample_size": 3989,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "sentences",
+              "value": 3989,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "text_length_and_rhythm",
+              "evidence": [],
+              "metric_id": "sentence.length.mean",
+              "sample_size": 3989,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "tokens/sentence",
+              "value": 29.8253,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "text_length_and_rhythm",
+              "evidence": [],
+              "metric_id": "sentence.length.median",
+              "sample_size": 3989,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "tokens/sentence",
+              "value": 27.0,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "text_length_and_rhythm",
+              "evidence": [],
+              "metric_id": "sentence.length.stdev",
+              "sample_size": 3989,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "tokens",
+              "value": 20.7478,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "text_length_and_rhythm",
+              "evidence": [],
+              "metric_id": "sentence.length.percentiles",
+              "sample_size": 3989,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "tokens",
+              "value": {
+                "p10": 7.0,
+                "p25": 15.0,
+                "p75": 39.0,
+                "p90": 54.0
+              },
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "text_length_and_rhythm",
+              "evidence": [],
+              "metric_id": "sentence.length.histogram",
+              "sample_size": 3989,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "sentences",
+              "value": {
+                "0-5": 267,
+                "11-15": 396,
+                "16-20": 443,
+                "21-25": 446,
+                "26-30": 466,
+                "31-40": 711,
+                "41+": 914,
+                "6-10": 346
+              },
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "text_length_and_rhythm",
+              "evidence": [],
+              "metric_id": "sentence.length.cv",
+              "sample_size": 3989,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "ratio",
+              "value": 0.6956,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "paragraph_structure",
+              "evidence": [],
+              "metric_id": "paragraph.count",
+              "sample_size": 1789,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "paragraphs",
+              "value": 1789,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "paragraph_structure",
+              "evidence": [],
+              "metric_id": "paragraph.sentence_count.mean",
+              "sample_size": 1789,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "sentences/paragraph",
+              "value": 2.2297,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "paragraph_structure",
+              "evidence": [],
+              "metric_id": "paragraph.word_count.mean",
+              "sample_size": 1789,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "tokens/paragraph",
+              "value": 66.5025,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "paragraph_structure",
+              "evidence": [],
+              "metric_id": "paragraph.dialogue_tagged_ratio",
+              "sample_size": 1789,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "ratio",
+              "value": 0.1699,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "paragraph_structure",
+              "evidence": [],
+              "metric_id": "dialogue.character_ratio",
+              "sample_size": 1789,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "ratio",
+              "value": 0.0696,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "lexical_variety",
+              "evidence": [],
+              "metric_id": "lexical.token_count",
+              "sample_size": 118973,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "tokens",
+              "value": 118973,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "lexical_variety",
+              "evidence": [],
+              "metric_id": "lexical.type_count",
+              "sample_size": 12157,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "types",
+              "value": 12157,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "lexical_variety",
+              "evidence": [],
+              "metric_id": "lexical.type_token_ratio",
+              "sample_size": 118973,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "ratio",
+              "value": 0.1022,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "lexical_variety",
+              "evidence": [],
+              "metric_id": "lexical.mattr",
+              "sample_size": 118973,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "ratio",
+              "value": 0.812,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "lexical_variety",
+              "evidence": [],
+              "metric_id": "lexical.mtld",
+              "sample_size": 118973,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "tokens/factor",
+              "value": 97.3162,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "lexical_variety",
+              "evidence": [],
+              "metric_id": "lexical.hapax_ratio",
+              "sample_size": 118973,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "ratio",
+              "value": 0.0507,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "repetition",
+              "evidence": [],
+              "metric_id": "repetition.repeated_content_word_types",
+              "sample_size": 56547,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "types",
+              "value": 5975,
+              "version": "0.1",
+              "warnings": [
+                "repetition may be rhetorical or thematic; review evidence before editing"
+              ]
+            },
+            {
+              "construct": "repetition",
+              "evidence": [
+                {
+                  "end": 862,
+                  "excerpt": "T CHAPTER XII. HE GIVES SOME ACCOUNT OF ONE OF HIS SHIPMATES CALLED JACKSON CHAPTER",
+                  "paragraph_id": "p0005",
+                  "scope": "paragraph",
+                  "scope_id": "p0005",
+                  "start": 859
+                },
+                {
+                  "end": 949,
+                  "excerpt": "II. HE HAS A FINE DAY AT SEA, BEGINS TO LIKE IT; BUT CHANGES HIS MIND CHAPTER XIV. H",
+                  "paragraph_id": "p0005",
+                  "scope": "paragraph",
+                  "scope_id": "p0005",
+                  "start": 945
+                },
+                {
+                  "end": 88,
+                  "excerpt": "art, thus spoke my elder brother to me, upon the _eve_ of my departure for the seapo",
+                  "paragraph_id": "p0008",
+                  "scope": "paragraph",
+                  "scope_id": "p0008",
+                  "start": 84
+                },
+                {
+                  "end": 2057,
+                  "excerpt": "LY FLAT AND STUPID OVER SOME OUTLANDISH OLD GUIDE-BOOKS CHAPTER XXXI. WITH HIS PROS",
+                  "paragraph_id": "p0005",
+                  "scope": "paragraph",
+                  "scope_id": "p0005",
+                  "start": 2054
+                },
+                {
+                  "end": 250,
+                  "excerpt": "get.—Nay, take it; it’s of no use to me now; I can’t find it in powder any more.”",
+                  "paragraph_id": "p0009",
+                  "scope": "paragraph",
+                  "scope_id": "p0009",
+                  "start": 247
+                },
+                {
+                  "end": 621,
+                  "excerpt": "NCES CHAPTER IX. THE SAILORS BECOMING A LITTLE SOCIAL, REDBURN CONVERSES WITH THEM CHA",
+                  "paragraph_id": "p0005",
+                  "scope": "paragraph",
+                  "scope_id": "p0005",
+                  "start": 615
+                },
+                {
+                  "end": 289,
+                  "excerpt": "g and follow the traveler home. But she said the constables would take us up, if we ",
+                  "paragraph_id": "p0026",
+                  "scope": "paragraph",
+                  "scope_id": "p0026",
+                  "start": 285
+                },
+                {
+                  "end": 3514,
+                  "excerpt": "ER LVII. ALMOST A FAMINE CHAPTER LVIII. THOUGH THE HIGHLANDER PUTS INTO NO HARBOR AS Y",
+                  "paragraph_id": "p0005",
+                  "scope": "paragraph",
+                  "scope_id": "p0005",
+                  "start": 3508
+                },
+                {
+                  "end": 101,
+                  "excerpt": "isement like this, suggested volumes of thought.",
+                  "paragraph_id": "p0014",
+                  "scope": "paragraph",
+                  "scope_id": "p0014",
+                  "start": 94
+                },
+                {
+                  "end": 100,
+                  "excerpt": " salt water! How different such vessels must be from the wooden, one-masted, green-a",
+                  "paragraph_id": "p0016",
+                  "scope": "paragraph",
+                  "scope_id": "p0016",
+                  "start": 96
+                }
+              ],
+              "metric_id": "repetition.top_content_words",
+              "sample_size": 56547,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "word-count list",
+              "value": [
+                {
+                  "count": 442,
+                  "word": "one"
+                },
+                {
+                  "count": 381,
+                  "word": "like"
+                },
+                {
+                  "count": 322,
+                  "word": "upon"
+                },
+                {
+                  "count": 304,
+                  "word": "old"
+                },
+                {
+                  "count": 283,
+                  "word": "now"
+                },
+                {
+                  "count": 248,
+                  "word": "little"
+                },
+                {
+                  "count": 235,
+                  "word": "said"
+                },
+                {
+                  "count": 211,
+                  "word": "though"
+                },
+                {
+                  "count": 209,
+                  "word": "thought"
+                },
+                {
+                  "count": 199,
+                  "word": "must"
+                },
+                {
+                  "count": 194,
+                  "word": "harry"
+                },
+                {
+                  "count": 194,
+                  "word": "man"
+                },
+                {
+                  "count": 194,
+                  "word": "much"
+                },
+                {
+                  "count": 193,
+                  "word": "sailors"
+                },
+                {
+                  "count": 191,
+                  "word": "every"
+                },
+                {
+                  "count": 191,
+                  "word": "never"
+                },
+                {
+                  "count": 190,
+                  "word": "sea"
+                },
+                {
+                  "count": 188,
+                  "word": "time"
+                },
+                {
+                  "count": 181,
+                  "word": "ship"
+                },
+                {
+                  "count": 178,
+                  "word": "last"
+                }
+              ],
+              "version": "0.1",
+              "warnings": [
+                "repetition may be rhetorical or thematic; review evidence before editing"
+              ]
+            },
+            {
+              "construct": "repetition",
+              "evidence": [],
+              "metric_id": "repetition.repeated_ngram_types",
+              "sample_size": 118973,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "ngram types",
+              "value": 16848,
+              "version": "0.1",
+              "warnings": [
+                "repetition may be rhetorical or thematic; review evidence before editing"
+              ]
+            },
+            {
+              "construct": "repetition",
+              "evidence": [
+                {
+                  "end": 1648,
+                  "excerpt": ". HE BEGINS TO HOP ABOUT IN THE RIGGING LIKE A SAINT JAGO’s MONKEY CHAPTER XXV. QUARTE",
+                  "paragraph_id": "p0005",
+                  "scope": "paragraph",
+                  "scope_id": "p0005",
+                  "start": 1642
+                },
+                {
+                  "end": 1802,
+                  "excerpt": "R XXVII. HE GETS A PEEP AT IRELAND, AND AT LAST ARRIVES AT LIVERPOOL CHAPTER XXVIII. HE",
+                  "paragraph_id": "p0005",
+                  "scope": "paragraph",
+                  "scope_id": "p0005",
+                  "start": 1795
+                },
+                {
+                  "end": 865,
+                  "excerpt": "T CHAPTER XII. HE GIVES SOME ACCOUNT OF ONE OF HIS SHIPMATES CALLED JACKSON CHAPTER XI",
+                  "paragraph_id": "p0005",
+                  "scope": "paragraph",
+                  "scope_id": "p0005",
+                  "start": 859
+                },
+                {
+                  "end": 1039,
+                  "excerpt": "HE CONTEMPLATES MAKING A SOCIAL CALL ON THE CAPTAIN IN HIS CABIN CHAPTER XV. THE MELANCHOLY",
+                  "paragraph_id": "p0005",
+                  "scope": "paragraph",
+                  "scope_id": "p0005",
+                  "start": 1028
+                },
+                {
+                  "end": 621,
+                  "excerpt": "IENCES CHAPTER IX. THE SAILORS BECOMING A LITTLE SOCIAL, REDBURN CONVERSES WITH THEM CHA",
+                  "paragraph_id": "p0005",
+                  "scope": "paragraph",
+                  "scope_id": "p0005",
+                  "start": 613
+                },
+                {
+                  "end": 603,
+                  "excerpt": "ME OTHER OF HIS EXPERIENCES CHAPTER IX. THE SAILORS BECOMING A LITTLE SOCIAL, REDBURN CONVE",
+                  "paragraph_id": "p0005",
+                  "scope": "paragraph",
+                  "scope_id": "p0005",
+                  "start": 592
+                },
+                {
+                  "end": 277,
+                  "excerpt": "ove the high bulwarks. I remembered how I thought of their crossing the great ocean; and ",
+                  "paragraph_id": "p0022",
+                  "scope": "paragraph",
+                  "scope_id": "p0022",
+                  "start": 268
+                },
+                {
+                  "end": 532,
+                  "excerpt": "named. Upon the decease of the Senator, the ship was returned to the donor.",
+                  "paragraph_id": "p0037",
+                  "scope": "paragraph",
+                  "scope_id": "p0037",
+                  "start": 524
+                },
+                {
+                  "end": 92,
+                  "excerpt": "art, thus spoke my elder brother to me, upon the _eve_ of my departure for the seaport.",
+                  "paragraph_id": "p0008",
+                  "scope": "paragraph",
+                  "scope_id": "p0008",
+                  "start": 84
+                },
+                {
+                  "end": 267,
+                  "excerpt": "g beforehand; the river sloops were not used to make such prospective announcements.",
+                  "paragraph_id": "p0018",
+                  "scope": "paragraph",
+                  "scope_id": "p0018",
+                  "start": 260
+                }
+              ],
+              "metric_id": "repetition.top_ngrams",
+              "sample_size": 118973,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "ngram-count list",
+              "value": [
+                {
+                  "count": 139,
+                  "n": 2,
+                  "ngram": "like a"
+                },
+                {
+                  "count": 125,
+                  "n": 2,
+                  "ngram": "at last"
+                },
+                {
+                  "count": 121,
+                  "n": 2,
+                  "ngram": "one of"
+                },
+                {
+                  "count": 107,
+                  "n": 2,
+                  "ngram": "the captain"
+                },
+                {
+                  "count": 104,
+                  "n": 2,
+                  "ngram": "a little"
+                },
+                {
+                  "count": 103,
+                  "n": 2,
+                  "ngram": "the sailors"
+                },
+                {
+                  "count": 98,
+                  "n": 2,
+                  "ngram": "i thought"
+                },
+                {
+                  "count": 98,
+                  "n": 2,
+                  "ngram": "the ship"
+                },
+                {
+                  "count": 84,
+                  "n": 2,
+                  "ngram": "upon the"
+                },
+                {
+                  "count": 84,
+                  "n": 2,
+                  "ngram": "used to"
+                }
+              ],
+              "version": "0.1",
+              "warnings": [
+                "repetition may be rhetorical or thematic; review evidence before editing"
+              ]
+            },
+            {
+              "construct": "repetition",
+              "evidence": [],
+              "metric_id": "repetition.local_content_token_ratio",
+              "sample_size": 56547,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "ratio",
+              "value": 0.0419,
+              "version": "0.1",
+              "warnings": [
+                "repetition may be rhetorical or thematic; review evidence before editing"
+              ]
+            },
+            {
+              "construct": "readability",
+              "evidence": [],
+              "metric_id": "readability.flesch_reading_ease",
+              "sample_size": 118938,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "score",
+              "value": 55.0501,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "readability",
+              "evidence": [],
+              "metric_id": "readability.flesch_kincaid_grade",
+              "sample_size": 118938,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "grade",
+              "value": 13.2977,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "readability",
+              "evidence": [],
+              "metric_id": "readability.coleman_liau_index",
+              "sample_size": 118938,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "grade",
+              "value": 8.729,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "readability",
+              "evidence": [],
+              "metric_id": "readability.automated_readability_index",
+              "sample_size": 118938,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "grade",
+              "value": 14.5128,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "readability",
+              "evidence": [],
+              "metric_id": "readability.smog_index",
+              "sample_size": 3829,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "grade",
+              "value": 13.0677,
+              "version": "0.1",
+              "warnings": []
+            },
+            {
+              "construct": "syntactic_variety",
+              "evidence": [],
+              "metric_id": "syntax.clause_marker_rate",
+              "sample_size": 118973,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "markers/100 tokens",
+              "value": 10.8235,
+              "version": "0.1",
+              "warnings": [
+                "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+              ]
+            },
+            {
+              "construct": "syntactic_variety",
+              "evidence": [],
+              "metric_id": "syntax.subordinate_marker_rate",
+              "sample_size": 118973,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "markers/100 tokens",
+              "value": 4.19,
+              "version": "0.1",
+              "warnings": [
+                "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+              ]
+            },
+            {
+              "construct": "syntactic_variety",
+              "evidence": [
+                {
+                  "end": 439,
+                  "excerpt": "HE IS INITIATED IN THE BUSINESS OF CLEANING OUT THE PIG-PEN, AND SLUSHING DOWN THE TOP-MAST CHAPTER VII.",
+                  "paragraph_id": "p0005",
+                  "scope": "paragraph",
+                  "scope_id": "p0005",
+                  "start": 335
+                },
+                {
+                  "end": 21,
+                  "excerpt": "I was then but a boy.",
+                  "paragraph_id": "p0010",
+                  "scope": "paragraph",
+                  "scope_id": "p0010",
+                  "start": 0
+                },
+                {
+                  "end": 304,
+                  "excerpt": "Fifteen whole days beforehand; think of that; what an important voyage it must be, that the time of sailing was fixed upon so long beforehand; the river sloops were not used to ma…",
+                  "paragraph_id": "p0018",
+                  "scope": "paragraph",
+                  "scope_id": "p0018",
+                  "start": 91
+                },
+                {
+                  "end": 202,
+                  "excerpt": "All these my imaginations were wonderfully assisted by certain shadowy reminiscences of wharves, and warehouses, and shipping, with which a residence in a seaport during early chi…",
+                  "paragraph_id": "p0021",
+                  "scope": "paragraph",
+                  "scope_id": "p0021",
+                  "start": 0
+                },
+                {
+                  "end": 698,
+                  "excerpt": "Indeed, during my early life, most of my thoughts of the sea were connected with the land; but with fine old lands, full of mossy cathedrals and churches, and long, narrow, crooke…",
+                  "paragraph_id": "p0023",
+                  "scope": "paragraph",
+                  "scope_id": "p0023",
+                  "start": 460
+                }
+              ],
+              "metric_id": "syntax.passive_sentence_ratio",
+              "sample_size": 3989,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "ratio",
+              "value": 0.1554,
+              "version": "0.1",
+              "warnings": [
+                "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+              ]
+            },
+            {
+              "construct": "syntactic_variety",
+              "evidence": [],
+              "metric_id": "syntax.sentence_opener_diversity",
+              "sample_size": 3989,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "ratio",
+              "value": 0.1193,
+              "version": "0.1",
+              "warnings": [
+                "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+              ]
+            },
+            {
+              "construct": "syntactic_variety",
+              "evidence": [],
+              "metric_id": "syntax.question_sentence_ratio",
+              "sample_size": 3989,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "ratio",
+              "value": 0.0755,
+              "version": "0.1",
+              "warnings": [
+                "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+              ]
+            },
+            {
+              "construct": "syntactic_variety",
+              "evidence": [],
+              "metric_id": "syntax.exclamation_sentence_ratio",
+              "sample_size": 3989,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "ratio",
+              "value": 0.0722,
+              "version": "0.1",
+              "warnings": [
+                "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+              ]
+            },
+            {
+              "construct": "syntactic_variety",
+              "evidence": [],
+              "metric_id": "syntax.comma_per_sentence",
+              "sample_size": 3989,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "commas/sentence",
+              "value": 2.8513,
+              "version": "0.1",
+              "warnings": [
+                "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+              ]
+            },
+            {
+              "construct": "syntactic_variety",
+              "evidence": [],
+              "metric_id": "syntax.adverb_rate",
+              "sample_size": 118973,
+              "scope": "section",
+              "scope_id": "s001",
+              "unit": "tokens/100 tokens",
+              "value": 0.9876,
+              "version": "0.1",
+              "warnings": [
+                "heuristic syntax diagnostic, not parser-accurate; treat as a review prompt"
+              ]
+            }
+          ],
+          "order": 1,
+          "paragraph_count": 1789,
+          "paragraphs": []
+        }
+      ]
+    }
+  ],
+  "manifest": {
+    "config": {
+      "analysis": {
+        "enabled_analyzers": [
+          "sentence",
+          "paragraph",
+          "lexical",
+          "repetition",
+          "readability",
+          "syntax"
+        ],
+        "excluded_metrics": []
+      },
+      "compare": {
+        "absolute_tolerance": 0.0,
+        "protected_metrics": [],
+        "relative_tolerance": 0.05
+      },
+      "lexical": {
+        "mattr_window": 50,
+        "mtld_threshold": 0.72,
+        "top_content_words": 20
+      },
+      "project": {
+        "language": "en",
+        "name": "eco-example",
+        "title": "The Lantern"
+      },
+      "readability": {
+        "formulas": [
+          "flesch_reading_ease",
+          "flesch_kincaid_grade",
+          "coleman_liau_index",
+          "automated_readability_index",
+          "smog_index"
+        ],
+        "min_words": 30
+      },
+      "repetition": {
+        "max_examples": 10,
+        "ngram_max": 3,
+        "ngram_min": 2,
+        "ngram_min_count": 2,
+        "window_tokens": 30
+      },
+      "report": {
+        "include_paragraph_results": false,
+        "include_section_results": true
+      },
+      "segmentation": {
+        "sentence_splitter": "rule_based",
+        "split_chapters": true
+      }
+    },
+    "config_hash": "1c4699c93b308905727effbfdc11648acb5b26b5285ab26fa3ecc3bdb9f0d67e",
+    "dependency_versions": {
+      "eco": "0.1.0",
+      "implementation": "CPython",
+      "python": "3.14.10",
+      "runtime_dependencies": "standard library only"
+    },
+    "eco_version": "0.1.0",
+    "enabled_analyzers": [
+      "sentence",
+      "paragraph",
+      "lexical",
+      "repetition",
+      "readability",
+      "syntax"
+    ],
+    "excluded_metrics": [],
+    "input_hash": "47be4da61a5a89e52a3fc1fcb5ec5c4be9eff22d9ea97455d3324b4f83811b91",
+    "inputs": [
+      {
+        "bytes": 698371,
+        "document_id": null,
+        "path": "8118.txt",
+        "sha256": "f7db4af4dc56861ec19c531d656e8dc99d33ce71de0af661b786f92beb063a7e"
+      }
+    ],
+    "language": "en",
+    "resources": {
+      "pos_tagger": "not enabled (conservative syntax heuristics in v0.1)",
+      "readability_syllables": "heuristic English counter",
+      "sentence_splitter": "rule_based"
+    },
+    "schema_version": "0.1",
+    "timestamp": "2026-12-17T21:22:16Z"
+  },
+  "schema_version": "0.1",
+  "warnings": []
+}
