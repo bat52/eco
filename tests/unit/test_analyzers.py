@@ -150,5 +150,33 @@ class AnalyzerTests(unittest.TestCase):
         self.assertTrue(any("SMOG is unreliable" in w for w in values["readability.smog_index"].warnings))
 
 
+
+    def test_lamp_flags_editorial_candidates_with_evidence(self):
+        config = default_config("en")
+        doc = make_document([
+            "At the end of the day, the reason is because this is a very really beautiful dark old strange thing.",
+            "The machine stopped working after the storm.",
+            "The machine stopped working after the storm.",
+            "Yesterday the engineer was tired, and today she is ready.",
+            "Despite of the warning, they continued.",
+        ])
+        analysis, warnings = analyze_document(doc, config)
+        values = metrics_by_id(analysis)
+        self.assertGreater(values["lamp.cliche_candidates"].value["count"], 0)
+        self.assertGreater(values["lamp.awkward_phrasing_candidates"].value["count"], 0)
+        self.assertGreater(values["lamp.vagueness_candidates"].value["count"], 0)
+        self.assertGreater(values["lamp.purple_prose_candidates"].value["count"], 0)
+        self.assertGreater(values["lamp.redundancy_candidates"].value["count"], 0)
+        self.assertTrue(values["lamp.cliche_candidates"].evidence)
+        self.assertTrue(values["lamp.cliche_candidates"].warnings)
+
+    def test_lamp_skips_unsupported_languages(self):
+        config = default_config("fr")
+        analysis, warnings = analyze_document(make_document(["Ceci est un texte."], language="fr"), config)
+        ids = {item.metric_id for item in analysis.metrics}
+        self.assertFalse(any(item.startswith("lamp.") for item in ids))
+        self.assertTrue(any("LAMP screening" in warning for warning in warnings))
+
+
 if __name__ == "__main__":
     unittest.main()

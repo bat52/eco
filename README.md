@@ -18,7 +18,7 @@ The repository now provides a reproducible local analysis tool:
 
 - Plain-text, Markdown, and Project Gutenberg ingestion with chapter/paragraph/sentence boundaries.
 - A corpus manifest schema with provenance fields, duplicate-source checks, and edition-matching review.
-- Deterministic sentence/rhythm, paragraph/dialogue, lexical, repetition, readability (English), and heuristic syntax measurements.
+- Deterministic sentence/rhythm, paragraph/dialogue, lexical, repetition, readability (English), heuristic syntax, and LAMP-inspired editorial screening measurements.
 - Immutable JSON reports, CSV metric exports, and human-readable summaries with input/config hashes and tool metadata.
 - A report comparison command with neutral deltas and protected-metric regression flags for human review.
 - A pilot benchmark runner with deterministic grouped author/work splits, Spearman correlations, pairwise ranking accuracy, calibration helpers, subgroup analysis, and leakage checks.
@@ -143,7 +143,7 @@ name = "my-manuscript"
 language = "en"
 
 [analysis]
-enabled_analyzers = ["sentence", "paragraph", "lexical", "repetition", "readability", "syntax"]
+enabled_analyzers = ["sentence", "paragraph", "lexical", "repetition", "readability", "syntax", "lamp"]
 excluded_metrics = []
 
 [lexical]

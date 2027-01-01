@@ -77,6 +77,40 @@ the human/LLM rubric workflow.
   not enabled in v0.1; passive and adverb patterns are screening prompts with
   known false positives/negatives. Non-English inputs warn and skip them.
 
+
+## LAMP-inspired editorial screening
+
+ECO includes a dependency-free first implementation of seven editorial screening
+families under the `lamp` analyzer:
+
+- `lamp.cliche_candidates`: matches a small, versioned English phrase lexicon.
+- `lamp.redundancy_candidates`: flags adjacent sentences with high content-word
+  overlap (a narrow lexical proxy, not semantic paraphrase detection).
+- `lamp.purple_prose_candidates`: flags dense modifier/intensifier patterns
+  using deliberately crude word-form heuristics.
+- `lamp.sentence_structure_candidates`: flags sentences longer than 40 tokens.
+- `lamp.vagueness_candidates`: matches a small list of generic or vague terms.
+- `lamp.awkward_phrasing_candidates`: matches a short list of non-idiomatic
+  English constructions.
+- `lamp.tense_shift_candidates`: flags paragraphs containing cues from both a
+  small past-tense and present-tense verb list.
+
+Each result contains a candidate count, sample size, example excerpts, and
+evidence references. The analyzer is enabled by default for English and skips
+unsupported languages with a warning. Disable it with
+`analysis.enabled_analyzers` or exclude individual metrics with
+`analysis.excluded_metrics = ["lamp.*"]`.
+
+**Research boundary:** this is LAMP-inspired, not a reproduction of the LAMP
+research system or its annotation dataset. The categories are operationalized
+with transparent local heuristics so the results are reproducible and usable
+without a model or GPU. They are screening prompts, not editorial verdicts:
+intentional repetition, ornate style, fragments, colloquial dialogue, and
+purposeful tense shifts can all be valid. The current implementation does not
+perform POS/dependency parsing, semantic redundancy detection, or contextual
+grammar correction. Thresholds and lexicons require calibration against human
+editor annotations before any quality claims are made.
+
 ## Configuration and reproducibility
 
 `eco.toml` declares language, segmentation options, enabled analyzers, excluded
