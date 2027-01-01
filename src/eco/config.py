@@ -9,7 +9,7 @@ from dataclasses import asdict, dataclass, field
 from pathlib import Path
 from typing import Any
 
-ALL_ANALYZERS = ("sentence", "paragraph", "lexical", "repetition", "readability", "syntax")
+ALL_ANALYZERS = ("sentence", "paragraph", "lexical", "repetition", "readability", "syntax", "lamp")
 READABILITY_FORMULAS = (
     "flesch_reading_ease",
     "flesch_kincaid_grade",
