@@ -15,7 +15,7 @@ from ..models.analysis import (
 from ..models.document import Document
 from ..text.segment import tokenize
 from .base import AnalyzerOutput, BaseAnalyzer, TextUnit
-from .lexical import LexicalAnalyzer
+from .lexical import LexicalAnalyzer\nfrom .lamp import LampAnalyzer
 from .readability import ReadabilityAnalyzer
 from .repetition import RepetitionAnalyzer
 from .sentence import SentenceAnalyzer
@@ -28,7 +28,7 @@ ANALYZER_CLASSES: dict[str, type[BaseAnalyzer]] = {
     "lexical": LexicalAnalyzer,
     "repetition": RepetitionAnalyzer,
     "readability": ReadabilityAnalyzer,
-    "syntax": SyntaxAnalyzer,
+    "syntax": SyntaxAnalyzer,\n    "lamp": LampAnalyzer,
 }
 
 
