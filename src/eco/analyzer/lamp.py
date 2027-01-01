@@ -38,7 +38,7 @@ _PRESENT_CUES = {"is", "are", "has", "does", "goes", "says", "thinks", "looks", 
 
 def _phrase_matches(text: str, phrases: tuple[str, ...]) -> bool:
     lowered = text.casefold()
-    return any(re.search(r"(?<!\\w)" + re.escape(p) + r"(?!\\w)", lowered) for p in phrases)
+    return any(re.search(r"(?<!\w)" + re.escape(p) + r"(?!\w)", lowered) for p in phrases)
 
 
 def _content_set(text: str) -> set[str]:
@@ -100,7 +100,7 @@ class LampAnalyzer(BaseAnalyzer):
                         candidates["lamp.cliche_candidates"].append(sentence_evidence(paragraph, span))
                     if _phrase_matches(text, _AWKWARD):
                         candidates["lamp.awkward_phrasing_candidates"].append(sentence_evidence(paragraph, span))
-                    if any(re.search(r"(?<!\\w)" + re.escape(w) + r"(?!\\w)", lower) for w in _VAGUE):
+                    if any(re.search(r"(?<!\w)" + re.escape(w) + r"(?!\w)", lower) for w in _VAGUE):
                         candidates["lamp.vagueness_candidates"].append(sentence_evidence(paragraph, span))
                     if _modifier_cluster(keys):
                         candidates["lamp.purple_prose_candidates"].append(sentence_evidence(paragraph, span))
